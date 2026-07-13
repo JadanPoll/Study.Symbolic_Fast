@@ -1,0 +1,10 @@
+{
+  "id": "kummer_confluent_hypergeometric",
+  "name": "Kummer Confluent Hypergeometric Function",
+  "latex": "M(a,b,z) = {}_1F_1(a;b;z) = \\sum_{s=0}^\\infty \\frac{(a)_s}{(b)_s\\,s!}z^s",
+  "domain": "Special Functions",
+  "difficulty": 4,
+  "description": "Kummer derived this in 1836 as a limiting (\"confluent\") case of the Gauss hypergeometric function, obtained by letting two of its three parameters merge together at infinity in a coordinated way -- the origin of the name. It solves Kummer's differential equation and turns up as the exact solution to the radial part of the hydrogen atom's Schrodinger equation, among many other places a second-order ODE has one regular and one irregular singular point.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

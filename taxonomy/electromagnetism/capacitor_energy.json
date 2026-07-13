@@ -1,0 +1,10 @@
+{
+  "id": "capacitor_energy",
+  "name": "Capacitor Energy",
+  "latex": "U = \\frac{1}{2}CV^2",
+  "domain": "Electromagnetism",
+  "difficulty": 1,
+  "description": "Comes directly from integrating the work needed to move charge onto a capacitor's plates against the field building up as charge accumulates -- each successive bit of charge is harder to add than the last, which is exactly what the factor of 1/2 (rather than a naive QV) accounts for. It's the equation behind a camera flash's brief, powerful discharge and, at a much larger and more dangerous scale, capacitor banks used in pulsed-power experiments.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

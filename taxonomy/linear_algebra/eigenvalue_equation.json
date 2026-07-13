@@ -1,0 +1,10 @@
+{
+  "id": "eigenvalue_equation",
+  "name": "Eigenvalue Equation",
+  "latex": "A\\mathbf{v} = \\lambda\\mathbf{v}",
+  "domain": "Linear Algebra",
+  "difficulty": 1,
+  "description": "The rare directions a linear map only stretches, never rotates. Matrix times vector equals scalar times the same vector. Most vectors get both rotated and scaled; eigenvectors are the exception, and that rarity is exactly what makes them structurally useful.",
+  "source": "seed",
+  "added": "2026-07-09"
+}

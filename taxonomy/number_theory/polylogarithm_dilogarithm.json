@@ -1,0 +1,10 @@
+{
+  "id": "polylogarithm_dilogarithm",
+  "name": "Dilogarithm",
+  "latex": "\\operatorname{Li}_2(z) = \\sum_{n=1}^\\infty \\frac{z^n}{n^2} = -\\int_0^z \\frac{\\ln(1-t)}{t}\\,dt",
+  "domain": "Number Theory",
+  "difficulty": 4,
+  "description": "Studied since Euler and Landen in the 18th century as the s=2 case of the general polylogarithm family, the dilogarithm satisfies a strange abundance of intricate functional identities (Abel's 1826 five-term relation among them) that took over a century to fully catalogue. Remarkably, its values compute hyperbolic volumes directly -- the volume of an ideal hyperbolic tetrahedron is literally a dilogarithm evaluated at a specific algebraic number, an unexpected bridge between a 18th-century power series and 3-dimensional hyperbolic geometry.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

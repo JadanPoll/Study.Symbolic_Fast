@@ -1,0 +1,10 @@
+{
+  "id": "mutual_information",
+  "name": "Mutual Information",
+  "latex": "I(X;Y) = \\sum_{x,y} P(x,y)\\log\\frac{P(x,y)}{P(x)P(y)}",
+  "domain": "Information Theory",
+  "difficulty": 3,
+  "description": "How far the joint behavior of X and Y departs from what independence would predict. The ratio inside the log is exactly 1 (so the log is zero) when X and Y are independent. Captures any statistical dependence, including nonlinear ones ordinary correlation completely misses.",
+  "source": "seed",
+  "added": "2026-07-09"
+}

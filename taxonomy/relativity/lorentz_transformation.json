@@ -1,0 +1,10 @@
+{
+  "id": "lorentz_transformation",
+  "name": "Lorentz Transformation",
+  "latex": "t' = \\gamma\\left(t - \\frac{vx}{c^2}\\right), \\quad x' = \\gamma(x - vt)",
+  "domain": "Relativity",
+  "difficulty": 3,
+  "description": "Hendrik Lorentz derived these transformations in 1904 trying to explain why the Michelson-Morley experiment (1887) found no trace of Earth's motion through the hypothesized 'ether' -- he treated them as a mathematical trick to make Maxwell's equations look the same in every reference frame, not a real statement about space and time. Einstein's 1905 special relativity paper took the same equations and stripped away the ether entirely: space and time themselves mix under a change of velocity, exactly as the math says, with no medium required. Same formula, two completely different physical interpretations, one year apart.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

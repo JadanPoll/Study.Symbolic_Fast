@@ -1,0 +1,10 @@
+{
+  "id": "cauchy_schwarz_inequality",
+  "name": "Cauchy-Schwarz Inequality",
+  "latex": "|\\langle u,v\\rangle| \\le \\|u\\|\\,\\|v\\|",
+  "domain": "Linear Algebra",
+  "difficulty": 2,
+  "description": "Cauchy proved a discrete version for sums in 1821; Schwarz extended it to integrals in 1888, and it now holds in any inner product space. It's the rigorous statement behind 'the cosine of an angle is between -1 and 1,' and shows up as a load-bearing lemma across probability (bounding covariance), quantum mechanics (bounding overlaps of states), and functional analysis alike.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

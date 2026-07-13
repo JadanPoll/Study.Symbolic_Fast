@@ -1,0 +1,10 @@
+{
+  "id": "daltons_law_partial_pressure",
+  "name": "Dalton's Law of Partial Pressures",
+  "latex": "P_{total} = \\sum_i P_i",
+  "domain": "Chemistry",
+  "difficulty": 1,
+  "description": "Dalton proposed this in 1801, treating a gas mixture as though each component gas independently exerted its own pressure as if the others weren't there, then simply summed. It's foundational to atmospheric science and diving physiology -- decompression sickness is fundamentally a partial-pressure problem, not a total-pressure one.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

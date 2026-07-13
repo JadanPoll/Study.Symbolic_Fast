@@ -1,0 +1,10 @@
+{
+  "id": "canonical_commutation_relation",
+  "name": "Canonical Commutation Relation",
+  "latex": "[\\hat x, \\hat p] = i\\hbar",
+  "domain": "Quantum Mechanics",
+  "difficulty": 3,
+  "description": "Position and momentum operators disagree depending on which order you apply them, and that disagreement is fixed and universal. Unlike ordinary numbers, xp doesn't equal px here; this single non-zero commutator is the actual root of the uncertainty principle, not a separate fact sitting next to it.",
+  "source": "seed",
+  "added": "2026-07-09"
+}

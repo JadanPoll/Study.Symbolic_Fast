@@ -1,0 +1,10 @@
+{
+  "id": "gamma_reflection_formula",
+  "name": "Gamma Function Reflection Formula",
+  "latex": "\\Gamma(z)\\Gamma(1-z) = \\frac{\\pi}{\\sin(\\pi z)}",
+  "domain": "Special Functions",
+  "difficulty": 4,
+  "description": "Euler also found this identity, which lets the Gamma function's values on either side of 1/2 pin each other down through a simple trig relation -- setting z=1/2 gives Gamma(1/2)=sqrt(pi) directly, the fact underlying why the Gaussian integral involves pi at all. It's a key tool in analytically continuing Gamma into the left half of the complex plane, where the defining integral no longer converges.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "mass_energy_equivalence",
+  "name": "Mass-Energy Equivalence",
+  "latex": "E = mc^2",
+  "domain": "Relativity",
+  "difficulty": 1,
+  "description": "Appeared almost as an afterthought in a three-page follow-up paper Einstein published in late 1905, months after the main special relativity paper -- he asked what happens to an object's mass when it emits energy as radiation, and found the mass has to decrease by E/c^2. The generalization to 'mass and energy are the same thing measured in different units' followed from that specific thought experiment. It predicts nuclear reactions release energy because the resulting particles' combined mass is measurably less than what went in -- confirmed decades before anyone could build a reactor to exploit it.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

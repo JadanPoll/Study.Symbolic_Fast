@@ -1,0 +1,10 @@
+{
+  "id": "plancks_law",
+  "name": "Planck's Law of Black-Body Radiation",
+  "latex": "B_\\nu(T) = \\frac{2h\\nu^3}{c^2}\\frac{1}{e^{h\\nu/k_BT}-1}",
+  "domain": "Thermodynamics & Statistical Mechanics",
+  "difficulty": 4,
+  "description": "Classical physics predicted the 'ultraviolet catastrophe' -- infinite energy radiated at short wavelengths from any hot object, obviously wrong. Planck fixed it in 1900 by assuming, initially as a mathematical trick he didn't fully believe, that oscillators could only exchange energy in discrete packets hf -- the single equation usually credited as the literal birth of quantum theory.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

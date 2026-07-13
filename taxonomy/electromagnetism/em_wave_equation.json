@@ -1,0 +1,10 @@
+{
+  "id": "em_wave_equation",
+  "name": "Electromagnetic Wave Equation",
+  "latex": "\\nabla^2\\mathbf{E} = \\mu_0\\varepsilon_0\\frac{\\partial^2 \\mathbf{E}}{\\partial t^2}",
+  "domain": "Electromagnetism",
+  "difficulty": 4,
+  "description": "Spatial curvature of the field balanced against its acceleration in time, same shape as a vibrating string's equation. Not a new physical law -- just Faraday's and Ampere-Maxwell's laws combined algebraically. The wave nature of light is a derived consequence, not an assumption.",
+  "source": "seed",
+  "added": "2026-07-09"
+}

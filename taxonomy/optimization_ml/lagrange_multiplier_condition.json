@@ -1,0 +1,10 @@
+{
+  "id": "lagrange_multiplier_condition",
+  "name": "Lagrange Multiplier Condition",
+  "latex": "\\nabla f(x) = \\lambda \\nabla g(x)",
+  "domain": "Optimization & Machine Learning",
+  "difficulty": 3,
+  "description": "Lagrange worked this out in 1788 in the Mecanique Analytique, observing that at a constrained optimum the objective's gradient must be parallel to the constraint's gradient -- if they weren't parallel, you could slide along the constraint surface to improve the objective further. It's the equality-constraint special case of the more general KKT conditions already in this collection, and the reason 'multiplier' methods appear from classical mechanics (as in Euler-Lagrange) to modern constrained deep learning.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

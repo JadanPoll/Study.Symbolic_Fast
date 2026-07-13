@@ -1,0 +1,66 @@
+
+You are not building a flashcard app; you are building a **Generative Heuristic Engine**. You are engineering a system to force cognitive compression, map mathematical Gestalt shapes into your working memory, and use your own physical intuition as the query vector for further learning.
+
+---
+
+### **Part 1: Theoretical Foundation & Cognitive Mechanics**
+
+The core philosophy of this software relies on subverting traditional bottom-up math education.
+
+* **Low-Resolution Scaffolding:** The brain saves cognitive resources by building imperfect, low-resolution models of complex systems. This tool optimizes for *generativity* and structural flexibility over strict algebraic fidelity.
+* **Gestalt Recognition (Shape over Syntax):** Similar to translating complex matrix operations into tangible, spatial visual blocks, this tool trains the visual cortex to recognize the "texture" and structural intent of an equation instantly, bypassing the need to decode individual symbols.
+* **Top-Down Tension (Information Gap Theory):** By flashing highly complex, fully realized equations from various domains (with visual variance), the system creates unresolved cognitive tension. The brain will actively hunt for connective tissue and subcomponents during downtime.
+* **The Heuristic Feedback Loop:** If the low-resolution scaffold is flawed, the friction of reading actual research papers will naturally sand down the errors. A wieldable, slightly fuzzy mental model is infinitely more valuable for scientific discovery than a perfectly accurate but rigid one.
+
+---
+
+### **Part 2: The Frontend (The "Fast Pass" UI Loop)**
+
+The interface must be frictionless, immediate, and free of latency. It operates strictly in the domain of rapid pattern recognition and free-form generation.
+
+* **The Display Phase:** A target equation is flashed on the screen. The user dictates the pace—either cycling rapidly (e.g., 1 second per slide) to build visual chunking, or holding on a complex equation to parse its geometry.
+* **The Generation Canvas:** A blank text bar where you practice elaborative interrogation. You do not type the math; you type the "vibe," the physical sensation, the structural anomaly, or the low-resolution hypothesis of what the system is doing.
+* **Manual Override:** You control the progression via arrow keys. The system never forces you forward when you are in a state of deep generative thought, and never slows you down when you are rapidly clustering taxonomy.
+
+---
+
+### **Part 3: Data Architecture & State Management**
+
+The backend relies on a lightweight, decoupled, local knowledge graph. It operates like a localized file system rather than a monolithic database.
+
+* **The JSON Taxonomy:** A structured JSON file holding the localized scaffolding. It contains the raw LaTeX strings, the domain tags, and lightweight metadata (e.g., cognitive difficulty scores).
+* **The `.txt` Linkage:** Every equation object in the JSON points to a localized `.txt` file. These text files act as your personal "State Vectors," capturing every thought, hypothesis, and question you generate in the text bar.
+* **Domain Isolation:** The database is clustered by specific scientific and mathematical domains to allow for localized scaffolding before attempting to recognize global, interdisciplinary patterns.
+
+---
+
+### **Part 4: The AI Retrieval Engine (Asynchronous API Pipeline)**
+
+This is where you bridge the gap between static data and a self-assembling curriculum. The AI integration is handled entirely as a "slow pass" batch job, keeping the UI latency at zero.
+
+* **Thought-Routing:** Your written `.txt` files are used as the contextual query vector. When you trigger an AI pass, the API routes your text to an LLM to analyze your structural hypotheses.
+* **Dynamic Search Grounding:** To prevent the LLM from hallucinating "yes-man" validations, the model is strictly commanded to search the internet (arXiv, Math StackExchange, etc.). It grounds its response in published mathematics, verifying your intuition against reality.
+* **Curriculum Pre-fetching:** Based on the structural gaps or successful compressions identified in your text files, the LLM generates or retrieves the *next* logical set of LaTeX equations to append to the JSON database, effectively building the curriculum exactly where your curiosity is pointing.
+
+---
+
+### **Part 5: The "Fast Pass" AI Prompt Schema**
+
+Since your previous 9-step schema is reserved for deep, rigorous breakdowns of single equations, the prompt for *this* taxonomic database must be lean. When the LLM fetches a new equation to add to your JSON during the slow pass, it should generate only the following:
+
+**1. The Gestalt Identity**
+
+* What is the standard name, the functional name, and the specific domain? (e.g., "Navier-Stokes / Fluid Momentum Balancer / Fluid Dynamics").
+
+**2. The Visual Fingerprint**
+
+* What is the defining visual characteristic of this equation? (e.g., "Look for the $\nabla^2$ acting as a spatial diffusion operator against a time derivative").
+
+**3. The Core Tension**
+
+* What two fundamental forces or concepts is this equation balancing or optimizing? (e.g., "It is balancing the kinetic energy of a system against its potential energy to find the path of least action").
+
+**4. The Intuition Trap**
+
+* What is the most common way a novice misinterprets the structure of this equation upon first glance?
+

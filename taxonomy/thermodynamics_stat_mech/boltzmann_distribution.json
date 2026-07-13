@@ -1,0 +1,10 @@
+{
+  "id": "boltzmann_distribution",
+  "name": "Boltzmann Distribution",
+  "latex": "p_i = \\frac{e^{-E_i/k_B T}}{Z}",
+  "domain": "Thermodynamics & Statistical Mechanics",
+  "difficulty": 3,
+  "description": "Ludwig Boltzmann's answer, in the 1870s, to a question that didn't have an obvious answer yet: given a system in thermal equilibrium, what fraction of particles occupy each possible energy state? The exponential decay in energy, normalized by the partition function Z so probabilities sum to one, says higher-energy states are exponentially rarer, with temperature setting how steeply. It's the bridge between microscopic mechanics (individual particle energies) and macroscopic thermodynamics (temperature, entropy) -- statistical mechanics is built on taking this distribution seriously as a real probability, not just a convenient approximation.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

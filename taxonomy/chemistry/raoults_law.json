@@ -1,0 +1,10 @@
+{
+  "id": "raoults_law",
+  "name": "Raoult's Law",
+  "latex": "p_i = x_i p_i^\\star",
+  "domain": "Chemistry",
+  "difficulty": 2,
+  "description": "Raoult found experimentally in 1887 that a solvent's vapor pressure above a solution drops in direct proportion to its mole fraction -- a simple linear law that real 'ideal' mixtures actually obey closely when the two components are chemically similar. It's the reason adding salt or antifreeze to water lowers its vapor pressure and, in consequence, raises its boiling point and lowers its freezing point.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

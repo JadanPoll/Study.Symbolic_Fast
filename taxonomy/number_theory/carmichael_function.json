@@ -1,0 +1,10 @@
+{
+  "id": "carmichael_function",
+  "name": "Carmichael Function",
+  "latex": "\\lambda(n) = \\min\\{m : a^m \\equiv 1 \\pmod n\\ \\ \\forall a \\text{ coprime to } n\\}",
+  "domain": "Number Theory",
+  "difficulty": 4,
+  "description": "Carmichael introduced this in 1910 as a sharper refinement of Euler's totient function for the exact same job -- both give an exponent guaranteed to return 1 modulo n, but the Carmichael function gives the smallest one that always works, sometimes dramatically smaller than the totient. It's a real, practically consequential distinction: choosing the private exponent in RSA cryptography relative to the Carmichael function rather than the (more commonly taught) totient function can produce a smaller, faster-to-compute valid key.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

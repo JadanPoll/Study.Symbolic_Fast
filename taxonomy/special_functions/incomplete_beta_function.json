@@ -1,0 +1,10 @@
+{
+  "id": "incomplete_beta_function",
+  "name": "Incomplete Beta Function",
+  "latex": "B(x;a,b) = \\int_0^x t^{a-1}(1-t)^{b-1}\\,dt",
+  "domain": "Special Functions",
+  "difficulty": 4,
+  "description": "The natural two-parameter generalization of cutting off the ordinary Beta function's integral at a variable point x instead of running it all the way to 1, developed alongside the incomplete gamma function in the 19th century. Its regularized version (dividing by the complete Beta function) is exactly the cumulative distribution function of the Beta probability distribution, and by an elegant identity is also exactly how the binomial distribution's CDF gets computed -- the same integral secretly running both a continuous and a discrete probability calculation.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

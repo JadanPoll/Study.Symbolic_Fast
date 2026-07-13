@@ -1,0 +1,10 @@
+{
+  "id": "attention_mechanism",
+  "name": "Scaled Dot-Product Attention",
+  "latex": "\\operatorname{Attention}(Q,K,V) = \\operatorname{softmax}\\!\\left(\\frac{QK^\\top}{\\sqrt{d_k}}\\right)V",
+  "domain": "Optimization & Machine Learning",
+  "difficulty": 4,
+  "description": "Introduced in the 2017 'Attention Is All You Need' paper that founded the Transformer architecture, this equation replaced recurrence entirely with a direct mechanism for every position in a sequence to look at, and weigh, every other position at once -- the softmax turns raw similarity scores between queries and keys into a proper probability distribution used to blend the values. The 1/sqrt(d_k) scaling term exists for a specific, easy-to-miss reason: without it, dot products in high dimensions grow large enough to push softmax into a near-one-hot regime with vanishing gradients, quietly breaking training at scale.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "z_transform",
+  "name": "Z-Transform",
+  "latex": "X(z) = \\sum_{n=-\\infty}^{\\infty} x[n]\\,z^{-n}",
+  "domain": "Signal Processing",
+  "difficulty": 3,
+  "description": "Developed in the 1950s-60s as the discrete-time analogue of the Laplace transform, turning a difference equation describing a digital filter or discrete system into algebra on the complex variable z, exactly the way the Laplace transform does for continuous differential equations. It's the mathematical foundation every digital filter design (audio equalizers, image processing kernels, control system discretization) is actually built on.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

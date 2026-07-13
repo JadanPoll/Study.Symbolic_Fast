@@ -1,0 +1,10 @@
+{
+  "id": "divisor_sigma_function",
+  "name": "Divisor Sigma Function",
+  "latex": "\\sigma_k(n) = \\sum_{d\\mid n} d^k",
+  "domain": "Number Theory",
+  "difficulty": 2,
+  "description": "Studied since antiquity in the k=1 case -- summing a number's divisors is exactly the ancient Greek definition behind 'perfect numbers' (n is perfect when sigma_1(n) = 2n, like 6 = 1+2+3), a concept Euclid already investigated around 300 BCE. Euler proved in the 18th century that every even perfect number must have the exact form 2^(p-1)(2^p - 1) with 2^p-1 prime (a Mersenne prime) -- whether any odd perfect number exists at all remains a completely open problem today.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

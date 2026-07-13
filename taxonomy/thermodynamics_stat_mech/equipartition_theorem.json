@@ -1,0 +1,10 @@
+{
+  "id": "equipartition_theorem",
+  "name": "Equipartition Theorem",
+  "latex": "\\langle E \\rangle = \\tfrac12 k_B T \\ \\text{per quadratic degree of freedom}",
+  "domain": "Thermodynamics & Statistical Mechanics",
+  "difficulty": 3,
+  "description": "Maxwell and Boltzmann developed this in the 1870s-80s, showing that in thermal equilibrium, energy spreads out evenly across every independent quadratic term in a system's energy -- each translational, rotational, or vibrational mode gets exactly the same average share, (1/2)k_BT. It correctly predicts monatomic gas heat capacities but famously fails for solids at low temperature and for vibrational modes generally, a failure that was one of the direct experimental cracks motivating the development of quantum mechanics -- Einstein's and Debye's quantized-vibration models of specific heat came directly from fixing this exact problem.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

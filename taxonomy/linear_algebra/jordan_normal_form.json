@@ -1,0 +1,10 @@
+{
+  "id": "jordan_normal_form",
+  "name": "Jordan Normal Form",
+  "latex": "A = PJP^{-1},\\quad J = \\bigoplus_i J_{n_i}(\\lambda_i)",
+  "domain": "Linear Algebra",
+  "difficulty": 4,
+  "description": "Jordan worked this out in 1870, solving a problem the ordinary diagonalization of a matrix leaves open: what do you do with a matrix that doesn't have enough independent eigenvectors to diagonalize at all? His answer is the closest possible thing to diagonal -- block matrices with eigenvalues on the diagonal and 1s just above it -- and it's the classification theorem that completely determines a linear operator up to change of basis, deficient eigenvectors and all.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

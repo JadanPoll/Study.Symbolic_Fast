@@ -1,0 +1,10 @@
+{
+  "id": "kepler_orbit_equation",
+  "name": "Kepler Orbit Equation",
+  "latex": "r(\\theta) = \\frac{p}{1+e\\cos\\theta}",
+  "domain": "Classical Mechanics",
+  "difficulty": 3,
+  "description": "Kepler spent decades fitting Tycho Brahe's precise naked-eye observations of Mars before landing on ellipses instead of the circles-and-epicycles assumed since antiquity (1609). Newton later derived this exact conic-section orbit as a direct consequence of an inverse-square force law, turning Kepler's empirical fit into a theorem.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

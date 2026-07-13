@@ -1,0 +1,10 @@
+{
+  "id": "cayley_hamilton_theorem",
+  "name": "Cayley-Hamilton Theorem",
+  "latex": "p(A) = 0 \\text{ where } p(\\lambda)=\\det(A-\\lambda I)",
+  "domain": "Linear Algebra",
+  "difficulty": 4,
+  "description": "Cayley stated it in 1858 and only verified it by hand for 2x2 and 3x3 matrices, trusting the pattern to generalize -- a full rigorous proof came later. The theorem says a matrix satisfies its own characteristic polynomial, a strange-sounding but very useful fact that lets you express high powers of a matrix in terms of lower ones, which is exactly how it's used to compute matrix exponentials efficiently.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

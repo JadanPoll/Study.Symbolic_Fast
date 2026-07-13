@@ -1,0 +1,10 @@
+{
+  "id": "schwarzschild_radius",
+  "name": "Schwarzschild Radius",
+  "latex": "r_s = \\frac{2GM}{c^2}",
+  "domain": "Relativity > General Relativity",
+  "difficulty": 2,
+  "description": "Karl Schwarzschild found the first exact solution to Einstein's field equations in 1916 while serving on the Russian front during World War I -- he mailed the solution to Einstein from the trenches, and died of illness the following year without knowing how significant it would become. The formula gives the radius at which an object's escape velocity would equal the speed of light: compress any mass inside its own Schwarzschild radius and not even light can escape -- the boundary of a black hole. For the Sun that radius is about 3 kilometers; for Earth, under a centimeter -- neither is actually compressed that far, which is exactly why they aren't black holes.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

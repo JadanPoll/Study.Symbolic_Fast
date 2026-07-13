@@ -1,0 +1,10 @@
+{
+  "id": "hamilton_jacobi_equation",
+  "name": "Hamilton-Jacobi Equation",
+  "latex": "H\\left(q,\\frac{\\partial S}{\\partial q},t\\right) + \\frac{\\partial S}{\\partial t} = 0",
+  "domain": "Classical Mechanics",
+  "difficulty": 4,
+  "description": "Hamilton and Jacobi developed this in the 1830s as a first-order partial differential equation for a single function S (Hamilton's principal function) that, once solved, reduces an entire dynamical problem to constants of motion -- a canonical transformation so complete it makes the new Hamiltonian identically zero. In the classical limit, Schrodinger's equation reduces exactly to this equation, the precise mathematical sense in which quantum mechanics contains classical mechanics as a limiting case.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

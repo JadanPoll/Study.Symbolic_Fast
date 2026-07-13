@@ -1,0 +1,10 @@
+{
+  "id": "canonical_transformations_classical",
+  "name": "Canonical Transformations (Classical Mechanics)",
+  "latex": "\\{Q_i,P_j\\}=\\delta_{ij},\\quad \\{Q_i,Q_j\\}=0,\\quad \\{P_i,P_j\\}=0",
+  "domain": "Classical Mechanics",
+  "difficulty": 4,
+  "description": "In Jacobi's original 1837 setting, a coordinate change on phase space counts as canonical exactly when it preserves the fundamental Poisson brackets between positions and momenta, regardless of whether it preserves the Hamiltonian's actual form. This is what makes action-angle variables possible, reducing many hard problems -- like the Kepler problem -- to trivial constant motion in the right coordinates; the same structure resurfaces, renamed, as the unitary transformations of quantum mechanics.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

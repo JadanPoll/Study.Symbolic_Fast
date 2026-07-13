@@ -1,0 +1,10 @@
+{
+  "id": "chandrasekhar_limit",
+  "name": "Chandrasekhar Limit",
+  "latex": "P = K\\rho^{4/3}",
+  "domain": "Cosmology & Astrophysics",
+  "difficulty": 4,
+  "description": "Subrahmanyan Chandrasekhar worked this out in 1930, at age 19, during the boat journey from India to begin graduate study in England -- he combined quantum mechanics (the Pauli exclusion principle, which holds a white dwarf star up against its own gravity) with special relativity (electrons moving near light speed at extreme densities) and found that above about 1.4 solar masses, no amount of electron degeneracy pressure can support a star against collapse. Arthur Eddington, the most prominent astrophysicist of the era, publicly ridiculed the result at a 1935 Royal Astronomical Society meeting, delaying its acceptance for years. It's exactly right, and it's why white dwarfs above that mass don't exist -- they collapse further, into neutron stars or black holes.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

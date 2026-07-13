@@ -1,0 +1,10 @@
+{
+  "id": "spectral_theorem_form",
+  "name": "Spectral Theorem (Symmetric Matrices)",
+  "latex": "A = Q\\Lambda Q^{T}, \\qquad A = A^{T}",
+  "domain": "Linear Algebra",
+  "difficulty": 3,
+  "description": "A strong guarantee, not the general case: symmetry buys you real eigenvalues and a fully orthogonal eigenbasis, always. Most matrices don't get this clean guarantee; a general matrix needs SVD's two-different-bases workaround instead.",
+  "source": "seed",
+  "added": "2026-07-09"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "lorentz_group_four_vectors",
+  "name": "Lorentz Group and Four-Vectors",
+  "latex": "\\Lambda^T \\eta \\Lambda = \\eta,\\qquad O(1,3) = \\{\\Lambda \\in GL(4,\\mathbb{R}) : \\Lambda^T\\eta\\Lambda=\\eta\\}",
+  "domain": "Quantum Mechanics > Quantum Field Theory",
+  "difficulty": 4,
+  "description": "Developed 1904-1908 as Lorentz, Poincare, and Minkowski recognized that the transformations Einstein used in special relativity form a closed mathematical group -- any two Lorentz transformations composed together give a third one, and Minkowski's geometric unification of space and time into a single four-dimensional manifold made this structure visible directly rather than just algebraically. Every relativistically consistent theory of physics, from electrodynamics to the Standard Model, is built to be invariant under exactly this group of transformations.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

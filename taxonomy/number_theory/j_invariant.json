@@ -1,0 +1,10 @@
+{
+  "id": "j_invariant",
+  "name": "j-invariant",
+  "latex": "j(\\tau) = \\frac{1728\\, g_2(\\tau)^3}{g_2(\\tau)^3 - 27g_3(\\tau)^2}",
+  "domain": "Number Theory",
+  "difficulty": 5,
+  "description": "Klein studied this function in the 1870s-80s, building it from the Weierstrass elliptic function's invariants already in this collection to solve a classification problem: two elliptic curves are the same shape up to rescaling exactly when they have the same j-invariant, making it a complete numerical fingerprint for an entire geometric equivalence class. It's the same function whose q-expansion coefficient 196884 turned out, decades later and via monstrous moonshine already in this collection, to encode the dimension of the Monster group's smallest representation.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

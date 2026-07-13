@@ -1,0 +1,10 @@
+{
+  "id": "stellar_luminosity_equation",
+  "name": "Stellar Luminosity Equation",
+  "latex": "L = 4\\pi R^2 \\sigma T^4",
+  "domain": "Cosmology & Astrophysics",
+  "difficulty": 2,
+  "description": "Combines a star's surface area with the Stefan-Boltzmann law for radiated power per unit area -- the equation behind the Hertzsprung-Russell diagram, the single plot (luminosity vs. temperature) that organized stellar astrophysics in the early 20th century by revealing that stars fall along a few distinct tracks rather than scattering randomly.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

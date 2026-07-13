@@ -1,0 +1,10 @@
+{
+  "id": "riemann_xi_function",
+  "name": "Riemann Xi Function",
+  "latex": "\\xi(s) = \\tfrac12 s(s-1)\\pi^{-s/2}\\Gamma\\!\\left(\\tfrac{s}{2}\\right)\\zeta(s)",
+  "domain": "Number Theory",
+  "difficulty": 5,
+  "description": "Riemann built this in his single, famous 1859 paper by multiplying zeta by a carefully chosen combination of Gamma and power-of-pi factors specifically to cancel zeta's one pole at s=1 and its 'trivial' zeros at the negative even integers, leaving an entire function whose only zeros are exactly the nontrivial ones the Riemann Hypothesis is about. It satisfies the beautifully clean symmetry xi(s) = xi(1-s), the same functional equation already in this collection, made visually obvious in this repackaged form in a way the raw zeta function's version isn't.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

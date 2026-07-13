@@ -1,0 +1,10 @@
+{
+  "id": "braggs_law",
+  "name": "Bragg's Law",
+  "latex": "n\\lambda = 2d\\sin\\theta",
+  "domain": "Materials Science",
+  "difficulty": 3,
+  "description": "William Henry Bragg and his son William Lawrence Bragg worked this out together in 1912-13 (sharing the 1915 Nobel Prize, with Lawrence still only 25) to explain why crystals scatter X-rays into sharp, specific angles rather than diffusely -- constructive interference between waves reflecting off successive atomic planes spaced a distance d apart. It's the founding equation of X-ray crystallography, the technique that later revealed the double-helix structure of DNA and continues to be the primary way molecular structures are actually determined today.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "atiyah_singer_index_theorem",
+  "name": "Atiyah-Singer Index Theorem",
+  "latex": "\\operatorname{ind}(D) = \\int_M \\hat A(M)\\,\\operatorname{ch}(E)",
+  "domain": "Mathematical Physics",
+  "difficulty": 5,
+  "description": "Atiyah and Singer proved this in 1963, and it's one of the most surprising bridges in 20th-century mathematics: the left side (the index of an elliptic differential operator D) is a purely analytic quantity counting solutions to a differential equation, while the right side is purely topological -- built from curvature integrals that don't care at all about the specific operator, only the underlying manifold's shape. That analysis and topology, ordinarily entirely separate fields, must always agree on this number is the kind of result that reorganizes what mathematicians think 'a differential equation' or 'a shape' fundamentally are -- and it underlies anomaly cancellation conditions that were later needed to make string theory mathematically consistent.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "arrhenius_equation",
+  "name": "Arrhenius Equation",
+  "latex": "k = A\\, e^{-E_a/RT}",
+  "domain": "Chemistry",
+  "difficulty": 2,
+  "description": "Svante Arrhenius proposed this in 1889, building on an empirical observation by van 't Hoff, to explain why reaction rates are so sensitive to temperature -- a modest temperature increase can double or triple how fast a reaction runs. The exponential term says only molecules with energy above the activation barrier E_a can actually react, and the fraction of molecules with that much energy grows exponentially with temperature (straight out of the Boltzmann distribution). It turns 'why does heating speed up reactions' from a vague intuition into a quantitative, testable prediction.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

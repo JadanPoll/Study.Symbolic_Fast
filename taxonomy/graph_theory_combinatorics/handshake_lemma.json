@@ -1,0 +1,10 @@
+{
+  "id": "handshake_lemma",
+  "name": "Handshake Lemma",
+  "latex": "\\sum_{v\\in V}\\deg(v) = 2|E|",
+  "domain": "Graph Theory & Combinatorics",
+  "difficulty": 1,
+  "description": "One of the first results Euler proved in his foundational 1736 paper on the Seven Bridges of Konigsberg problem -- the paper generally credited with founding graph theory as a field. The proof is almost embarrassingly simple (every edge contributes exactly 2 to the total degree count, once for each endpoint) but it's the basic counting fact every deeper result about graph structure, from Eulerian paths to network flow, ultimately rests on.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

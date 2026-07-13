@@ -1,0 +1,10 @@
+{
+  "id": "hagen_poiseuille_equation",
+  "name": "Hagen-Poiseuille Equation",
+  "latex": "Q = \\frac{\\pi r^4 \\Delta P}{8\\mu L}",
+  "domain": "Fluid Dynamics",
+  "difficulty": 3,
+  "description": "Hagen (1839) and Poiseuille (1840s) independently worked this out experimentally to understand flow through narrow tubes -- Poiseuille, a physician, was specifically motivated by blood flow through capillaries. The fourth-power dependence on radius is why a slightly narrowed artery restricts flow so dramatically more than its size change alone would suggest.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

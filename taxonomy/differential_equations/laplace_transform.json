@@ -1,0 +1,10 @@
+{
+  "id": "laplace_transform",
+  "name": "Laplace Transform",
+  "latex": "F(s) = \\int_0^{\\infty} f(t)\\, e^{-st}\\, dt",
+  "domain": "Differential Equations",
+  "difficulty": 3,
+  "description": "Pierre-Simon Laplace used this transform in his 1812 work on probability theory, though a version had already appeared in Euler's earlier work -- it became the standard engineering tool much later, popularized by Oliver Heaviside's operational calculus in the 1880s-90s (which Heaviside used with almost no rigorous justification, to the horror of contemporary mathematicians, even though it worked). It converts differential equations in time into algebraic equations in the transform variable s -- differentiation becomes multiplication by s, which is why it's the standard tool for solving circuits and control systems without ever directly integrating the original equation.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

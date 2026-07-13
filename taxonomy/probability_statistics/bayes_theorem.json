@@ -1,0 +1,10 @@
+{
+  "id": "bayes_theorem",
+  "name": "Bayes' Theorem",
+  "latex": "P(A\\mid B) = \\frac{P(B\\mid A)\\,P(A)}{P(B)}",
+  "domain": "Probability & Statistics",
+  "difficulty": 1,
+  "description": "Evidence flipping belief. P(A given B) equals P(B given A) times P(A), over P(B). The whole content of the theorem is that P(A given B) and P(B given A) can be wildly different -- the prosecutor's fallacy conflates them -- this is precisely the correction factor between them.",
+  "source": "seed",
+  "added": "2026-07-09"
+}

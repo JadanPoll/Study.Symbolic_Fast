@@ -1,0 +1,10 @@
+{
+  "id": "logarithmic_integral_function",
+  "name": "Logarithmic Integral Function",
+  "latex": "\\operatorname{li}(x) = \\int_0^x \\frac{dt}{\\ln t}",
+  "domain": "Special Functions",
+  "difficulty": 3,
+  "description": "Gauss noticed as a teenager around 1792-93, purely by inspecting tables of primes, that this integral seemed to track the actual count of primes below x far more closely than any simpler formula -- decades before the prime number theorem (which says pi(x) ~ li(x)) was proved in 1896. It remains, to this day, a dramatically better numerical approximation to the true prime-counting function than the simpler x/ln(x) form the prime number theorem is usually first stated with.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

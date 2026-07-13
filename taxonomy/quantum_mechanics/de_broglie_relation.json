@@ -1,0 +1,10 @@
+{
+  "id": "de_broglie_relation",
+  "name": "de Broglie Relation",
+  "latex": "\\lambda = \\frac{h}{p}",
+  "domain": "Quantum Mechanics",
+  "difficulty": 2,
+  "description": "de Broglie's 1924 doctoral thesis proposed, on symmetry grounds, that if light could behave as both wave and particle then matter should too -- an idea his examiners found strange enough that Einstein had to vouch for it before it was accepted. Confirmed experimentally by the Davisson-Germer electron diffraction experiment in 1927, this relation is the seed Schrodinger built wave mechanics from.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

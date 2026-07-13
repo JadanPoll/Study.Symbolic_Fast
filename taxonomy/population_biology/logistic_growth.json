@@ -1,0 +1,10 @@
+{
+  "id": "logistic_growth",
+  "name": "Logistic Growth Equation",
+  "latex": "\\frac{dN}{dt} = rN\\left(1 - \\frac{N}{K}\\right)",
+  "domain": "Population Biology",
+  "difficulty": 2,
+  "description": "Pierre Francois Verhulst introduced this in 1838, explicitly as a correction to Malthus's much simpler (and much more alarming) exponential growth model -- Verhulst's insight was that no population grows unboundedly forever; resources run out, and growth has to slow as the population approaches some carrying capacity K. The rN term is Malthusian exponential growth; the (1-N/K) term throttles it down to zero as N approaches K. It went largely unnoticed for nearly a century until Raymond Pearl and others rediscovered it in the 1920s, and it's now the starting model for population ecology, epidemiology, and technology adoption curves.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

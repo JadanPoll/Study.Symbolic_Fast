@@ -1,0 +1,10 @@
+{
+  "id": "euler_product_formula",
+  "name": "Euler Product Formula",
+  "latex": "\\zeta(s) = \\sum_{n=1}^\\infty \\frac{1}{n^s} = \\prod_{p \\text{ prime}} \\frac{1}{1-p^{-s}}",
+  "domain": "Number Theory",
+  "difficulty": 4,
+  "description": "Euler found this in 1737, well before Riemann extended the zeta function to complex arguments and made it central to prime-counting -- the formula is really a restatement of unique prime factorization (every integer has one bag of prime factors) as an identity between an infinite sum and an infinite product. It's the bridge that lets analytic tools attack purely multiplicative questions about primes.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

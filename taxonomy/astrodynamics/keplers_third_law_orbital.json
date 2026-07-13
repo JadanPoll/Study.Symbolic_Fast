@@ -1,0 +1,10 @@
+{
+  "id": "keplers_third_law_orbital",
+  "name": "Kepler's Third Law",
+  "latex": "T^2 = \\frac{4\\pi^2}{GM}a^3",
+  "domain": "Astrodynamics",
+  "difficulty": 2,
+  "description": "Kepler found the proportionality between orbital period and semi-major axis purely empirically in 1619, fitting Tycho Brahe's planetary data with no underlying theory of gravity to justify it; Newton derived the exact constant of proportionality (involving G and the central mass M) as a direct consequence of the inverse-square law seventy years later. It's still the working equation used today to weigh distant objects -- measuring a moon's or exoplanet's orbital period and distance and solving this equation backward is the standard way to infer a planet or star's mass without ever touching it.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

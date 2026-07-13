@@ -1,0 +1,10 @@
+{
+  "id": "archimedes_principle",
+  "name": "Archimedes' Principle",
+  "latex": "F_b = \\rho_{fluid}\\,V_{displaced}\\,g",
+  "domain": "Fluid Dynamics",
+  "difficulty": 1,
+  "description": "Archimedes worked this out around 250 BCE, reportedly (per the famous, likely embellished later account) while stepping into a bath and noticing the water level rise -- the buoyant force on a submerged object exactly equals the weight of fluid it displaces, regardless of the object's own shape or material. It's the reason a solid steel ship floats: what matters is the water displaced by the ship's whole hollow hull shape, not the density of steel alone.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "backprop_chain_rule",
+  "name": "Backpropagation (Chain Rule)",
+  "latex": "\\frac{\\partial L}{\\partial w^{(l)}} = \\frac{\\partial L}{\\partial a^{(l+1)}}\\cdot\\frac{\\partial a^{(l+1)}}{\\partial z^{(l+1)}}\\cdot\\frac{\\partial z^{(l+1)}}{\\partial w^{(l)}}",
+  "domain": "Optimization & Machine Learning",
+  "difficulty": 3,
+  "description": "Three local partial derivatives chained together, each one's denominator matching the previous numerator. Not a different kind of math from ordinary calculus -- it's the multivariate chain rule, applied layer by layer, with a bookkeeping trick (reusing shared partial results) that makes it tractable at scale.",
+  "source": "seed",
+  "added": "2026-07-09"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "canonical_quantization_dirac_field",
+  "name": "Canonical Quantization of the Free Dirac Field",
+  "latex": "\\{b_{\\vec p,s}, b^\\dagger_{\\vec p',s'}\\} = (2\\pi)^3\\delta^3(\\vec p-\\vec p')\\delta_{ss'}",
+  "domain": "Quantum Mechanics > Quantum Field Theory",
+  "difficulty": 5,
+  "description": "Worked out between 1928 and 1934 to quantize Dirac's relativistic electron equation properly, this uses anticommutators rather than the commutators of the scalar-field case -- a choice forced by the spin-statistics theorem above, since electrons are fermions. The anticommutation relations automatically enforce the Pauli exclusion principle (two creation operators applied twice give zero) and reinterpret the Dirac equation's troubling negative-energy solutions as genuine antiparticle creation operators, resolving the problem Dirac's original one-particle equation could only patch over.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

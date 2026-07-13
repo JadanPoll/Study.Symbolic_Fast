@@ -1,0 +1,10 @@
+{
+  "id": "chsh_bell_inequality",
+  "name": "CHSH / Bell Inequality",
+  "latex": "S = E(a,b) - E(a,b') + E(a',b) + E(a',b') ,\\qquad |S| \\le 2\\ \\text{(local)},\\ \\ |S| \\le 2\\sqrt2\\ \\text{(quantum)}",
+  "domain": "Quantum Mechanics",
+  "difficulty": 5,
+  "description": "Bell proved in 1964 that any theory where distant particles carry pre-existing, locally-determined properties (no faster-than-light influence, no true randomness pulled from nowhere) must obey this bound -- Clauser, Horne, Shimony, and Holt turned it into the actually-testable CHSH form in 1969. Real experiments (Aspect 1982 through the loophole-free tests of 2015) consistently measure values above 2, right up toward Tsirelson's quantum bound of 2*sqrt(2) -- a statistical inequality that experimentally rules out an entire category of possible universes, not just a competing theory.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

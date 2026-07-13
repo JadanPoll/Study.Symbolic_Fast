@@ -1,0 +1,1 @@
+Apparently this is a computer science motivated algorithm looking for optimization not under equality but over inequality constraints. but what the heck is a lagrange multiplier. also i dont have a rich intuition on this field of optimizations

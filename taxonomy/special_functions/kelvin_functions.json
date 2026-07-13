@@ -1,0 +1,10 @@
+{
+  "id": "kelvin_functions",
+  "name": "Kelvin Functions",
+  "latex": "\\operatorname{ber}_\\nu(x) + i\\,\\operatorname{bei}_\\nu(x) = J_\\nu\\!\\left(xe^{3\\pi i/4}\\right)",
+  "domain": "Special Functions",
+  "difficulty": 4,
+  "description": "Lord Kelvin introduced these in 1889 studying the skin effect -- the tendency of alternating current to crowd toward the outer surface of a conductor rather than distributing evenly through its cross-section. They're just Bessel functions evaluated along a rotated (45-degree) ray in the complex plane, but that rotation is exactly what's needed to solve the specific differential equation governing AC current density in a cylindrical wire, splitting neatly into real (ber) and imaginary (bei) parts.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "ohms_law",
+  "name": "Ohm's Law",
+  "latex": "V = IR",
+  "domain": "Electromagnetism",
+  "difficulty": 1,
+  "description": "Ohm published this relation in 1827 after years of careful experiments with wires of different lengths and thicknesses, at a time when the very idea of a stable, material-independent 'resistance' wasn't yet established -- his work was initially dismissed by contemporaries as too simplistic to be physically meaningful. It's the single equation every circuit analysis in physics and engineering ultimately reduces to.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

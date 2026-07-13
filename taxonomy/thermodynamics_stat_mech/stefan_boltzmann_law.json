@@ -1,0 +1,10 @@
+{
+  "id": "stefan_boltzmann_law",
+  "name": "Stefan-Boltzmann Law",
+  "latex": "j^\\star = \\sigma T^4",
+  "domain": "Thermodynamics & Statistical Mechanics",
+  "difficulty": 2,
+  "description": "Stefan found the fourth-power temperature dependence of radiated power experimentally in 1879; his student Boltzmann derived it theoretically from thermodynamic arguments five years later, before quantum theory even existed. It's the equation behind estimating a star's luminosity from its surface temperature and radius, and a key ingredient in Planck's later derivation of the full blackbody spectrum.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

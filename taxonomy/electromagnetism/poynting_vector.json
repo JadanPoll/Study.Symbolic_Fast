@@ -1,0 +1,10 @@
+{
+  "id": "poynting_vector",
+  "name": "Poynting Vector",
+  "latex": "\\vec S = \\frac{1}{\\mu_0}\\vec E \\times \\vec B",
+  "domain": "Electromagnetism",
+  "difficulty": 3,
+  "description": "Poynting asked in 1884 where the energy carried by an electromagnetic wave actually flows, and found this cross product of the electric and magnetic fields gives the direction and rate of energy transport -- the reason sunlight delivers power to your skin, and why a solar panel is oriented perpendicular to incoming light rather than parallel to it.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

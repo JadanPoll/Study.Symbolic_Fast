@@ -1,0 +1,10 @@
+{
+  "id": "relativistic_velocity_addition",
+  "name": "Relativistic Velocity Addition",
+  "latex": "u = \\frac{u'+v}{1+\\frac{u'v}{c^2}}",
+  "domain": "Relativity",
+  "difficulty": 3,
+  "description": "Simple Galilean addition of velocities (just add them) would let two sub-light speeds sum past c, violating the second postulate of relativity. Einstein derived this formula in his original 1905 paper specifically to fix that -- it guarantees adding any two velocities each below c always yields a result still below c, with light itself (v=c) as the fixed point that never changes no matter what it's added to.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

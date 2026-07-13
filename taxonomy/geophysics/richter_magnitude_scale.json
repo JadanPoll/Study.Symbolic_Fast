@@ -1,0 +1,10 @@
+{
+  "id": "richter_magnitude_scale",
+  "name": "Richter Magnitude Scale",
+  "latex": "M_L = \\log_{10}(A) - \\log_{10}(A_0)",
+  "domain": "Geophysics",
+  "difficulty": 2,
+  "description": "Richter developed this in 1935 with Beno Gutenberg, specifically needing a practical, standardized way to compare earthquake sizes recorded on different seismographs at different distances from the epicenter -- the logarithm means each whole-number increase represents a roughly tenfold jump in measured wave amplitude. Because energy release scales even faster than amplitude, a magnitude 7 earthquake releases roughly 31 times more energy than a magnitude 6, not just 10 times -- a fact that regularly surprises people reading the scale as if it were linear.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

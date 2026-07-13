@@ -1,0 +1,10 @@
+{
+  "id": "dirac_equation",
+  "name": "Dirac Equation",
+  "latex": "(i\\hbar\\gamma^\\mu\\partial_\\mu - mc)\\psi = 0",
+  "domain": "Quantum Mechanics",
+  "difficulty": 5,
+  "description": "Dirac went looking in 1928 for a relativistic wave equation that was first-order in time (unlike Klein-Gordon) so it would admit a sensible probability density, and found he needed 4x4 matrices instead of scalars -- electron spin fell out of the mathematics unforced, rather than being added by hand as it had been in the non-relativistic theory. The equation's negative-energy solutions led Dirac to predict antimatter, confirmed with the discovery of the positron in 1932.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

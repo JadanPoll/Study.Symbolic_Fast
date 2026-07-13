@@ -1,0 +1,10 @@
+{
+  "id": "covariance_definition",
+  "name": "Covariance",
+  "latex": "\\operatorname{Cov}(X,Y) = E[(X-\\mu_X)(Y-\\mu_Y)]",
+  "domain": "Probability & Statistics",
+  "difficulty": 2,
+  "description": "The natural two-variable generalization of variance, measuring whether two random variables tend to deviate from their means in the same direction (positive covariance), opposite directions (negative), or with no consistent relationship at all (near zero). It's the quantity that appears directly in the Price equation and Fisher's fundamental theorem already in this collection -- both fundamentally statements about the covariance between a trait and fitness.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

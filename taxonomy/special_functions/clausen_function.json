@@ -1,0 +1,10 @@
+{
+  "id": "clausen_function",
+  "name": "Clausen Function",
+  "latex": "\\operatorname{Cl}_2(\\theta) = -\\int_0^\\theta \\ln\\left|2\\sin\\frac{t}{2}\\right|dt = \\sum_{n=1}^\\infty \\frac{\\sin(n\\theta)}{n^2}",
+  "domain": "Special Functions",
+  "difficulty": 4,
+  "description": "Clausen introduced this in 1832 as a real-valued sibling of the dilogarithm already in this collection, obtained by taking the imaginary part of Li_2(e^{i theta}). Like the dilogarithm, its special values compute genuine geometric quantities -- Cl_2(pi/3) in particular gives the volume of the regular ideal hyperbolic tetrahedron, the simplest possible hyperbolic 3-manifold building block, directly in closed form.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

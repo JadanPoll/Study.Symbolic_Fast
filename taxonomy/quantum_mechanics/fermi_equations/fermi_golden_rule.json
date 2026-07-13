@@ -1,0 +1,10 @@
+{
+  "id": "fermi_golden_rule",
+  "name": "Fermi's Golden Rule",
+  "latex": "\\Gamma_{i\\to f} = \\frac{2\\pi}{\\hbar}\\,|\\langle f|V|i\\rangle|^2\\,\\rho(E_f)",
+  "domain": "Quantum Mechanics > Fermi Equations",
+  "difficulty": 4,
+  "description": "In quantum physics, Fermi's golden rule is a formula that describes the transition rate (the probability of a transition per unit time) from one energy eigenstate of a quantum system to a group of energy eigenstates in a continuum, as a result of a weak perturbation. This transition rate is effectively independent of time (so long as the strength of the perturbation is independent of time) and is proportional to the strength of the coupling between the initial and final states of the system (described by the square of the matrix element of the perturbation) as well as the density of states. It is also applicable when the final state is discrete, i.e. it is not part of a continuum, if there is some decoherence in the process, like relaxation or collision of the atoms, or like noise in the perturbation, in which case the density of states is replaced by the reciprocal of the decoherence bandwidth.",
+  "source": "ai_generated",
+  "added": "2026-07-09"
+}

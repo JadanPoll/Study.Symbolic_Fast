@@ -1,0 +1,10 @@
+{
+  "id": "gradient_descent_update",
+  "name": "Gradient Descent Update Rule",
+  "latex": "\\theta_{t+1} = \\theta_t - \\eta\\,\\nabla_\\theta L(\\theta_t)",
+  "domain": "Optimization & Machine Learning",
+  "difficulty": 1,
+  "description": "Take a step downhill, scaled by a learning rate you don't fully trust. Too small a learning rate can get stuck or crawl; too large can overshoot and diverge -- there's no safe direction to push it, only a real trade-off.",
+  "source": "seed",
+  "added": "2026-07-09"
+}

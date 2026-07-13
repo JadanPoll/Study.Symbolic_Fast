@@ -1,0 +1,20 @@
+{
+  "pending": [
+    {
+      "ref": "information_theory/von_neumann_entropy",
+      "target": "thought"
+    }
+  ],
+  "processed": [
+    {
+      "ref": "fluid_dynamics/navier_stokes_momentum",
+      "target": "description",
+      "date": "2026-07-10"
+    },
+    {
+      "ref": "information_theory/shannon_hartley_capacity",
+      "target": "thought",
+      "date": "2026-07-10"
+    }
+  ]
+}

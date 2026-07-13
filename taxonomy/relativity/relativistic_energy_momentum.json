@@ -1,0 +1,10 @@
+{
+  "id": "relativistic_energy_momentum",
+  "name": "Relativistic Energy-Momentum Relation",
+  "latex": "E^2 = (pc)^2 + (mc^2)^2",
+  "domain": "Relativity",
+  "difficulty": 3,
+  "description": "The general relation behind Einstein's famous E=mc^2, which is only the special case of a particle at rest (p=0). This form is what makes massless particles like photons sensible in relativity -- setting m=0 gives E=pc directly, a momentum-energy relation with no analogue in Newtonian mechanics, where momentum requires mass.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

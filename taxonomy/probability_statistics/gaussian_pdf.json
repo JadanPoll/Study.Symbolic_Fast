@@ -1,0 +1,10 @@
+{
+  "id": "gaussian_pdf",
+  "name": "Gaussian (Normal) Distribution",
+  "latex": "f(x) = \\frac{1}{\\sigma\\sqrt{2\\pi}}\\,e^{-\\frac{(x-\\mu)^2}{2\\sigma^2}}",
+  "domain": "Probability & Statistics",
+  "difficulty": 2,
+  "description": "A negative squared distance from the mean, divided by twice the variance, wrapped in an exponential. It's a density, not a probability -- it can exceed 1 for small sigma, and only becomes an actual probability after integrating over an interval.",
+  "source": "seed",
+  "added": "2026-07-09"
+}

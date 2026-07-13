@@ -1,0 +1,10 @@
+{
+  "id": "fermi_energy",
+  "name": "Fermi Energy",
+  "latex": "E_F = \\frac{\\hbar^2}{2m}\\left(3\\pi^2 n\\right)^{2/3}",
+  "domain": "Materials Science",
+  "difficulty": 4,
+  "description": "Falls directly out of applying the Pauli exclusion principle to a gas of free electrons at absolute zero: since no two electrons can occupy the same quantum state, they're forced to stack up into successively higher momentum states even at zero temperature, filling everything up to this energy. It's the reason metals conduct electricity essentially unchanged across a wide range of everyday temperatures -- the Fermi energy in a typical metal corresponds to tens of thousands of kelvin, so ordinary thermal energy barely perturbs the electron sea at all.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

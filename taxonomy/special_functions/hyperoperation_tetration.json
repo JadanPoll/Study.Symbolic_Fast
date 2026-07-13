@@ -1,0 +1,10 @@
+{
+  "id": "hyperoperation_tetration",
+  "name": "Tetration",
+  "latex": "{}^{n}a = \\underbrace{a^{a^{\\cdot^{\\cdot^{a}}}}}_{n\\text{ copies of }a}",
+  "domain": "Special Functions",
+  "difficulty": 3,
+  "description": "Goodstein named and formalized the hyperoperation hierarchy in 1947 -- addition, then repeated addition (multiplication), then repeated multiplication (exponentiation), then repeated exponentiation (tetration), each level built by iterating the one before. Tetration for non-integer heights n still has no universally agreed-upon definition (several genuinely different, all reasonable, extensions have been proposed and none has become standard) -- a rare case of a completely elementary-looking operation that mathematics still hasn't fully settled how to extend.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

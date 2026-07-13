@@ -1,0 +1,10 @@
+{
+  "id": "wigner_3j_symbol",
+  "name": "Wigner 3j Symbol",
+  "latex": "\\begin{pmatrix}j_1&j_2&j_3\\\\m_1&m_2&m_3\\end{pmatrix}",
+  "domain": "Special Functions",
+  "difficulty": 5,
+  "description": "Wigner introduced these in 1927 while working out how to add two quantum angular momenta together; the 3j symbol is a more symmetric repackaging of the earlier Clebsch-Gordan coefficients, treating all three angular momenta on equal footing rather than singling one out as the result. It's the basic building block of the angular-momentum recoupling machinery used throughout atomic, nuclear, and particle spectroscopy to work out which combinations of quantum states are allowed to combine.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

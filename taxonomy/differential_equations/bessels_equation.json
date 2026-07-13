@@ -1,0 +1,10 @@
+{
+  "id": "bessels_equation",
+  "name": "Bessel's Equation",
+  "latex": "x^2y'' + xy' + (x^2 - n^2)y = 0",
+  "domain": "Differential Equations",
+  "difficulty": 4,
+  "description": "Bessel encountered these functions in 1824 while working out Kepler's problem of planetary motion, though Daniel Bernoulli had used special cases decades earlier studying oscillating chains. It's the equation that falls out of Laplace's or the wave equation whenever a problem has circular or cylindrical symmetry -- solving for the vibrations of a circular drumhead means solving this, not the more familiar sines and cosines of a rectangular one.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

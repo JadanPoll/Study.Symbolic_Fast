@@ -1,0 +1,10 @@
+{
+  "id": "associated_legendre_functions",
+  "name": "Associated Legendre Functions",
+  "latex": "(1-x^2)\\frac{d^2y}{dx^2} - 2x\\frac{dy}{dx} + \\left[l(l+1) - \\frac{m^2}{1-x^2}\\right]y = 0",
+  "domain": "Special Functions",
+  "difficulty": 4,
+  "description": "A direct generalization of Legendre's equation already in this collection, adding the extra parameter m needed the moment a problem with spherical symmetry isn't perfectly axisymmetric -- which is almost always. These functions, not the plain Legendre polynomials, are the actual angular building blocks of spherical harmonics, which in turn are exactly the angular part of the hydrogen atom's orbital shapes (the s, p, d, f orbitals from chemistry) and the basis functions used to describe the Earth's gravitational and magnetic field variations.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

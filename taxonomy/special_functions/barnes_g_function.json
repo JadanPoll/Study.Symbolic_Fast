@@ -1,0 +1,10 @@
+{
+  "id": "barnes_g_function",
+  "name": "Barnes G-function",
+  "latex": "G(z+1) = \\Gamma(z)\\,G(z)",
+  "domain": "Special Functions",
+  "difficulty": 4,
+  "description": "Barnes introduced this in 1900 as the natural next step up a tower that starts with the factorial and continues with the Gamma function -- where Gamma(n+1)=n! packages products, this 'superfactorial' function packages products of Gamma functions themselves, satisfying its own recursive functional equation one level higher. It shows up computing determinants of Laplacians on spheres and in the asymptotic expansion of random matrix partition functions, contexts where an ordinary Gamma function alone isn't a rich enough object.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

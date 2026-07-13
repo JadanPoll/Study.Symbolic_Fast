@@ -1,0 +1,10 @@
+{
+  "id": "prime_number_theorem",
+  "name": "Prime Number Theorem",
+  "latex": "\\pi(x) \\sim \\frac{x}{\\ln x}",
+  "domain": "Number Theory",
+  "difficulty": 4,
+  "description": "Gauss noticed the pattern empirically as a teenager around 1792, just by counting primes in tables, but a real proof took another century: Hadamard and de la Vallee Poussin independently proved it in 1896, both using complex analysis and the Riemann zeta function -- a genuinely strange tool for a statement purely about counting whole numbers. It says the density of primes near x thins out like 1/ln(x), so primes get rarer but never actually run out. The tilde means 'ratio approaches 1,' not 'equals' -- the actual count and the approximation drift apart in absolute terms even as their ratio converges.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

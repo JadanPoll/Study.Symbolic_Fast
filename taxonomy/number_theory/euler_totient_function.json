@@ -1,0 +1,10 @@
+{
+  "id": "euler_totient_function",
+  "name": "Euler's Totient Function",
+  "latex": "\\varphi(n) = n\\prod_{p\\mid n}\\left(1-\\frac{1}{p}\\right)",
+  "domain": "Number Theory",
+  "difficulty": 2,
+  "description": "Euler introduced this in 1763 (Gauss later gave it the phi notation) counting how many integers up to n share no common factor with n -- the quantity that directly generalizes Fermat's Little Theorem already in this collection into Euler's theorem, a^phi(n) = 1 mod n. It's the number that makes RSA encryption work at all: the totient of the product of two large primes is exactly what has to be computed, and kept secret, to generate a working private key.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "brewsters_angle",
+  "name": "Brewster's Angle",
+  "latex": "\\tan\\theta_B = \\frac{n_2}{n_1}",
+  "domain": "Optics & Photonics",
+  "difficulty": 3,
+  "description": "Brewster found experimentally in 1815 that there's a specific angle of incidence at which light polarized parallel to the plane of incidence isn't reflected at all -- only the perpendicular polarization survives, so light reflected at exactly this angle comes out perfectly polarized. It's the physical reason polarized sunglasses are so effective at cutting glare off water or roads: reflected glare off a horizontal surface at a typical viewing angle is close to Brewster's angle, and therefore already strongly polarized before the sunglasses even filter it.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

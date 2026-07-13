@@ -1,0 +1,10 @@
+{
+  "id": "michaelis_menten_equation",
+  "name": "Michaelis-Menten Equation",
+  "latex": "v = \\frac{V_{max}[S]}{K_M + [S]}",
+  "domain": "Chemistry",
+  "difficulty": 3,
+  "description": "Michaelis and Menten built this in 1913 on Victor Henri's earlier work, modeling an enzyme binding its substrate reversibly before converting it to product -- the reaction rate saturates at high substrate concentration because every enzyme molecule is already busy, rather than rising linearly forever. K_M, the substrate concentration at half-maximal rate, remains the standard number pharmacologists quote for how tightly a drug's target enzyme binds it.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

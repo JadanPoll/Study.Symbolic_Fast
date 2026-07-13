@@ -1,0 +1,10 @@
+{
+  "id": "kirchhoffs_circuit_laws",
+  "name": "Kirchhoff's Circuit Laws",
+  "latex": "\\sum_k I_k = 0 \\ \\text{(node)}, \\qquad \\sum_k V_k = 0\\ \\text{(loop)}",
+  "domain": "Electromagnetism",
+  "difficulty": 1,
+  "description": "Kirchhoff, a 21-year-old student at the time, derived both laws in 1845 as direct consequences of charge conservation (at a junction) and energy conservation (around a loop) -- not new physics, just Maxwell's not-yet-formulated equations' bookkeeping consequences made explicit and usable. Together they're still the two rules every circuit, from a simple flashlight to a microprocessor, is analyzed with.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

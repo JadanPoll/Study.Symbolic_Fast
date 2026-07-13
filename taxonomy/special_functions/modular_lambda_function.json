@@ -1,0 +1,10 @@
+{
+  "id": "modular_lambda_function",
+  "name": "Modular Lambda Function",
+  "latex": "\\lambda(\\tau) = \\frac{\\theta_2(0,\\tau)^4}{\\theta_3(0,\\tau)^4}",
+  "domain": "Special Functions",
+  "difficulty": 5,
+  "description": "Built directly from ratios of the Jacobi theta functions already in this collection, the modular lambda function tracks exactly how an elliptic curve's modulus k^2 changes under the specific subgroup of modular transformations that fix the point at infinity and its immediate neighbors -- a finer-grained invariant than the full j-invariant already in this collection, which only sees the coarser equivalence up to the full modular group. Its values at special points give exactly the 'singular moduli' that make the arithmetic-geometric mean already in this collection compute so remarkably fast.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

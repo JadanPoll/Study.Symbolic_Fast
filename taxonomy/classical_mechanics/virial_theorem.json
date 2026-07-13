@@ -1,0 +1,10 @@
+{
+  "id": "virial_theorem",
+  "name": "Virial Theorem",
+  "latex": "2\\langle T\\rangle = -\\langle U\\rangle",
+  "domain": "Classical Mechanics",
+  "difficulty": 3,
+  "description": "Clausius introduced the 'virial' (from Latin vis, force) in 1870 while relating a gas's average kinetic energy to the internal forces between its molecules. For any bound system under an inverse-square force, time-averaged kinetic and potential energy lock into a fixed ratio -- the same relation astronomers later used to infer that galaxy clusters contain far more mass than what's visibly emitting light, one of the earliest pieces of evidence for dark matter.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

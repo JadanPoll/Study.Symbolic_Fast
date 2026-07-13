@@ -1,0 +1,10 @@
+{
+  "id": "spacetime_interval",
+  "name": "Spacetime Interval",
+  "latex": "ds^2 = -c^2dt^2 + dx^2 + dy^2 + dz^2",
+  "domain": "Relativity",
+  "difficulty": 3,
+  "description": "Hermann Minkowski's 1908 reformulation of special relativity, presented in a lecture whose opening line ('Henceforth space by itself, and time by itself, are doomed to fade away into mere shadows') became one of the most quoted moments in physics history. The interval combines space and time into a single four-dimensional geometric object, and the minus sign on the time term is the entire content of the theory packed into one symbol -- it's why spacetime geometry differs from ordinary Euclidean geometry, and why some intervals are 'timelike' (crossable by a slower-than-light object) and others 'spacelike' (never crossable).",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "poissons_equation",
+  "name": "Poisson's Equation",
+  "latex": "\\nabla^2 \\phi = -\\frac{\\rho}{\\varepsilon_0}",
+  "domain": "Differential Equations",
+  "difficulty": 3,
+  "description": "Poisson generalized Laplace's source-free equation around 1813 to include a source term -- here charge density -- making it the equation that determines electrostatic potential wherever charge is present, with Laplace's equation as the special charge-free case. The same structure reappears in Newtonian gravity (mass density sourcing gravitational potential) and steady-state diffusion with a continuous source.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

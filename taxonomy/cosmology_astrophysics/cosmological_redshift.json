@@ -1,0 +1,10 @@
+{
+  "id": "cosmological_redshift",
+  "name": "Cosmological Redshift",
+  "latex": "1 + z = \\frac{a(t_{obs})}{a(t_{emit})}",
+  "domain": "Cosmology & Astrophysics",
+  "difficulty": 3,
+  "description": "The redshift z of light from a distant galaxy isn't a Doppler shift from the galaxy physically moving through space -- it's a stretching of the light's wavelength caused by space itself expanding while the light is in transit, captured here as the ratio of the universe's scale factor a(t) at the moment of observation versus the moment of emission. The distinction matters: a true Doppler shift is bounded by the speed of light, but cosmological redshift isn't, since it tracks geometry, not velocity through space -- exactly how the most distant observed galaxies can have z > 10 despite nothing ever moving faster than light.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

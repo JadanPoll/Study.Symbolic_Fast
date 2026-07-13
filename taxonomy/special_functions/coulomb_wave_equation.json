@@ -1,0 +1,10 @@
+{
+  "id": "coulomb_wave_equation",
+  "name": "Coulomb Wave Equation",
+  "latex": "\\frac{d^2w}{d\\rho^2} + \\left(1 - \\frac{2\\eta}{\\rho} - \\frac{\\ell(\\ell+1)}{\\rho^2}\\right)w = 0",
+  "domain": "Special Functions",
+  "difficulty": 4,
+  "description": "The radial Schrodinger equation for a charged particle scattering off a Coulomb potential -- unlike the bound-state hydrogen problem (solved by Kummer's confluent hypergeometric function above), this is the scattering version, describing an incoming particle that isn't captured into an orbit. Its regular and irregular solutions are the standard tool for computing nuclear and Rutherford-style charged-particle scattering cross-sections.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

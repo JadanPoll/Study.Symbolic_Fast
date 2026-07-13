@@ -1,0 +1,10 @@
+{
+  "id": "lc_resonance_frequency",
+  "name": "LC Resonance Frequency",
+  "latex": "\\omega_{res} = \\frac{1}{\\sqrt{LC}}",
+  "domain": "Electromagnetism",
+  "difficulty": 2,
+  "description": "Thomson (Lord Kelvin) worked out the oscillation frequency of a charged capacitor discharging through an inductor in 1853, recognizing it as mathematically identical to a mass on a spring -- energy sloshing between the capacitor's electric field and the inductor's magnetic field exactly like kinetic and potential energy in a mechanical oscillator. It's the equation every radio tuner uses: varying C (or L) shifts which frequency the circuit resonates with, and therefore which station gets picked out of the air.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "cauchy_integral_formula",
+  "name": "Cauchy Integral Formula",
+  "latex": "f(a) = \\frac{1}{2\\pi i}\\oint_C \\frac{f(z)}{z-a}\\,dz",
+  "domain": "Complex Analysis",
+  "difficulty": 4,
+  "description": "Cauchy developed this in the 1820s-30s building complex analysis into a rigorous field, and it says something with no counterpart in real calculus: the value of a holomorphic function anywhere inside a closed loop is completely determined by its values on the loop's boundary alone. Knowing the boundary is enough to reconstruct the entire interior. This is the source of essentially every 'rigid' property of holomorphic functions -- why they're automatically smooth, why they equal their own Taylor series, why you can extract derivatives of any order just by integrating.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

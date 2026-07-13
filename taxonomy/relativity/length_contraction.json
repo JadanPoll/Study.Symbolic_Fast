@@ -1,0 +1,10 @@
+{
+  "id": "length_contraction",
+  "name": "Length Contraction",
+  "latex": "L = L_0\\sqrt{1-\\frac{v^2}{c^2}}",
+  "domain": "Relativity",
+  "difficulty": 2,
+  "description": "FitzGerald and Lorentz independently proposed this contraction in the 1890s as an ad hoc fix to explain the null result of the Michelson-Morley experiment (no detectable ether wind); Einstein's 1905 special relativity re-derived the same formula as a direct geometric consequence of his two postulates, with no ether needed. A rod moving relative to an observer measures shorter along its direction of motion -- not an illusion, but a fact about how different observers slice up spacetime into 'space' and 'time.'",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

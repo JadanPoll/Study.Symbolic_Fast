@@ -1,0 +1,10 @@
+{
+  "id": "vant_hoff_equation",
+  "name": "van't Hoff Equation",
+  "latex": "\\frac{d\\ln K}{dT} = \\frac{\\Delta H^\\circ}{RT^2}",
+  "domain": "Chemistry",
+  "difficulty": 3,
+  "description": "van't Hoff derived this in 1884 (part of the work that won him the first Nobel Prize in Chemistry, 1901) linking a reaction's equilibrium constant to temperature through its enthalpy change -- a direct chemical-kinetics cousin of the Clausius-Clapeyron relation already in this collection. Plotting ln K against 1/T gives a straight line whose slope is -deltaH/R, the standard lab technique for measuring a reaction's enthalpy without ever measuring heat directly.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

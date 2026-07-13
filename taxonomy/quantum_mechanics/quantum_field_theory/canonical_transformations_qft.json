@@ -1,0 +1,10 @@
+{
+  "id": "canonical_transformations_qft",
+  "name": "Canonical Transformations",
+  "latex": "\\{Q_i,P_j\\} = \\delta_{ij},\\quad K = H + \\frac{\\partial F}{\\partial t}",
+  "domain": "Quantum Mechanics > Quantum Field Theory",
+  "difficulty": 4,
+  "description": "Jacobi developed this machinery in 1837, building on Hamilton's work, to find changes of phase-space coordinates that leave Hamilton's equations looking exactly the same form even though the Hamiltonian itself changes -- the defining test is whether the fundamental Poisson brackets between the new coordinates are preserved. It is the classical-mechanics ancestor of the unitary transformations used in quantum mechanics and the symplectic geometry underlying modern classical field theory.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

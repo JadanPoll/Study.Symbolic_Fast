@@ -1,0 +1,10 @@
+{
+  "id": "nernst_equation",
+  "name": "Nernst Equation",
+  "latex": "E = E^\\circ - \\frac{RT}{nF}\\ln Q",
+  "domain": "Chemistry",
+  "difficulty": 3,
+  "description": "Walther Nernst derived this in 1889 as part of the work that won him the 1920 Nobel Prize in Chemistry, connecting the voltage of an electrochemical cell to the concentrations of the species actually reacting inside it. The standard potential E-naught is what you'd measure under fixed reference conditions; the correction term captures how far the actual concentrations (folded into the reaction quotient Q) have drifted from that reference. It's the equation that makes pH meters, batteries under load, and biological membrane potentials (neurons run on a Nernst-equation voltage across their membrane) all quantitatively predictable.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

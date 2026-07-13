@@ -1,0 +1,10 @@
+{
+  "id": "fisher_information",
+  "name": "Fisher Information",
+  "latex": "I(\\theta) = E\\left[\\left(\\frac{\\partial}{\\partial\\theta}\\log f(X;\\theta)\\right)^2\\right]",
+  "domain": "Information Theory",
+  "difficulty": 4,
+  "description": "Fisher introduced this in 1925 as a way to quantify how much a random sample actually tells you about an unknown parameter -- large Fisher information means the likelihood is sharply peaked, so the data pins the parameter down tightly. It sets the Cramer-Rao lower bound on how precise any unbiased estimator can possibly be, and resurfaces a century later as the natural metric on the space of probability distributions in information geometry.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

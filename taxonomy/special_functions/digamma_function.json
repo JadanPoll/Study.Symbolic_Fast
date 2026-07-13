@@ -1,0 +1,10 @@
+{
+  "id": "digamma_function",
+  "name": "Digamma Function",
+  "latex": "\\psi(z) = \\frac{d}{dz}\\ln\\Gamma(z) = \\frac{\\Gamma'(z)}{\\Gamma(z)}",
+  "domain": "Special Functions",
+  "difficulty": 3,
+  "description": "The logarithmic derivative of the Gamma function, studied since Gauss and Legendre in the early 1800s as the natural tool for handling sums and asymptotics involving Gamma without having to differentiate the (much less tractable) Gamma function directly. Its value at integers, psi(n) = -gamma + sum_{k=1}^{n-1} 1/k, ties the Euler-Mascheroni constant directly to the harmonic series -- one of the cleanest bridges between a 'mysterious' constant and ordinary arithmetic.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

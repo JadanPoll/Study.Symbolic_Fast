@@ -1,0 +1,10 @@
+{
+  "id": "laurent_series",
+  "name": "Laurent Series",
+  "latex": "f(z) = \\sum_{n=-\\infty}^{\\infty} a_n (z-z_0)^n",
+  "domain": "Complex Analysis",
+  "difficulty": 4,
+  "description": "Laurent published this generalization of the Taylor series in 1843 (Weierstrass reportedly found essentially the same result earlier but never published it) specifically to handle functions with singularities, which an ordinary Taylor series can't represent. Allowing negative powers of (z-z_0) captures the function's behavior right around a pole, and the coefficient of the 1/(z-z_0) term is exactly the residue used in the residue theorem.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

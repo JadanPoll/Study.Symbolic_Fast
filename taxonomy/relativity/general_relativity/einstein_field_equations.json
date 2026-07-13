@@ -1,0 +1,10 @@
+{
+  "id": "einstein_field_equations",
+  "name": "Einstein Field Equations",
+  "latex": "G_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = \\frac{8\\pi G}{c^4} T_{\\mu\\nu}",
+  "domain": "Relativity > General Relativity",
+  "difficulty": 5,
+  "description": "Einstein spent nearly a decade (1907-1915) trying to extend special relativity to include gravity, racing mathematician David Hilbert to the finish in November 1915. The core idea, reportedly his 'happiest thought': a person in free fall feels no gravity at all, so gravity isn't really a force -- it's the curvature of spacetime itself, matter tells spacetime how to curve while curved spacetime tells matter how to move. The left side (built from spacetime's curvature) is set equal to the right side (the distribution of matter and energy) -- geometry equals mass, in one line. The cosmological constant Lambda was added to allow a static universe, which Einstein later called his 'biggest blunder' -- until it turned out decades later to be real, driving the universe's accelerating expansion.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

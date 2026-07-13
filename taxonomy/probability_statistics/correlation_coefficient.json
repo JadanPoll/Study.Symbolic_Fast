@@ -1,0 +1,10 @@
+{
+  "id": "correlation_coefficient",
+  "name": "Pearson Correlation Coefficient",
+  "latex": "\\rho_{X,Y} = \\frac{\\operatorname{Cov}(X,Y)}{\\sigma_X \\sigma_Y}",
+  "domain": "Probability & Statistics",
+  "difficulty": 2,
+  "description": "Galton developed the underlying idea in the 1880s studying heredity (his 'regression to the mean' work on parent and offspring heights); Pearson formalized the modern normalized formula in 1895. Dividing covariance by both variables' standard deviations rescales it into a fixed, unitless range between -1 and 1, which is exactly what lets a correlation from one field (say, ice cream sales and temperature) be compared directly and meaningfully against a correlation from a completely different field.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

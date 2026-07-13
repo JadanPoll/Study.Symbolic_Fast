@@ -1,0 +1,10 @@
+{
+  "id": "geodesic_equation",
+  "name": "Geodesic Equation",
+  "latex": "\\frac{d^2x^\\mu}{d\\tau^2} + \\Gamma^\\mu_{\\alpha\\beta}\\frac{dx^\\alpha}{d\\tau}\\frac{dx^\\beta}{d\\tau} = 0",
+  "domain": "Relativity > General Relativity",
+  "difficulty": 5,
+  "description": "Einstein's central reframing of gravity in 1915: a free-falling object isn't being pulled by a force at all, it's simply moving in a straight line through curved spacetime -- this equation is the precise definition of 'straight' (a geodesic) in a curved geometry, with the Christoffel symbols encoding exactly how the geometry is curved. Planetary orbits, light bending around the sun, and objects falling toward Earth are all solutions of this one equation in different curved geometries.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

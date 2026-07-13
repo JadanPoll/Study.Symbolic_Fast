@@ -1,0 +1,10 @@
+{
+  "id": "yang_mills_field_strength",
+  "name": "Yang-Mills Equations",
+  "latex": "D_\\mu F^{\\mu\\nu} = J^\\nu,\\qquad F_{\\mu\\nu} = \\partial_\\mu A_\\nu - \\partial_\\nu A_\\mu + ig[A_\\mu,A_\\nu]",
+  "domain": "Quantum Mechanics > Quantum Field Theory",
+  "difficulty": 5,
+  "description": "Yang and Mills generalized Maxwell's equations in 1954 by asking what electromagnetism looks like if the underlying symmetry group is non-abelian (its generators don't commute) rather than the simple U(1) of ordinary electric charge -- the extra commutator term is entirely new physics with no electromagnetic analogue, and it's what lets the gauge bosons themselves carry the charge they mediate (gluons interact with other gluons; photons don't interact with other photons). This one generalization is the mathematical skeleton underneath both the strong force (QCD) and the electroweak force, and whether the theory has a 'mass gap' remains one of the seven unsolved Clay Millennium Prize problems.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

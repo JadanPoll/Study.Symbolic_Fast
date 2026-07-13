@@ -1,0 +1,10 @@
+{
+  "id": "coulombs_law",
+  "name": "Coulomb's Law",
+  "latex": "\\vec E(\\vec r) = \\frac{q}{4\\pi\\varepsilon_0 r^2}\\hat r",
+  "domain": "Electromagnetism",
+  "difficulty": 1,
+  "description": "Coulomb measured the inverse-square force between charged spheres with a torsion balance in 1785, adapting the same instrument Cavendish had used for gravity -- direct experimental confirmation that electric force falls off exactly like gravity does, despite the two forces differing in strength by roughly 40 orders of magnitude.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

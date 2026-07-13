@@ -1,0 +1,10 @@
+{
+  "id": "noether_conserved_current",
+  "name": "Noether's Theorem",
+  "latex": "\\frac{d}{dt}\\left(\\sum_i \\frac{\\partial L}{\\partial \\dot q_i}\\,\\delta q_i\\right) = 0",
+  "domain": "Classical Mechanics",
+  "difficulty": 4,
+  "description": "The bridge from continuous symmetry to conservation law. A time-derivative of a momentum-like slope paired with a small symmetry shift, set to zero -- whatever quantity sits inside stays constant. What's conserved depends entirely on which symmetry you plug in: time-translation gives energy, spatial translation gives momentum, rotation gives angular momentum. Not a single fact, a generator of facts.",
+  "source": "seed",
+  "added": "2026-07-09"
+}

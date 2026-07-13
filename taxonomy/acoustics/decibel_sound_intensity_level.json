@@ -1,0 +1,10 @@
+{
+  "id": "decibel_sound_intensity_level",
+  "name": "Sound Intensity Level (Decibel Scale)",
+  "latex": "L = 10\\log_{10}\\!\\left(\\frac{I}{I_0}\\right)\\ \\text{dB}",
+  "domain": "Acoustics",
+  "difficulty": 2,
+  "description": "Bell Labs engineers introduced the decibel around 1924 (named for Alexander Graham Bell) specifically because human hearing perceives loudness roughly logarithmically, not linearly -- a sound with ten times the physical intensity is perceived as only modestly, not ten times, louder. The logarithmic scale is also just practically necessary: the ratio between the quietest audible sound and a jet engine at close range spans about 13 orders of magnitude in raw intensity, an unwieldy range to work with directly.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

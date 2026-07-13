@@ -1,0 +1,10 @@
+{
+  "id": "drag_equation",
+  "name": "Drag Equation",
+  "latex": "F_d = \\tfrac12\\,\\rho v^2 C_d A",
+  "domain": "Fluid Dynamics",
+  "difficulty": 2,
+  "description": "Formalized in the 19th century as the standard engineering way to package an enormously complicated real fluid-flow problem into one usable number, the drag coefficient C_d, determined empirically or numerically for a given shape. Every aerodynamic and vehicle design decision -- a cyclist's helmet shape, a car's silhouette, a parachute's canopy -- ultimately reduces to minimizing or maximizing this one equation's C_d A term for the application.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

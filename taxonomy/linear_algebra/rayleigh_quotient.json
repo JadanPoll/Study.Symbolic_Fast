@@ -1,0 +1,10 @@
+{
+  "id": "rayleigh_quotient",
+  "name": "Rayleigh Quotient",
+  "latex": "R(A,\\mathbf{x}) = \\frac{\\mathbf{x}^{*}A\\mathbf{x}}{\\mathbf{x}^{*}\\mathbf{x}}",
+  "domain": "Linear Algebra",
+  "difficulty": 3,
+  "description": "How much a vector gets stretched by A in its own direction, normalized by its own length. Only equals a true eigenvalue when x actually is an eigenvector; its max and min over all vectors are exactly the largest and smallest eigenvalues, which is the real reason it's useful for estimation.",
+  "source": "seed",
+  "added": "2026-07-09"
+}

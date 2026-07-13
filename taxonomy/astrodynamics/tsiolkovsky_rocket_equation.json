@@ -1,0 +1,10 @@
+{
+  "id": "tsiolkovsky_rocket_equation",
+  "name": "Tsiolkovsky Rocket Equation",
+  "latex": "\\Delta v = v_e \\ln\\!\\left(\\frac{m_0}{m_f}\\right)",
+  "domain": "Astrodynamics",
+  "difficulty": 3,
+  "description": "Tsiolkovsky derived this in 1903, a self-taught Russian schoolteacher working in relative isolation, laying out the fundamental physics of rocketry decades before any rocket capable of reaching space existed. The logarithmic relationship between mass ratio and achievable velocity change is the harsh mathematical reason multi-stage rockets are unavoidable for reaching orbit -- fuel needed grows exponentially with desired delta-v, so discarding dead mass (spent stages) partway up is a real necessity, not just an engineering convenience.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "pid_controller",
+  "name": "PID Controller",
+  "latex": "u(t) = K_p e(t) + K_i\\int_0^t e(\\tau)\\,d\\tau + K_d\\frac{de(t)}{dt}",
+  "domain": "Control Theory",
+  "difficulty": 3,
+  "description": "Developed through the early-to-mid 20th century (Minorsky's 1922 ship-steering analysis is an early landmark) as engineers needed a general-purpose way to automatically correct a system back toward a target using only its current error, accumulated past error, and rate of change of error. Despite the explosion of more sophisticated modern control techniques, PID controllers -- in exactly this three-term form -- still run the overwhelming majority of real industrial control loops today, from cruise control to thermostats to drone stabilization.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "helmholtz_free_energy",
+  "name": "Helmholtz Free Energy",
+  "latex": "F = U - TS",
+  "domain": "Thermodynamics & Statistical Mechanics",
+  "difficulty": 2,
+  "description": "Helmholtz introduced this in 1882 (building on Gibbs's slightly earlier related work) to answer a specific practical question: at constant temperature and volume, how much of a system's internal energy is actually available to do useful work, versus how much is unavoidably tied up maintaining entropy? A process proceeds spontaneously at constant T and V exactly when it decreases F, which is why it's the natural energy to minimize in condensed-matter and materials physics, where volume is usually the fixed, controlled quantity rather than pressure.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "dirichlet_function",
+  "name": "Dirichlet Function",
+  "latex": "D(x) = \\begin{cases}1 & x\\in\\mathbb Q\\\\ 0 & x\\notin\\mathbb Q\\end{cases}",
+  "domain": "Real Analysis",
+  "difficulty": 3,
+  "description": "Dirichlet introduced this in 1829 as the starkest possible illustration of his own general definition of a function as an arbitrary correspondence, with no requirement that it be expressible by any formula or drawn as any recognizable curve -- deliberately provocative at a time when 'function' still implicitly meant something analytic. It's discontinuous at literally every single real number (between any two reals, however close, sits both a rational and an irrational), yet it's still a perfectly legitimate function by the modern definition, and Lebesgue's later integration theory was built specifically to be able to handle functions this pathological, which Riemann's earlier integral genuinely cannot.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

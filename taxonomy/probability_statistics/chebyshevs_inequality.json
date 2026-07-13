@@ -1,0 +1,10 @@
+{
+  "id": "chebyshevs_inequality",
+  "name": "Chebyshev's Inequality",
+  "latex": "P(|X-\\mu|\\ge k\\sigma) \\le \\frac{1}{k^2}",
+  "domain": "Probability & Statistics",
+  "difficulty": 3,
+  "description": "Chebyshev proved this in 1867 (an earlier, weaker version by Bienayme predates it by decades) as a way to bound how far a random variable can stray from its mean using nothing but its variance -- no assumption of normality or any particular distribution shape required. That generality is the trade-off: the bound is loose for any distribution whose actual shape is known, but it's the tool that makes the law of large numbers provable in the first place.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

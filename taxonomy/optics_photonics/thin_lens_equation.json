@@ -1,0 +1,10 @@
+{
+  "id": "thin_lens_equation",
+  "name": "Thin Lens Equation",
+  "latex": "\\frac{1}{d_o}+\\frac{1}{d_i}=\\frac{1}{f}",
+  "domain": "Optics & Photonics",
+  "difficulty": 1,
+  "description": "A geometric-optics relation known in essentially this form since the 18th century, connecting an object's distance from a lens, its image distance, and the lens's focal length. It's the equation behind focusing any camera or telescope -- moving the lens (changing d_i) until this relation is satisfied for the object distance in front of it is literally what 'focusing' means physically.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

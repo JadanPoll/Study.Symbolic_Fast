@@ -1,0 +1,10 @@
+{
+  "id": "malus_law",
+  "name": "Malus's Law",
+  "latex": "I = I_0\\cos^2\\theta",
+  "domain": "Optics & Photonics",
+  "difficulty": 2,
+  "description": "Malus discovered light's polarization completely by accident in 1808, noticing that sunlight reflected off a window pane, viewed through a calcite crystal, dimmed and brightened as he rotated the crystal -- the first clear evidence that light has an internal directional structure beyond its wavelength and intensity. This equation quantifies exactly how a polarizing filter attenuates already-polarized light depending on the angle theta between the light's polarization and the filter's axis, the mechanism behind polarized sunglasses cutting glare and LCD screens working at all.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

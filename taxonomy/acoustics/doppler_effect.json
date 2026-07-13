@@ -1,0 +1,10 @@
+{
+  "id": "doppler_effect",
+  "name": "Doppler Effect",
+  "latex": "f' = f\\,\\frac{v \\pm v_r}{v \\mp v_s}",
+  "domain": "Acoustics",
+  "difficulty": 2,
+  "description": "Doppler proposed the effect in 1842 for light from binary stars, but it was Buys Ballot who gave it its first solid experimental confirmation in 1845 using sound -- putting trumpeters on a moving train and having musicians with perfect pitch on the platform note the shift as it passed. It's the everyday physical explanation for why a passing ambulance's siren drops in pitch as it goes by, and, applied to light instead of sound, the same equation underlies the cosmological redshift already in this collection.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

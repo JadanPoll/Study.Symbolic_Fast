@@ -1,0 +1,10 @@
+{
+  "id": "godel_incompleteness_sentence",
+  "name": "Godel Sentence (Incompleteness Theorem)",
+  "latex": "G \\iff \\neg\\operatorname{Prov}(\\ulcorner G\\urcorner)",
+  "domain": "Logic & Foundations",
+  "difficulty": 5,
+  "description": "Godel built this sentence in 1931 by encoding 'this statement is not provable' as an actual arithmetic formula about itself, using a numbering scheme (Godel numbering) that lets a formal system talk about its own provability relation as ordinary number theory. The self-reference forces a dilemma no consistent, sufficiently powerful formal system can escape: either G is true and unprovable (the system is incomplete) or G is false and provable (the system is inconsistent) -- ending, in one stroke, Hilbert's program of finding a single complete and consistent formal foundation for all of mathematics.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

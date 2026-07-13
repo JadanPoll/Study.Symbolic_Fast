@@ -1,0 +1,10 @@
+{
+  "id": "mathieus_equation",
+  "name": "Mathieu's function",
+  "latex": "w'' + (a - 2q\\cos 2z)w = 0",
+  "domain": "Special Functions",
+  "difficulty": 4,
+  "description": "Mathieu derived this in 1868 studying the vibrational modes of an elliptical drumhead, where separating the wave equation in elliptic coordinates produces this periodic-coefficient ODE instead of the constant-coefficient equation a circular drum gives. Its solutions govern any system with a periodically-modulated restoring force, including the quantum mechanics of an electron in a periodic crystal lattice and the stability of a pendulum whose pivot is shaken up and down (parametric resonance).",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

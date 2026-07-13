@@ -1,0 +1,10 @@
+{
+  "id": "singular_value_decomposition",
+  "name": "Singular Value Decomposition (SVD)",
+  "latex": "A = U\\Sigma V^{*}",
+  "domain": "Linear Algebra",
+  "difficulty": 3,
+  "description": "Any linear map, even non-square or singular ones, factored into rotate, stretch along fixed axes, rotate again. Easy to conflate with eigendecomposition, but U and V are two different orthogonal bases -- input space, output space -- not one shared eigenbasis, which is why SVD works on everything and plain eigendecomposition doesn't.",
+  "source": "seed",
+  "added": "2026-07-09"
+}

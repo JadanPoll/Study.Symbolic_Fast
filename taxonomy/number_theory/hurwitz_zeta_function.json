@@ -1,0 +1,10 @@
+{
+  "id": "hurwitz_zeta_function",
+  "name": "Hurwitz Zeta Function",
+  "latex": "\\zeta(s,q) = \\sum_{n=0}^\\infty \\frac{1}{(n+q)^s}",
+  "domain": "Number Theory",
+  "difficulty": 4,
+  "description": "Hurwitz generalized Riemann's zeta function in 1882 by adding an offset parameter q to the denominator, recovering the ordinary Riemann zeta function exactly at q=1. That one extra parameter turns out to unify an enormous family of related functions -- the polygamma functions, the Lerch transcendent, and Dirichlet L-functions can all be written as special cases or simple combinations of this single two-parameter object.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

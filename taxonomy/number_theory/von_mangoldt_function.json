@@ -1,0 +1,10 @@
+{
+  "id": "von_mangoldt_function",
+  "name": "Von Mangoldt Function",
+  "latex": "\\Lambda(n) = \\begin{cases}\\log p & n=p^k \\text{ for a prime } p\\\\ 0 & \\text{otherwise}\\end{cases}",
+  "domain": "Number Theory",
+  "difficulty": 3,
+  "description": "Von Mangoldt introduced this in 1895 specifically to give Chebyshev's earlier prime-counting work a clean analytic form, weighting prime powers by the logarithm of their prime base rather than just counting them. Summing this function up to x gives Chebyshev's psi function, whose asymptotic growth rate is essentially equivalent to the prime number theorem -- the function is a purpose-built tool for translating between 'how primes are distributed' and 'how the Riemann zeta function's zeros are distributed.'",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

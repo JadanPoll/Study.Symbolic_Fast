@@ -1,0 +1,10 @@
+{
+  "id": "beer_lambert_law",
+  "name": "Beer-Lambert Law",
+  "latex": "A = \\varepsilon \\ell c",
+  "domain": "Chemistry",
+  "difficulty": 1,
+  "description": "Bouguer noted the exponential attenuation of light through a medium in 1729; Lambert (1760) and Beer (1852) separately extended it, Beer specifically adding the linear dependence on solute concentration. It's the equation behind every spectrophotometer in a chemistry lab -- shine light through a sample, measure how much is absorbed, and read off the concentration directly, without ever separating or weighing anything.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

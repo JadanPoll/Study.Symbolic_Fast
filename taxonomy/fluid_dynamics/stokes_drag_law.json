@@ -1,0 +1,10 @@
+{
+  "id": "stokes_drag_law",
+  "name": "Stokes' Law",
+  "latex": "F_d = 6\\pi\\mu r v",
+  "domain": "Fluid Dynamics",
+  "difficulty": 2,
+  "description": "Stokes derived this in 1851 for the drag on a sphere moving slowly through a viscous fluid, solving the full Navier-Stokes equations in the low-Reynolds-number limit where inertial terms are negligible. Millikan used exactly this law decades later to relate the terminal velocity of falling oil droplets to their size in his oil-drop experiment measuring the charge of the electron.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

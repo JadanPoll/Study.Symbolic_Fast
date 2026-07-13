@@ -1,0 +1,10 @@
+{
+  "id": "hermite_equation",
+  "name": "Hermite's Equation",
+  "latex": "y'' - 2xy' + 2n y = 0",
+  "domain": "Special Functions",
+  "difficulty": 3,
+  "description": "Hermite studied these polynomials in the 1860s in the context of approximation theory, well before quantum mechanics existed to give them their most famous application. Their appearance is what gives the quantum harmonic oscillator's wavefunctions their characteristic shape -- a Gaussian envelope multiplied by a Hermite polynomial, with the polynomial's degree fixing the number of nodes in each energy eigenstate.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

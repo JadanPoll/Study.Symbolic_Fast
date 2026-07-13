@@ -1,0 +1,10 @@
+{
+  "id": "binomial_distribution",
+  "name": "Binomial Distribution",
+  "latex": "P(X=k) = \\binom{n}{k}p^k(1-p)^{n-k}",
+  "domain": "Probability & Statistics",
+  "difficulty": 2,
+  "description": "Jacob Bernoulli worked out the underlying combinatorics in Ars Conjectandi (1713), the same work that contains his law of large numbers -- the distribution answers exactly how many successes to expect from n independent yes/no trials, each with the same success probability p. It's the discrete ancestor both the normal distribution (via the de Moivre-Laplace theorem, for large n) and the Poisson distribution (for small p and large n) are derived from as limiting approximations.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

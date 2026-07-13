@@ -1,0 +1,10 @@
+{
+  "id": "integrated_rate_law_first_order",
+  "name": "First-Order Integrated Rate Law",
+  "latex": "[A]_t = [A]_0 e^{-kt}",
+  "domain": "Chemistry",
+  "difficulty": 2,
+  "description": "Derived directly by integrating the differential rate law d[A]/dt = -k[A], the same exponential-decay mathematics that governs radioactive decay -- Rutherford and Soddy's 1902 discovery of radioactive half-life used exactly this structure, arrived at independently of chemical kinetics. It's the reason every first-order process, chemical or nuclear, has a constant half-life regardless of the starting concentration.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

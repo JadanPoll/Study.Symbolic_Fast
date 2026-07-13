@@ -1,0 +1,10 @@
+{
+  "id": "lambert_w_function",
+  "name": "Lambert W Function",
+  "latex": "W(z)e^{W(z)} = z",
+  "domain": "Special Functions",
+  "difficulty": 3,
+  "description": "Lambert studied a related equation in 1758; Euler developed it further shortly after, but the function only got its modern name and systematic treatment in a 1996 paper once symbolic computation made it practical to use routinely. It's the function that solves any equation where the unknown appears both inside and outside an exponential (like x^x = z, or delay-differential equations describing population growth with a time lag) -- a genuinely new elementary-adjacent function needed because no combination of previously known functions can invert x*e^x algebraically.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

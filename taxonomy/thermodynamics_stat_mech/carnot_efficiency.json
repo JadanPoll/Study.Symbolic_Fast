@@ -1,0 +1,10 @@
+{
+  "id": "carnot_efficiency",
+  "name": "Carnot Efficiency",
+  "latex": "\\eta = 1 - \\frac{T_C}{T_H}",
+  "domain": "Thermodynamics & Statistical Mechanics",
+  "difficulty": 2,
+  "description": "Sadi Carnot derived this in 1824, before the first law of thermodynamics was even formalized, while trying to answer a practical question for the era: what's the theoretical best a steam engine could ever do? The answer turned out to depend on nothing about the engine's design -- only on the ratio of the hot and cold reservoir temperatures. Every real engine falls short of this; the gap is where the second law of thermodynamics actually lives. It set an absolute ceiling before anyone understood entropy well enough to explain why the ceiling exists.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "shannon_entropy",
+  "name": "Shannon Entropy",
+  "latex": "H(X) = -\\sum_x P(x)\\log_2 P(x)",
+  "domain": "Information Theory",
+  "difficulty": 2,
+  "description": "The average surprise of a source. A negative sum of probability times its own log. Measures the average unpredictability of the whole distribution, not the information content of any single message -- a single rare event carries more surprise than the entropy value itself.",
+  "source": "seed",
+  "added": "2026-07-09"
+}

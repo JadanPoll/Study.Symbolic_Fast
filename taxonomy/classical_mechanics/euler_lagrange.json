@@ -1,0 +1,10 @@
+{
+  "id": "euler_lagrange",
+  "name": "Euler-Lagrange Equation",
+  "latex": "\\frac{d}{dt}\\left(\\frac{\\partial L}{\\partial \\dot q_i}\\right) - \\frac{\\partial L}{\\partial q_i} = 0",
+  "domain": "Classical Mechanics",
+  "difficulty": 3,
+  "description": "The stationary-action condition from the calculus of variations. Visually it's a d/dt wrapped around the velocity-slope of L, minus the position-slope of L, set to zero. It's balancing how the Lagrangian shifts with generalized velocity against how it shifts with generalized position, isolating the one path where the action doesn't change to first order. Easy to misread q and q-dot as related during the differentiation itself -- they're independent variables until you substitute q-dot = dq/dt at the very end.",
+  "source": "seed",
+  "added": "2026-07-09"
+}

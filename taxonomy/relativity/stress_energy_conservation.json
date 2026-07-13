@@ -1,0 +1,10 @@
+{
+  "id": "stress_energy_conservation",
+  "name": "Stress-Energy Tensor Conservation",
+  "latex": "\\partial_\\mu T^{\\mu\\nu} = 0",
+  "domain": "Relativity",
+  "difficulty": 4,
+  "description": "The relativistic generalization of separately conserving energy and momentum, unified into a single four-dimensional statement once Minkowski's spacetime picture made treating them as four components of one object natural. This local conservation law is precisely what the Einstein field equations require of whatever's on their matter side, for consistency -- General Relativity doesn't just allow energy-momentum conservation, it structurally demands it as the price of the geometry (the Einstein tensor) automatically satisfying the same identity.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

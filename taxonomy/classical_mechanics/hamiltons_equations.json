@@ -1,0 +1,10 @@
+{
+  "id": "hamiltons_equations",
+  "name": "Hamilton's Canonical Equations",
+  "latex": "\\dot q_i = \\frac{\\partial H}{\\partial p_i}, \\qquad \\dot p_i = -\\frac{\\partial H}{\\partial q_i}",
+  "domain": "Classical Mechanics",
+  "difficulty": 3,
+  "description": "The phase-space rewrite of Newton's law as two coupled first-order equations instead of one second-order one. Position's rate of change equals the momentum-slope of H, momentum's rate equals minus the position-slope of H -- that lone minus sign is doing all the work, it's what keeps the flow symplectic. Trades a single messier equation for two clean, symmetric-looking ones, though the symmetry is only skin deep because of that sign.",
+  "source": "seed",
+  "added": "2026-07-09"
+}

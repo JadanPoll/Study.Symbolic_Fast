@@ -1,0 +1,10 @@
+{
+  "id": "ricker_model",
+  "name": "Ricker Model",
+  "latex": "N_{t+1} = N_t\\,e^{r\\left(1-\\frac{N_t}{K}\\right)}",
+  "domain": "Population Biology",
+  "difficulty": 3,
+  "description": "Ricker built this in 1954 for fish population management, wanting a discrete-generation model (unlike the continuous logistic equation) that could still reproduce the boom-and-bust dynamics observed in real fisheries. Unlike the logistic map it can't go negative for any growth rate, but for large r it can still generate genuinely chaotic population fluctuations from year to year -- deterministic chaos in a one-line ecological model.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

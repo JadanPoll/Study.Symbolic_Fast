@@ -1,0 +1,10 @@
+{
+  "id": "drake_equation",
+  "name": "Drake Equation",
+  "latex": "N = R_* f_p n_e f_l f_i f_c L",
+  "domain": "Cosmology & Astrophysics",
+  "difficulty": 2,
+  "description": "Frank Drake wrote this down in 1961 as an agenda for a conference at Green Bank, not as a prediction -- a way to structure exactly what would need to be known to estimate the number of communicating civilizations in the galaxy, breaking one impossible question into several smaller, at-least-someday-measurable ones. Most of its seven terms remain genuinely unknown, which is closer to the equation's actual point than any specific number that gets plugged in.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

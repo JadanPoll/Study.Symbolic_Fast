@@ -1,0 +1,10 @@
+{
+  "id": "dawson_function",
+  "name": "Dawson Function",
+  "latex": "F(z) = e^{-z^2}\\int_0^z e^{t^2}\\,dt",
+  "domain": "Special Functions",
+  "difficulty": 3,
+  "description": "Named for H.G. Dawson's 1897 paper computing it, this function is built from the same Gaussian integral as the error function but with the exponential envelope working against, rather than with, the integral's own growth -- the combination decays rather than saturating to a constant. It appears in plasma physics (the real part of the plasma dispersion function) and wherever a Gaussian-weighted resonance needs to be integrated against.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

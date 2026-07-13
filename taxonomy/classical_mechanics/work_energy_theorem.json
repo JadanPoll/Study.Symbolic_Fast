@@ -1,0 +1,10 @@
+{
+  "id": "work_energy_theorem",
+  "name": "Work-Energy Theorem",
+  "latex": "W = \\int \\vec F\\cdot d\\vec r = \\Delta E_k",
+  "domain": "Classical Mechanics",
+  "difficulty": 1,
+  "description": "Formalizes the everyday intuition that pushing something over a distance changes how fast it moves: the work done by the net force equals the change in kinetic energy. Sits historically between the vis viva debates (Leibniz vs. Newton over whether mv or mv^2 was the conserved quantity of motion) and the eventual 19th-century formalization of energy as a single interconvertible currency.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

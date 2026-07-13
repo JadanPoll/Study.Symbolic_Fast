@@ -1,0 +1,10 @@
+{
+  "id": "legendre_equation",
+  "name": "Legendre's Equation",
+  "latex": "(1-x^2)y'' - 2xy' + l(l+1)y = 0",
+  "domain": "Special Functions",
+  "difficulty": 3,
+  "description": "Legendre encountered this in 1782 while expanding the gravitational potential of a non-spherical body (like the actual, slightly lumpy Earth) in a power series. Its polynomial solutions are exactly what falls out of separating variables in Laplace's equation using spherical coordinates -- the angular part of the solution for anything with spherical symmetry, from gravitational potentials to the angular wavefunctions of the hydrogen atom.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "vorticity_transport",
+  "name": "Vorticity Transport Equation",
+  "latex": "\\frac{D\\boldsymbol\\omega}{Dt} = (\\boldsymbol\\omega\\cdot\\nabla)\\mathbf{u} + \\nu\\nabla^2\\boldsymbol\\omega",
+  "domain": "Fluid Dynamics",
+  "difficulty": 5,
+  "description": "In continuum mechanics, vorticity is a pseudovector (or axial vector) field that describes the local spinning motion of a continuum near some point (the tendency of something to rotate), as would be seen by an observer located at that point and traveling along with the flow. It is an important quantity in the dynamical theory of fluids and provides a convenient framework for understanding a variety of complex flow phenomena, such as the generation of lift on wings.\n\nMathematically its the curl of the flow velocity",
+  "source": "seed",
+  "added": "2026-07-09"
+}

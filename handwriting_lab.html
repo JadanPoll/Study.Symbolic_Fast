@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Handwriting Lab — Symbolic Fast</title>
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<style>
+  :root {
+    --bg: #fafaf8;
+    --panel: #ffffff;
+    --border: #d8d8d3;
+    --text: #1c1c1a;
+    --muted: #767671;
+    --accent: #2461c9;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; height: 100%; background: var(--bg); color: var(--text);
+    font-family: -apple-system, Segoe UI, Roboto, sans-serif;
+  }
+  body { display: flex; flex-direction: column; }
+
+  #topbar {
+    display: flex; align-items: center; gap: 14px;
+    padding: 10px 16px; border-bottom: 1px solid var(--border);
+    background: var(--panel); flex-shrink: 0;
+  }
+  #topbar h1 { font-size: 15px; font-weight: 600; margin: 0; color: var(--muted); }
+  #topbar .sub { font-size: 12px; color: var(--muted); }
+
+  #body { flex: 1; display: flex; min-height: 0; }
+
+  /* -- stage -- */
+  #stage {
+    flex: 1; display: flex; flex-direction: column; align-items: center;
+    justify-content: center; padding: 24px; min-height: 0; overflow: auto;
+  }
+  #paper {
+    width: min(760px, 92%); min-height: 220px; border-radius: 6px;
+    display: flex; align-items: center; justify-content: center;
+    padding: 40px 30px; transition: background .15s;
+  }
+  #paper.plain { border: 1px solid var(--border); }
+  #paper.textured {
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E");
+    box-shadow: 0 1px 0 rgba(0,0,0,.12), 0 2px 10px rgba(0,0,0,.08) inset;
+  }
+  button.era { font-size: 11px; text-align: left; padding: 6px 8px; width: 100%; margin-bottom: 4px; }
+  #equation { max-width: 100%; overflow-x: auto; }
+  #equation .katex-error { color: #b3261e; font-size: 14px; }
+
+  /* -- latex input row -- */
+  #src-row { width: min(760px, 92%); margin-top: 18px; }
+  #src-row textarea {
+    width: 100%; min-height: 54px; resize: vertical; font: 13px/1.4 'Cascadia Code', Consolas, monospace;
+    background: var(--panel); color: var(--text); border: 1px solid var(--border);
+    border-radius: 6px; padding: 8px 10px;
+  }
+  #src-row textarea:focus { outline: none; border-color: var(--accent); }
+  #src-actions { display: flex; gap: 8px; margin-top: 8px; align-items: center; flex-wrap: wrap; }
+
+  button {
+    background: var(--panel); color: var(--text); border: 1px solid var(--border);
+    border-radius: 4px; padding: 5px 10px; font-size: 12px; cursor: pointer;
+  }
+  button:hover { border-color: var(--accent); }
+  button.primary { border-color: var(--accent); color: var(--accent); font-weight: 600; }
+  button.preset { font-size: 11px; color: var(--muted); }
+  #status { font-size: 11px; color: var(--muted); margin-left: auto; }
+
+  /* -- control panel -- */
+  #panel {
+    width: 300px; flex-shrink: 0; border-left: 1px solid var(--border);
+    background: var(--panel); overflow-y: auto; padding: 14px 16px 40px;
+  }
+  #panel h2 {
+    font-size: 11px; text-transform: uppercase; letter-spacing: .05em;
+    color: var(--accent); margin: 18px 0 8px; border-bottom: 1px solid var(--border); padding-bottom: 4px;
+  }
+  #panel h2:first-child { margin-top: 0; }
+  .row { margin-bottom: 10px; }
+  .row label {
+    display: flex; justify-content: space-between; font-size: 12px; color: var(--text);
+    margin-bottom: 3px;
+  }
+  .row label .val { color: var(--muted); font-variant-numeric: tabular-nums; }
+  .row input[type=range] { width: 100%; }
+  .row.checkbox label { justify-content: flex-start; gap: 6px; }
+  .row.checkbox input { margin: 0; }
+  .row.inline { display: flex; align-items: center; gap: 8px; }
+  .row.inline input[type=number] {
+    width: 80px; background: var(--bg); border: 1px solid var(--border);
+    border-radius: 4px; padding: 3px 6px; font-size: 12px; color: var(--text);
+  }
+  .row.inline input[type=color] { width: 34px; height: 26px; border: 1px solid var(--border); border-radius: 4px; padding: 0; }
+  .hint { font-size: 11px; color: var(--muted); line-height: 1.4; margin: 4px 0 12px; }
+</style>
+</head>
+<body>
+
+<div id="topbar">
+  <h1>HANDWRITING LAB</h1>
+  <span class="sub">standalone prototype — per-character jitter + ink erosion, built on the project's own vendored KaTeX</span>
+</div>
+
+<div id="body">
+  <div id="stage">
+    <div id="paper" class="textured">
+      <div id="equation"></div>
+    </div>
+    <div id="src-row">
+      <textarea id="latexInput" spellcheck="false">\frac{d}{dt}\left(\frac{\partial L}{\partial \dot q_i}\right) - \frac{\partial L}{\partial q_i} = 0</textarea>
+      <div id="src-actions">
+        <button class="primary" id="renderBtn">Render (Ctrl+Enter)</button>
+        <button class="preset" data-latex="\frac{d}{dt}\left(\frac{\partial L}{\partial \dot q_i}\right) - \frac{\partial L}{\partial q_i} = 0">Euler-Lagrange</button>
+        <button class="preset" data-latex="H^2 = \frac{8\pi G}{3}\rho - \frac{kc^2}{a^2}">Friedmann</button>
+        <button class="preset" data-latex="\nabla\times\mathbf{B} = \mu_0\mathbf{J} + \mu_0\varepsilon_0\frac{\partial \mathbf{E}}{\partial t}">Ampere-Maxwell</button>
+        <span id="status"></span>
+      </div>
+    </div>
+  </div>
+
+  <div id="panel">
+    <h2>Era</h2>
+    <div id="era-buttons">
+      <button class="era" data-era="newton">Newton — iron gall, 1670s</button>
+      <button class="era" data-era="victorian">Victorian ledger — 1870s</button>
+      <button class="era" data-era="midcentury">Pencil &amp; notebook — 1950s</button>
+      <button class="era" data-era="modern">Ballpoint — today</button>
+    </div>
+    <div class="hint">Each era sets ink color, paper tone, and all five warp/erosion dials at once, then leaves them on the sliders below to tweak by hand — nothing is hidden behind the preset.</div>
+
+    <h2>Master</h2>
+    <div class="row">
+      <label>Sloppiness <span class="val" id="sloppinessVal"></span></label>
+      <input type="range" id="sloppiness" min="0" max="2" step="0.01" value="1">
+    </div>
+    <div class="row inline">
+      <label style="margin:0">Seed</label>
+      <input type="number" id="seedInput" value="7">
+      <button id="rerollBtn">Reroll 🎲</button>
+    </div>
+    <div class="hint">Sloppiness scales the warp and erosion dials below together. Individual dials still apply on top of it. Same seed + same dials = same result, reproducibly.</div>
+
+    <h2>Handwriting warp</h2>
+    <div class="row">
+      <label>Warp amount <span class="val" id="warpAmountVal"></span></label>
+      <input type="range" id="warpAmount" min="0" max="16" step="0.5" value="5">
+    </div>
+    <div class="row">
+      <label>Warp grain <span class="val" id="warpFreqVal"></span></label>
+      <input type="range" id="warpFreq" min="0.003" max="0.06" step="0.001" value="0.015">
+    </div>
+    <div class="hint">A single low-frequency noise field displaces the whole rendered equation before erosion runs — nearby glyphs drift together, distant ones diverge, the way a real trembling hand moves across a line. No per-character DOM work at all. Lower grain = bigger, slower swoops; higher grain = tighter, more local wobble.</div>
+
+    <h2>Ink erosion</h2>
+    <div class="row">
+      <label>Erode radius <span class="val" id="erodeRadiusVal"></span></label>
+      <input type="range" id="erodeRadius" min="0" max="2.5" step="0.05" value="0.3">
+    </div>
+    <div class="row">
+      <label>Wobble <span class="val" id="displaceScaleVal"></span></label>
+      <input type="range" id="displaceScale" min="0" max="10" step="0.25" value="1.5">
+    </div>
+    <div class="row">
+      <label>Speckle / dropout <span class="val" id="speckleAmountVal"></span></label>
+      <input type="range" id="speckleAmount" min="0" max="0.9" step="0.01" value="0.1">
+    </div>
+    <div class="row">
+      <label style="margin:0">Estimated ink remaining <span class="val" id="inkRemainingVal"></span></label>
+    </div>
+    <div class="row">
+      <label>Ink floor <span class="val" id="inkFloorVal"></span></label>
+      <input type="range" id="inkFloor" min="0" max="0.95" step="0.01" value="0.4">
+    </div>
+    <div class="hint">The minimum "ink remaining" Reroll and Era presets are allowed to land on — they'll scale erode radius + speckle back down together until this is met. Dragging it live re-checks the current dials too, so you can watch the safety net engage. Set to 0 to disable it entirely (manual dragging was never capped by this to begin with).</div>
+    <div class="hint">Runs after the warp stage above, on the already-displaced pixels: a second, higher-frequency feTurbulence → feDisplacementMap → feMorphology "erode" → speckle mask. Real morphological erosion on the actual glyph pixels, not a vector effect.</div>
+
+    <h2>Appearance</h2>
+    <div class="row inline">
+      <label style="margin:0">Ink color</label>
+      <input type="color" id="inkColor" value="#1a1209">
+    </div>
+    <div class="row inline">
+      <label style="margin:0">Paper tone</label>
+      <input type="color" id="paperTone" value="#f4ecd8">
+    </div>
+    <div class="row">
+      <label>Size <span class="val" id="fontSizeVal"></span></label>
+      <input type="range" id="fontSize" min="22" max="72" step="1" value="40">
+    </div>
+    <div class="row checkbox">
+      <label><input type="checkbox" id="paperBg" checked> paper grain/foxing overlay</label>
+    </div>
+  </div>
+</div>
+
+<!-- The erosion filter lives once in the document; only its attribute values are updated live. -->
+<svg width="0" height="0" style="position:absolute">
+  <filter id="ink-erode" x="-40%" y="-40%" width="180%" height="180%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="2" seed="3" result="warpNoise" id="f-warp-turb"/>
+    <feDisplacementMap in="SourceGraphic" in2="warpNoise" scale="6" xChannelSelector="R" yChannelSelector="G" result="warped" id="f-warp-disp"/>
+    <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="1" result="noise" id="f-turb"/>
+    <feDisplacementMap in="warped" in2="noise" scale="1.5" xChannelSelector="R" yChannelSelector="G" result="displaced" id="f-disp"/>
+    <feMorphology in="displaced" operator="erode" radius="0.3" result="eroded" id="f-morph"/>
+    <feTurbulence type="fractalNoise" baseFrequency="0.15" numOctaves="2" seed="7" result="speckleNoise" id="f-turb2"/>
+    <feComponentTransfer in="speckleNoise" result="speckleMask">
+      <feFuncA type="discrete" tableValues="0 1 1 1 1 1 1 1 1" id="f-table"/>
+    </feComponentTransfer>
+    <feComposite in="eroded" in2="speckleMask" operator="in"/>
+  </filter>
+</svg>
+
+<script src="vendor/katex/katex.min.js"></script>
+<script>
+function renderLatex() {
+  const src = document.getElementById('latexInput').value;
+  const eq = document.getElementById('equation');
+  const status = document.getElementById('status');
+  try {
+    katex.render(src, eq, { throwOnError: true, displayMode: true });
+    status.textContent = 'rendered';
+    applyStyle();
+  } catch (e) {
+    eq.innerHTML = `<div class="katex-error">Render error: ${e.message}</div>`;
+    status.textContent = 'error';
+  }
+}
+
+function readParams() {
+  const g = id => parseFloat(document.getElementById(id).value);
+  const sloppiness = g('sloppiness');
+  return {
+    seed: parseInt(document.getElementById('seedInput').value) || 1,
+    warpAmount: g('warpAmount') * sloppiness,
+    warpFreq: g('warpFreq'),
+    erodeRadius: g('erodeRadius') * sloppiness,
+    displaceScale: g('displaceScale') * sloppiness,
+    speckleAmount: Math.min(0.95, g('speckleAmount') * sloppiness),
+    inkColor: document.getElementById('inkColor').value,
+    paperTone: document.getElementById('paperTone').value,
+    fontSize: g('fontSize'),
+    paperBg: document.getElementById('paperBg').checked
+  };
+}
+
+// Rough model of when erosion + speckle together erase the ink entirely:
+// erode radius vanishes the thinnest glyph stems once it passes roughly half
+// their width (~0.03 * fontSize is a conservative stem-width proxy for
+// KaTeX's default weight), and speckle dropout is an independent multiplicative
+// loss on top of whatever erosion left behind.
+function estimateInkRemaining(p) {
+  const safeMaxErode = 0.03 * p.fontSize;
+  const erosionSeverity = Math.min(1, p.erodeRadius / safeMaxErode);
+  const remaining = (1 - erosionSeverity) * (1 - p.speckleAmount);
+  return Math.max(0, Math.min(1, remaining));
+}
+
+function updateInkRemainingReadout(p) {
+  const remaining = estimateInkRemaining(p);
+  const el = document.getElementById('inkRemainingVal');
+  el.textContent = Math.round(remaining * 100) + '%';
+  el.style.color = remaining < 0.4 ? '#b3261e' : (remaining < 0.6 ? '#a15c00' : 'var(--muted)');
+}
+
+// Pulls erode radius / speckle back down (together, proportionally) until the
+// estimate above clears `floor`. Only ever called from Reroll and Era preset
+// selection — deliberate manual dragging is never auto-corrected. `floor`
+// defaults to whatever's currently set on the #inkFloor slider (0 = disabled;
+// deliberately not using `||` here since that would treat 0 as "unset").
+function enforceInkFloor(floor) {
+  if (floor === undefined) floor = parseFloat(document.getElementById('inkFloor').value);
+  if (isNaN(floor)) floor = 0.4;
+  const sloppiness = parseFloat(document.getElementById('sloppiness').value);
+  const fontSize = parseFloat(document.getElementById('fontSize').value);
+  const eEl = document.getElementById('erodeRadius');
+  const sEl = document.getElementById('speckleAmount');
+  let guard = 0;
+  while (guard++ < 60) {
+    const effective = {
+      erodeRadius: parseFloat(eEl.value) * sloppiness,
+      speckleAmount: Math.min(0.95, parseFloat(sEl.value) * sloppiness),
+      fontSize
+    };
+    if (estimateInkRemaining(effective) >= floor) break;
+    eEl.value = (parseFloat(eEl.value) * 0.92).toFixed(3);
+    sEl.value = (parseFloat(sEl.value) * 0.92).toFixed(3);
+  }
+  refreshDialLabel('erodeRadius');
+  refreshDialLabel('speckleAmount');
+}
+
+function applyStyle() {
+  const p = readParams();
+  updateInkRemainingReadout(p);
+
+  // -- handwriting warp: low-frequency spatial field, whole equation together --
+  document.getElementById('f-warp-turb').setAttribute('baseFrequency', p.warpFreq);
+  document.getElementById('f-warp-turb').setAttribute('seed', (p.seed * 5 + 2) % 1000);
+  document.getElementById('f-warp-disp').setAttribute('scale', p.warpAmount);
+
+  // -- ink erosion filter (live attribute updates, same filter element) --
+  document.getElementById('f-turb').setAttribute('seed', p.seed % 1000);
+  document.getElementById('f-disp').setAttribute('scale', p.displaceScale);
+  document.getElementById('f-morph').setAttribute('radius', Math.max(0, p.erodeRadius));
+  document.getElementById('f-turb2').setAttribute('seed', (p.seed * 3 + 11) % 1000);
+  const bucket = Math.max(0, Math.min(8, Math.round((1 - p.speckleAmount) * 8)));
+  const table = Array.from({ length: 9 }, (_, i) => (i < 9 - bucket ? '0' : '1')).join(' ');
+  document.getElementById('f-table').setAttribute('tableValues', table);
+
+  // -- appearance --
+  const eq = document.getElementById('equation');
+  eq.style.color = p.inkColor;
+  eq.style.fontSize = p.fontSize + 'px';
+  eq.style.filter = 'url(#ink-erode)';
+
+  const paper = document.getElementById('paper');
+  paper.className = p.paperBg ? 'textured' : 'plain';
+  paper.style.backgroundColor = p.paperTone;
+}
+
+// ── wire up controls: sliders live-restyle, seed/text needs a full render ──
+// Each slider's unit suffix is stashed on the element itself (dataset) so
+// reroll/era-preset code can refresh the readout label without re-deriving it.
+function bindSlider(id, suffix) {
+  const el = document.getElementById(id);
+  const out = document.getElementById(id + 'Val');
+  el.dataset.suffix = suffix;
+  const update = () => { out.textContent = el.value + suffix; applyStyle(); };
+  el.addEventListener('input', update);
+  update();
+}
+function refreshDialLabel(id) {
+  const el = document.getElementById(id);
+  const out = document.getElementById(id + 'Val');
+  if (out) out.textContent = el.value + (el.dataset.suffix || '');
+}
+bindSlider('sloppiness', '×');
+bindSlider('warpAmount', 'px');
+bindSlider('warpFreq', '');
+bindSlider('erodeRadius', 'px');
+bindSlider('displaceScale', 'px');
+bindSlider('speckleAmount', '');
+bindSlider('fontSize', 'px');
+
+// Formatted as a percentage (not a raw 0-1 slider) and, unlike the other
+// dials, dragging it doesn't just relabel itself -- it live re-runs the
+// floor check against whatever erode/speckle are currently set, so you can
+// watch the safety net tighten or release in real time as you tune it.
+const inkFloorEl = document.getElementById('inkFloor');
+const inkFloorOut = document.getElementById('inkFloorVal');
+function updateInkFloorLabel() { inkFloorOut.textContent = Math.round(inkFloorEl.value * 100) + '%'; }
+inkFloorEl.addEventListener('input', () => {
+  updateInkFloorLabel();
+  enforceInkFloor(parseFloat(inkFloorEl.value));
+  applyStyle();
+});
+updateInkFloorLabel();
+
+document.getElementById('inkColor').addEventListener('input', applyStyle);
+document.getElementById('paperTone').addEventListener('input', applyStyle);
+document.getElementById('paperBg').addEventListener('change', applyStyle);
+document.getElementById('seedInput').addEventListener('input', applyStyle);
+
+// Randomizes the actual dials the sloppiness effect is made of (not just the
+// invisible noise seed) and writes the new values onto the sliders visibly,
+// so a click-and-look loop teaches which dial causes which visual effect.
+const REROLLABLE_DIALS = ['warpAmount', 'warpFreq', 'erodeRadius', 'displaceScale', 'speckleAmount'];
+document.getElementById('rerollBtn').addEventListener('click', () => {
+  document.getElementById('seedInput').value = Math.floor(Math.random() * 1e6);
+  REROLLABLE_DIALS.forEach(id => {
+    const el = document.getElementById(id);
+    const min = parseFloat(el.min), max = parseFloat(el.max), step = parseFloat(el.step) || 1;
+    const steps = Math.round((max - min) / step);
+    const value = min + step * Math.floor(Math.random() * (steps + 1));
+    el.value = Math.min(max, Math.max(min, value)).toFixed(4);
+    refreshDialLabel(id);
+  });
+  enforceInkFloor();
+  applyStyle();
+});
+
+// ── era presets: ink color, paper tone, and all five warp/erosion dials ────
+// Values are informed research, not guesses:
+//  - Newton: he made his own iron gall ink (rusty brown-black when aged, per
+//    conservation literature), on rag paper that yellows/foxes over centuries,
+//    written with a dip quill whose reservoir/angle made stroke control far
+//    less uniform than a modern pen -- hence the largest warp+erosion here.
+//  - Victorian: steel-nib copperplate training produced much more disciplined,
+//    uniform strokes than a quill; ledger paper of the era browns less
+//    dramatically than raw rag paper when reasonably stored.
+//  - Mid-century: graphite pencil on ruled notebook paper -- minimal bleed,
+//    minimal foxing, the "clean but human" baseline.
+//  - Modern: ballpoint/whiteboard -- closest to the undistorted KaTeX render.
+const ERAS = {
+  newton:     { inkColor: '#3a2417', paperTone: '#e8d9b5', warpAmount: 7,   warpFreq: 0.012, erodeRadius: 0.55, displaceScale: 3,   speckleAmount: 0.22, paperBg: true  },
+  victorian:  { inkColor: '#1c2340', paperTone: '#f1e6c8', warpAmount: 3,   warpFreq: 0.02,  erodeRadius: 0.2,  displaceScale: 1,   speckleAmount: 0.08, paperBg: true  },
+  midcentury: { inkColor: '#3d3d3d', paperTone: '#eef3f6', warpAmount: 4,   warpFreq: 0.018, erodeRadius: 0.15, displaceScale: 1.2, speckleAmount: 0.05, paperBg: false },
+  modern:     { inkColor: '#14245c', paperTone: '#fefefe', warpAmount: 2,   warpFreq: 0.025, erodeRadius: 0.08, displaceScale: 0.5, speckleAmount: 0.02, paperBg: false }
+};
+document.querySelectorAll('button.era').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const preset = ERAS[btn.dataset.era];
+    if (!preset) return;
+    document.getElementById('inkColor').value = preset.inkColor;
+    document.getElementById('paperTone').value = preset.paperTone;
+    document.getElementById('paperBg').checked = preset.paperBg;
+    ['warpAmount', 'warpFreq', 'erodeRadius', 'displaceScale', 'speckleAmount'].forEach(id => {
+      document.getElementById(id).value = preset[id];
+      refreshDialLabel(id);
+    });
+    enforceInkFloor();
+    applyStyle();
+  });
+});
+
+document.getElementById('renderBtn').addEventListener('click', renderLatex);
+document.getElementById('latexInput').addEventListener('keydown', (e) => {
+  if (e.ctrlKey && e.key === 'Enter') { e.preventDefault(); renderLatex(); }
+});
+document.querySelectorAll('button.preset').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.getElementById('latexInput').value = btn.dataset.latex;
+    renderLatex();
+  });
+});
+
+renderLatex();
+</script>
+</body>
+</html>

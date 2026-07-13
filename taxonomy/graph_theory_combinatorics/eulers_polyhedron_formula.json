@@ -1,0 +1,10 @@
+{
+  "id": "eulers_polyhedron_formula",
+  "name": "Euler's Polyhedron Formula",
+  "latex": "V - E + F = 2",
+  "domain": "Graph Theory & Combinatorics",
+  "difficulty": 2,
+  "description": "Euler noticed this invariant in 1750 studying convex polyhedra -- vertices minus edges plus faces always equals 2, regardless of the specific shape, cube or icosahedron alike. It was the first hint of what would become algebraic topology two centuries later: the '2' is a topological invariant (the Euler characteristic) of the sphere specifically, and the formula changes in a precise, predictable way for shapes with holes, like a donut.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

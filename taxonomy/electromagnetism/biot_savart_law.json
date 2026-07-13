@@ -1,0 +1,10 @@
+{
+  "id": "biot_savart_law",
+  "name": "Biot-Savart Law",
+  "latex": "\\vec B(\\vec r) = \\frac{\\mu_0}{4\\pi}\\int \\frac{I\\,d\\vec\\ell \\times \\hat r}{r^2}",
+  "domain": "Electromagnetism",
+  "difficulty": 3,
+  "description": "Biot and Savart derived this in 1820, within weeks of Oersted's discovery that a current-carrying wire deflects a compass needle -- the first quantitative law of electromagnetism, predating Ampere's and Maxwell's more general formulations by decades. It's the magnetic analogue of Coulomb's law: given a current distribution, it tells you the field it produces at any point.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

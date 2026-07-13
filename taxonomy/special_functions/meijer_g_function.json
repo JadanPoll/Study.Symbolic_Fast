@@ -1,0 +1,10 @@
+{
+  "id": "meijer_g_function",
+  "name": "Meijer G-function",
+  "latex": "G_{p,q}^{\\,m,n}\\!\\left(z \\,\\middle|\\, {a_1,\\dots,a_p \\atop b_1,\\dots,b_q}\\right) = \\frac{1}{2\\pi i}\\int_L \\frac{\\prod_{j=1}^m \\Gamma(b_j-s)\\prod_{j=1}^n \\Gamma(1-a_j+s)}{\\prod_{j=m+1}^q \\Gamma(1-b_j+s)\\prod_{j=n+1}^p \\Gamma(a_j-s)}z^s\\,ds",
+  "domain": "Special Functions",
+  "difficulty": 5,
+  "description": "Meijer introduced this contour-integral definition in 1936 with a deliberately enormous goal: to build a single function general enough that virtually every special function anyone had ever named -- Bessel, Legendre, hypergeometric, elementary functions, all of it -- falls out as a special case with the right parameter choices. It's less a function you compute by hand and more a unifying unification-of-unifications, the reason modern computer algebra systems (Mathematica, Maple) can represent almost any integral or special function internally in exactly this one common format.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

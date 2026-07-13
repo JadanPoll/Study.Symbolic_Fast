@@ -1,0 +1,10 @@
+{
+  "id": "parallel_axis_theorem",
+  "name": "Parallel Axis Theorem",
+  "latex": "I = I_{cm} + md^2",
+  "domain": "Classical Mechanics",
+  "difficulty": 2,
+  "description": "A practical shortcut proven in the 18th century (attributed to Huygens and Steiner) that lets you get a rigid body's moment of inertia about any axis just by knowing it about a parallel axis through the center of mass, plus a simple correction term. It's the reason engineering tables only ever need to list one moment of inertia per shape, not one for every possible pivot point.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

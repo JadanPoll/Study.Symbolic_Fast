@@ -1,0 +1,10 @@
+{
+  "id": "transfer_function",
+  "name": "Transfer Function",
+  "latex": "H(s) = \\frac{Y(s)}{X(s)}",
+  "domain": "Control Theory",
+  "difficulty": 3,
+  "description": "Built on the Laplace transform already in this collection, the transfer function became the central tool of control engineering in the 1930s-40s (Bode, Nyquist, and others at Bell Labs, working on stabilizing long-distance telephone amplifier feedback loops) by turning a differential equation describing a system into simple algebra in the s-domain. Cascading, feedback, and stability analysis of arbitrarily complicated systems reduce to multiplying and manipulating these functions rather than solving differential equations directly.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

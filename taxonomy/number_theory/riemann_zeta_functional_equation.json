@@ -1,0 +1,10 @@
+{
+  "id": "riemann_zeta_functional_equation",
+  "name": "Riemann Zeta Functional Equation",
+  "latex": "\\zeta(s) = 2^s \\pi^{s-1} \\sin\\!\\left(\\frac{\\pi s}{2}\\right)\\Gamma(1-s)\\,\\zeta(1-s)",
+  "domain": "Number Theory",
+  "difficulty": 5,
+  "description": "Riemann's 1859 paper (his only one on number theory) extended the zeta function -- originally just a sum over 1/n^s, connected to primes via Euler's product formula -- into the complex plane, and found this equation linking its value at s to its value at 1-s. The equation itself is proven; what's still open, 165+ years later, is the Riemann Hypothesis, that every 'nontrivial' zero of this function has real part exactly 1/2. It's one of the seven original Clay Millennium Prize problems, and the zeros' locations are tied directly to how irregularly the primes are distributed.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "heisenberg_equation_of_motion",
+  "name": "Heisenberg Equation of Motion",
+  "latex": "\\frac{d\\hat A}{dt} = \\frac{i}{\\hbar}[\\hat H,\\hat A] + \\frac{\\partial \\hat A}{\\partial t}",
+  "domain": "Quantum Mechanics",
+  "difficulty": 4,
+  "description": "Heisenberg's 1925 matrix mechanics -- built to only involve observable transition frequencies and intensities, not unobservable electron orbits -- put the time-dependence on the operators instead of the wavefunction. This is that formulation's equation of motion, and its commutator-with-the-Hamiltonian structure is the direct quantum descendant of the Poisson bracket in Hamilton's classical formulation.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

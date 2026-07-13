@@ -1,0 +1,10 @@
+{
+  "id": "wilsons_theorem",
+  "name": "Wilson's Theorem",
+  "latex": "(p-1)! \\equiv -1 \\pmod p \\iff p \\text{ is prime}",
+  "domain": "Number Theory",
+  "difficulty": 3,
+  "description": "First stated by John Wilson as a student around 1770 (unproven at the time), proved shortly after by Lagrange -- Leibniz had actually noted the same fact nearly a century earlier without publishing it. It's a genuine if-and-only-if primality test, striking because it's built purely from factorials rather than any divisibility check, though it's far too slow computationally to use for large numbers in practice.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

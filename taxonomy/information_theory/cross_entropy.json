@@ -1,0 +1,10 @@
+{
+  "id": "cross_entropy",
+  "name": "Cross-Entropy",
+  "latex": "H(P,Q) = -\\sum_x P(x)\\log Q(x)",
+  "domain": "Information Theory",
+  "difficulty": 2,
+  "description": "Nearly identical in shape to Shannon entropy, except the log term uses a different distribution than the one doing the weighting. Literally counts the average bits wasted using a model's predicted distribution instead of the true one; equals entropy exactly when the model is right.",
+  "source": "seed",
+  "added": "2026-07-09"
+}

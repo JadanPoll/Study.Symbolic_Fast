@@ -1,0 +1,10 @@
+{
+  "id": "nyquist_shannon_sampling_theorem",
+  "name": "Nyquist-Shannon Sampling Theorem",
+  "latex": "f_s > 2f_{max}",
+  "domain": "Signal Processing",
+  "difficulty": 3,
+  "description": "Nyquist established the underlying limit in 1928 studying telegraph signal transmission; Shannon proved the full theorem rigorously in 1949 as part of the same broader information-theory framework already well represented in this collection. It's the reason CD audio is sampled at 44.1 kHz (comfortably above twice the roughly 20 kHz limit of human hearing) and the single most consequential design constraint in all of digital audio, video, and telecommunications engineering -- sample slower than this and information is irretrievably lost to aliasing, not just degraded.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

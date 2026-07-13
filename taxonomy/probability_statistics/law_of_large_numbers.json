@@ -1,0 +1,10 @@
+{
+  "id": "law_of_large_numbers",
+  "name": "(Weak) Law of Large Numbers",
+  "latex": "\\bar X_n \\xrightarrow{P} \\mu \\text{ as } n\\to\\infty",
+  "domain": "Probability & Statistics",
+  "difficulty": 2,
+  "description": "Jacob Bernoulli proved the first version in the early 1700s (published posthumously in 1713 as part of Ars Conjectandi), calling it his 'golden theorem' and reportedly working on the proof for over twenty years. It's the theorem that justifies the entire practice of estimating a probability by relative frequency -- flip a coin enough times and the fraction of heads really does converge to the true probability, not just intuitively but provably.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "enthalpy",
+  "name": "Enthalpy",
+  "latex": "H = U + PV",
+  "domain": "Thermodynamics & Statistical Mechanics",
+  "difficulty": 1,
+  "description": "A bookkeeping convenience introduced in the early 20th century (the term itself coined by Kamerlingh Onnes around 1909) that bundles a system's internal energy together with the PV work needed to make room for it at constant pressure -- exactly the condition most real chemistry happens under, in an open beaker at atmospheric pressure rather than a sealed fixed-volume container. Every 'heat of reaction' quoted in a chemistry textbook is really a change in this quantity, not in raw internal energy.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

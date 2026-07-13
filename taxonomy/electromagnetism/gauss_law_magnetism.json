@@ -1,0 +1,10 @@
+{
+  "id": "gauss_law_magnetism",
+  "name": "Gauss's Law for Magnetism",
+  "latex": "\\nabla \\cdot \\vec B = 0",
+  "domain": "Electromagnetism",
+  "difficulty": 2,
+  "description": "The magnetic twin of Gauss's law for electric fields, except the divergence is always exactly zero -- the mathematical statement that isolated magnetic monopoles have never been observed, unlike isolated electric charges. Maxwell included it as one of his four equations in 1861-62 specifically to encode this asymmetry between electricity and magnetism.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "inductor_energy",
+  "name": "Inductor Energy",
+  "latex": "U = \\frac{1}{2}LI^2",
+  "domain": "Electromagnetism",
+  "difficulty": 1,
+  "description": "The magnetic-field analogue of capacitor energy, stored in the current flowing through an inductor's coils rather than in charge on a plate -- derived the same way, by integrating the work done building up the current against the induced back-EMF. It's the reason switching off current through an inductor abruptly (like an old relay or a car's ignition coil) can produce a large, damaging voltage spike: the stored energy has to go somewhere very fast.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

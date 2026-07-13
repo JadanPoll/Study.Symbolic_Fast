@@ -1,0 +1,10 @@
+{
+  "id": "painleve_first_equation",
+  "name": "Painleve I Equation",
+  "latex": "w'' = 6w^2 + z",
+  "domain": "Special Functions",
+  "difficulty": 5,
+  "description": "Painleve and his students classified all second-order ODEs whose solutions have no movable branch points in a systematic search around 1900, finding six genuinely new transcendental functions that couldn't be reduced to anything previously known -- this is the simplest of the six, with no free parameters at all. Once considered a mathematical curiosity, the Painleve transcendents turned out decades later to be the exact solutions governing random matrix eigenvalue statistics and correlation functions in 2D quantum gravity.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "laplaces_equation",
+  "name": "Laplace's Equation",
+  "latex": "\\nabla^2 \\phi = 0",
+  "domain": "Differential Equations",
+  "difficulty": 2,
+  "description": "Laplace derived this in the 1780s while studying the gravitational potential in regions with no mass present -- the source-free special case of Poisson's equation. Its solutions (harmonic functions) describe steady-state heat distribution, electrostatic potential in charge-free space, and incompressible irrotational fluid flow with the exact same mathematics, a recurring theme where the same equation governs wildly different phenomena.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

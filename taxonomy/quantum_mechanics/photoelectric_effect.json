@@ -1,0 +1,10 @@
+{
+  "id": "photoelectric_effect",
+  "name": "Photoelectric Effect Equation",
+  "latex": "K_{max} = hf - \\phi",
+  "domain": "Quantum Mechanics",
+  "difficulty": 2,
+  "description": "Classical wave theory predicted a brighter (not higher-frequency) light should eject faster electrons from a metal, but experiments showed the opposite. Einstein's 1905 explanation -- light arrives in discrete quanta of energy hf, each capable of ejecting at most one electron -- won him the Nobel Prize (not relativity) and was one of the founding pieces of evidence for quantization, years before the word 'photon' was even coined.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

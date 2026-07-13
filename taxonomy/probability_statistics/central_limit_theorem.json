@@ -1,0 +1,10 @@
+{
+  "id": "central_limit_theorem",
+  "name": "Central Limit Theorem",
+  "latex": "\\frac{\\bar X_n - \\mu}{\\sigma/\\sqrt{n}} \\xrightarrow{d} \\mathcal N(0,1)",
+  "domain": "Probability & Statistics",
+  "difficulty": 3,
+  "description": "Averages become Gaussian no matter what the underlying distribution looks like. It's the distribution of the sample mean that becomes normal as n grows, not the individual data points -- the raw data keeps whatever shape it always had.",
+  "source": "seed",
+  "added": "2026-07-09"
+}

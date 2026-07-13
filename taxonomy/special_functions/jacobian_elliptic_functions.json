@@ -1,0 +1,10 @@
+{
+  "id": "jacobian_elliptic_functions",
+  "name": "Jacobian Elliptic Functions",
+  "latex": "\\operatorname{sn}(z,k) = \\frac{\\theta_3(0,q)}{\\theta_2(0,q)}\\cdot\\frac{\\theta_1(\\zeta,q)}{\\theta_4(\\zeta,q)},\\quad \\zeta = \\frac{\\pi z}{2K(k)}",
+  "domain": "Special Functions",
+  "difficulty": 4,
+  "description": "Jacobi introduced sn, cn, and dn in 1827 as the natural inverses of the incomplete elliptic integral -- exactly analogous to how sine is the inverse of the arcsine integral, except these have a second parameter (the modulus k) and are doubly periodic rather than singly periodic. That extra periodicity is what makes them the right tool for the exact large-amplitude pendulum motion, where ordinary sine only solves the small-angle approximation.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

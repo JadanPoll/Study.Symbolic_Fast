@@ -1,0 +1,10 @@
+{
+  "id": "newtons_method_optimization",
+  "name": "Newton's Method (Optimization)",
+  "latex": "x_{n+1} = x_n - [\\nabla^2 f(x_n)]^{-1}\\nabla f(x_n)",
+  "domain": "Optimization & Machine Learning",
+  "difficulty": 3,
+  "description": "Adapts Newton's original root-finding iteration (1670s, for polynomials) to optimization by applying it to the gradient instead of the function itself -- finding where the gradient is zero rather than where the function is zero. Using the full curvature (the Hessian) lets it converge far faster near a minimum than plain gradient descent, at the cost of needing second derivatives that are expensive or intractable for the huge parameter spaces of modern neural networks.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

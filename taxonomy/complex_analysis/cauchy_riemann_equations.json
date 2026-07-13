@@ -1,0 +1,10 @@
+{
+  "id": "cauchy_riemann_equations",
+  "name": "Cauchy-Riemann Equations",
+  "latex": "\\frac{\\partial u}{\\partial x} = \\frac{\\partial v}{\\partial y}, \\qquad \\frac{\\partial u}{\\partial y} = -\\frac{\\partial v}{\\partial x}",
+  "domain": "Complex Analysis",
+  "difficulty": 3,
+  "description": "Named for Cauchy (who used them from the 1820s) and Riemann (whose 1851 doctoral thesis made them central), these are the precise condition for a complex function f(x+iy) = u(x,y) + i*v(x,y) to be 'holomorphic' -- differentiable in the complex sense, a dramatically stronger requirement than ordinary real differentiability. A function satisfying these two coupled equations is automatically infinitely differentiable and locally a power series, a rigidity with no analogue in real calculus. The two real-valued functions u and v aren't independent once this holds -- each one's shape completely determines the other's, up to a constant.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

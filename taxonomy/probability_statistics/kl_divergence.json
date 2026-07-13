@@ -1,0 +1,10 @@
+{
+  "id": "kl_divergence",
+  "name": "Kullback-Leibler Divergence",
+  "latex": "D_{KL}(P\\parallel Q) = \\sum_x P(x)\\log\\frac{P(x)}{Q(x)}",
+  "domain": "Probability & Statistics",
+  "difficulty": 3,
+  "description": "The expected cost of using the wrong distribution's model of the world. A sum weighted by the true distribution P of the log-ratio between P and an approximating Q. Not a distance -- D(P given Q) isn't D(Q given P) in general, because it matters which distribution you're averaging under.",
+  "source": "seed",
+  "added": "2026-07-09"
+}

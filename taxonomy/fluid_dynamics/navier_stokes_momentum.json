@@ -1,0 +1,10 @@
+{
+  "id": "navier_stokes_momentum",
+  "name": "Navier-Stokes Equations (Momentum)",
+  "latex": "\\rho\\left(\\frac{\\partial \\mathbf{u}}{\\partial t} + \\mathbf{u}\\cdot\\nabla\\mathbf{u}\\right) = -\\nabla p + \\mu\\nabla^2\\mathbf{u} + \\mathbf{f}",
+  "domain": "Fluid Dynamics",
+  "difficulty": 5,
+  "description": "Fluid inertia, including its own nonlinear self-advection, balanced against pressure gradient, viscous diffusion, and any outside force. The Laplacian sitting against a time derivative, with u-dot-grad-u wedged in between, is the tell. That nonlinear self-advection term is the entire reason turbulence is possible here.",
+  "source": "seed",
+  "added": "2026-07-09"
+}

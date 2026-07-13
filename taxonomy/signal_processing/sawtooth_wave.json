@@ -1,0 +1,10 @@
+{
+  "id": "sawtooth_wave",
+  "name": "Sawtooth Wave (Fourier Series)",
+  "latex": "x(t) = \\frac{2}{\\pi}\\sum_{n=1}^\\infty \\frac{(-1)^{n+1}}{n}\\sin(2\\pi n f t)",
+  "domain": "Signal Processing",
+  "difficulty": 2,
+  "description": "A standard worked example ever since Fourier's own original work already in this collection, chosen specifically because unlike a smooth sine wave, the sawtooth has a genuine jump discontinuity every period -- exactly the case where the Gibbs phenomenon (the fixed roughly-9% overshoot that never disappears no matter how many terms are added) is most visibly and dramatically on display. Synthesizers use exactly this harmonic recipe (all harmonics present, amplitude falling off as 1/n) to produce the sawtooth's characteristic bright, buzzy timbre, quite different from a square wave's odd-harmonics-only recipe.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

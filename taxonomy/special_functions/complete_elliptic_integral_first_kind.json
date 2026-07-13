@@ -1,0 +1,10 @@
+{
+  "id": "complete_elliptic_integral_first_kind",
+  "name": "Complete Elliptic Integral of the First Kind",
+  "latex": "K(k) = \\int_0^{\\pi/2} \\frac{d\\theta}{\\sqrt{1-k^2\\sin^2\\theta}}",
+  "domain": "Special Functions",
+  "difficulty": 4,
+  "description": "These integrals resisted elementary evaluation long enough that Legendre spent much of his career (from the 1780s) classifying and tabulating them, initially motivated by the problem of computing an ellipse's arc length -- hence the name, even though the integral itself isn't elliptic in shape. The same integral gives the exact period of a pendulum at any amplitude, not just the small-angle approximation that simplifies it away to simple harmonic motion.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

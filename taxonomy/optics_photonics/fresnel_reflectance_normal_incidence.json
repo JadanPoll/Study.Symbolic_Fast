@@ -1,0 +1,10 @@
+{
+  "id": "fresnel_reflectance_normal_incidence",
+  "name": "Fresnel Reflectance (Normal Incidence)",
+  "latex": "R = \\left(\\frac{n_1-n_2}{n_1+n_2}\\right)^2",
+  "domain": "Optics & Photonics",
+  "difficulty": 3,
+  "description": "A special case of Fresnel's full 1823 equations for how much light reflects versus transmits at an interface between two media -- derived from requiring the electric and magnetic fields to match up continuously across the boundary, treating light fully as a wave rather than a simple ray. It's why a plain glass window reflects about 4% of light hitting it straight-on (n around 1.5), and the reason anti-reflective coatings on camera lenses and eyeglasses are engineered around minimizing exactly this quantity.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

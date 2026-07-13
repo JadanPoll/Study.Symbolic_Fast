@@ -1,0 +1,10 @@
+{
+  "id": "jensen_shannon_divergence",
+  "name": "Jensen-Shannon Divergence",
+  "latex": "JSD(P\\|Q) = \\tfrac12 D_{KL}(P\\|M) + \\tfrac12 D_{KL}(Q\\|M),\\ M=\\tfrac12(P+Q)",
+  "domain": "Information Theory",
+  "difficulty": 3,
+  "description": "Built directly on top of KL divergence to fix its two inconvenient properties -- KL divergence is asymmetric and can blow up to infinity when one distribution assigns zero probability somewhere the other doesn't. Symmetrizing against the midpoint distribution M gives a proper, bounded, always-finite distance between distributions, part of why it later turned up as the loss function in the original 2014 GAN paper.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "projectile_range_equation",
+  "name": "Projectile Range Equation",
+  "latex": "R = \\frac{v_0^2 \\sin(2\\theta)}{g}",
+  "domain": "Classical Mechanics",
+  "difficulty": 1,
+  "description": "Galileo worked out that projectile motion decomposes cleanly into independent horizontal and vertical pieces in the early 1600s, overturning the Aristotelian idea that a cannonball's flight was some single, indivisible curved motion. This formula falls straight out of that decomposition, and its symmetry around 45 degrees (both 30 and 60 degrees give the same range) is a direct, checkable consequence of the double-angle identity for sine.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

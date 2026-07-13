@@ -1,0 +1,10 @@
+{
+  "id": "cobb_douglas_production_function",
+  "name": "Cobb-Douglas Production Function",
+  "latex": "Y = AK^\\alpha L^\\beta",
+  "domain": "Economics & Game Theory",
+  "difficulty": 2,
+  "description": "Cobb and Douglas proposed this in 1928 to fit real US manufacturing data, finding that a simple product of capital K and labor L raised to fixed powers matched observed output remarkably well across decades of data. Its exponents alpha and beta have a clean economic meaning as the output elasticities of capital and labor -- when they sum to 1, doubling both inputs exactly doubles output, the mathematical definition of 'constant returns to scale.'",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "liouvilles_theorem_complex",
+  "name": "Liouville's Theorem",
+  "latex": "f \\text{ entire and bounded} \\implies f \\text{ is constant}",
+  "domain": "Complex Analysis",
+  "difficulty": 3,
+  "description": "Named for Liouville though Cauchy proved it first -- a strikingly rigid fact with no real-analysis analogue: a complex function differentiable everywhere on the whole plane and never blowing up must be perfectly constant, no exceptions. It's the shortest known route to the fundamental theorem of algebra (every non-constant polynomial has a root), since a root-free polynomial would give a bounded entire function via its reciprocal.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "reynolds_number",
+  "name": "Reynolds Number",
+  "latex": "Re = \\frac{\\rho u L}{\\mu}",
+  "domain": "Fluid Dynamics",
+  "difficulty": 2,
+  "description": "Reynolds ran dye-in-pipe experiments in 1883 and found that the transition from smooth laminar flow to chaotic turbulence wasn't governed by speed or pipe width alone, but by this dimensionless ratio of inertial to viscous forces. It's the single number that tells you whether a given flow -- blood in a capillary, air over a wing, water in a pipe -- will be laminar or turbulent, regardless of the fluid or scale involved.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

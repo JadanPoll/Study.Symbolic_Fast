@@ -1,0 +1,10 @@
+{
+  "pending": [
+    "population_biology/lotka_volterra",
+    "information_theory/von_neumann_entropy"
+  ],
+  "processed": [
+    "quantum_mechanics/schrodinger_time_dependent",
+    "optimization_ml/kkt_stationarity"
+  ]
+}

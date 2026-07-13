@@ -1,0 +1,10 @@
+{
+  "id": "jeans_instability_criterion",
+  "name": "Jeans Instability Criterion",
+  "latex": "M > M_J = \\left(\\frac{5k_BT}{G\\mu m_H}\\right)^{3/2}\\left(\\frac{3}{4\\pi\\rho}\\right)^{1/2}",
+  "domain": "Cosmology & Astrophysics",
+  "difficulty": 4,
+  "description": "Jeans worked this out in 1902, asking exactly when a cloud of gas becomes gravitationally unstable and collapses under its own weight rather than simply dispersing -- a competition between gravity pulling inward and thermal pressure pushing outward, with a sharp mass threshold separating the two outcomes. It's the equation that actually explains why stars form at all: interstellar gas clouds are stable dust and gas until something (a supernova shockwave, galactic compression) pushes a region over this threshold.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

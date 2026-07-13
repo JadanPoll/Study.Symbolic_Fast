@@ -1,0 +1,10 @@
+{
+  "id": "laguerre_polynomials",
+  "name": "Laguerre Polynomials",
+  "latex": "x y'' + (1-x)y' + ny = 0",
+  "domain": "Special Functions",
+  "difficulty": 3,
+  "description": "Laguerre studied these in the 1870s in the context of integral approximation techniques; they solve this differential equation and are naturally orthogonal on the half-line [0,infinity) with an exponential weight, rather than on a finite interval like Legendre or Chebyshev polynomials. Their real claim to fame is physical: the radial part of the hydrogen atom's exact Schrodinger-equation wavefunctions is built directly from the associated Laguerre polynomials, the same way angular parts are built from Legendre polynomials -- two 19th-century pure-math constructions turning out to be exactly the right shape quantum mechanics needed sixty years before it existed.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "boltzmann_entropy_formula",
+  "name": "Boltzmann Entropy Formula",
+  "latex": "S = k_B \\ln \\Omega",
+  "domain": "Thermodynamics & Statistical Mechanics",
+  "difficulty": 3,
+  "description": "Boltzmann proposed this in the 1870s-77, so proud of the result that he had it engraved on his tombstone -- entropy, previously understood only as an abstract thermodynamic quantity via Clausius's heat-and-temperature definition, is here redefined as literally counting the number of microscopic arrangements Omega consistent with a given macroscopic state. It's the bridge equation that turns the mysterious tendency of entropy to increase into simple probability: disordered macrostates just have vastly more microstates available to them.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

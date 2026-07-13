@@ -1,0 +1,10 @@
+{
+  "id": "perron_frobenius_theorem",
+  "name": "Perron-Frobenius Theorem",
+  "latex": "A_{ij} > 0 \\implies \\exists!\\ \\lambda_{max} > 0 \\text{ with a positive eigenvector}",
+  "domain": "Linear Algebra",
+  "difficulty": 4,
+  "description": "Perron proved the positive-matrix case in 1907; Frobenius extended it to the more general non-negative, irreducible case a few years later, originally as a piece of pure linear algebra with no application in mind. It guarantees that a matrix with all-positive (or suitably connected non-negative) entries has one dominant eigenvalue with an eigenvector that's entirely positive -- the mathematical fact underneath Google's original PageRank algorithm, which is fundamentally a search for exactly this dominant eigenvector of the web's link matrix.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

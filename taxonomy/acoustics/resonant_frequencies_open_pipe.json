@@ -1,0 +1,10 @@
+{
+  "id": "resonant_frequencies_open_pipe",
+  "name": "Resonant Frequencies of an Open Pipe",
+  "latex": "f_n = \\frac{nv}{2L},\\quad n=1,2,3,\\dots",
+  "domain": "Acoustics",
+  "difficulty": 2,
+  "description": "Falls directly out of solving the 1D wave equation already in this collection with the boundary condition that both ends of the pipe are open (pressure nodes, displacement antinodes) -- the same mathematical machinery Fourier developed for heat, applied to sound. It's the equation every wind instrument maker uses: a flute or organ pipe's fundamental pitch and full overtone series are fixed entirely by its length L once this formula is solved.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

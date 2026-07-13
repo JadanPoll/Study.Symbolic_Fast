@@ -1,0 +1,10 @@
+{
+  "id": "gudermannian_function",
+  "name": "Gudermannian Function",
+  "latex": "\\operatorname{gd}(x) = 2\\arctan\\!\\left(e^{x}\\right) - \\frac{\\pi}{2} = \\arctan(\\sinh x)",
+  "domain": "Special Functions",
+  "difficulty": 3,
+  "description": "Gudermann studied this in the 1830s as a direct dictionary translating between the circular (trigonometric) and hyperbolic functions without ever leaving the real number line -- gd(x) is the angle whose ordinary tangent equals the hyperbolic sine of x, meaning sin(gd(x)) = tanh(x) and cos(gd(x)) = sech(x) exactly. It's the real-valued shadow of a fact that's otherwise only visible by going through complex numbers (cos(ix) = cosh(x)), and shows up concretely as the inverse of the Mercator map projection's latitude-stretching formula.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

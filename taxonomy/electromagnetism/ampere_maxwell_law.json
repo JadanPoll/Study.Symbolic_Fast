@@ -1,0 +1,10 @@
+{
+  "id": "ampere_maxwell_law",
+  "name": "Ampere-Maxwell Law",
+  "latex": "\\nabla\\times\\mathbf{B} = \\mu_0\\mathbf{J} + \\mu_0\\varepsilon_0\\frac{\\partial \\mathbf{E}}{\\partial t}",
+  "domain": "Electromagnetism",
+  "difficulty": 4,
+  "description": "Curl of B sourced by real current plus Maxwell's displacement current, the time-derivative of E. The displacement-current term looks like a minor correction but it's actually the term that makes electromagnetic waves mathematically possible -- without it, light doesn't fall out of the equations at all.",
+  "source": "seed",
+  "added": "2026-07-09"
+}

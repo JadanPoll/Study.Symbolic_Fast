@@ -1,0 +1,10 @@
+{
+  "id": "hardy_weinberg",
+  "name": "Hardy-Weinberg Equation",
+  "latex": "p^2 + 2pq + q^2 = 1",
+  "domain": "Population Biology",
+  "difficulty": 1,
+  "description": "G.H. Hardy, a pure mathematician with famously little interest in applied science, worked this out in a short 1908 letter to Science almost as an aside, after a colleague mentioned a genetics puzzle at a dinner party -- Wilhelm Weinberg derived the same result independently and slightly earlier, though Hardy's name attached first in the English-speaking world. It says that in a population with no selection, mutation, migration, or drift, allele frequencies (p and q) settle into fixed genotype proportions after one generation and stay there. It's most useful as a null hypothesis: any real population that deviates from these proportions is a signal that evolution is actively happening.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

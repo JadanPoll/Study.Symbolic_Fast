@@ -1,0 +1,10 @@
+{
+  "id": "renormalization_group_equation",
+  "name": "Callan-Symanzik (Renormalization Group) Equation",
+  "latex": "\\left[\\mu\\frac{\\partial}{\\partial\\mu} + \\beta(g)\\frac{\\partial}{\\partial g} + n\\gamma\\right]G^{(n)} = 0",
+  "domain": "Quantum Mechanics > Quantum Field Theory",
+  "difficulty": 5,
+  "description": "Callan and Symanzik derived this independently in 1970 to deal with an uncomfortable fact quantum field theory forced on physicists: a coupling constant like the electric charge isn't actually constant, its effective value depends on the energy scale mu at which you measure it. The beta function beta(g) encodes exactly how fast a coupling 'runs' with scale, and its sign is the difference between a theory that becomes weaker at short distances (QCD's asymptotic freedom, quarks nearly free inside a proton) and one that doesn't -- the equation that makes 'What is the charge of an electron?' a question with a scale-dependent answer, not a fixed number.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

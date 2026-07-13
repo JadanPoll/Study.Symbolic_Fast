@@ -1,0 +1,10 @@
+{
+  "id": "hubbles_law",
+  "name": "Hubble's Law",
+  "latex": "v = H_0 d",
+  "domain": "Cosmology & Astrophysics",
+  "difficulty": 1,
+  "description": "Edwin Hubble published the observational relationship in 1929, though Georges Lemaitre had derived the same relation theoretically two years earlier from Einstein's field equations and estimated a similar constant -- Lemaitre's priority went largely unrecognized for decades, partly because his 1927 paper was published in a low-circulation Belgian journal. The law says a galaxy's recession velocity is directly proportional to its distance, exactly what you'd expect if space itself is uniformly expanding rather than galaxies flying apart through fixed space. It was the first real observational evidence for an expanding universe, and running the expansion backward is what points to a Big Bang in the first place.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

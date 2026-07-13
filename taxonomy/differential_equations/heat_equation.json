@@ -1,0 +1,10 @@
+{
+  "id": "heat_equation",
+  "name": "Heat Equation",
+  "latex": "\\frac{\\partial u}{\\partial t} = \\alpha \\nabla^2 u",
+  "domain": "Differential Equations",
+  "difficulty": 3,
+  "description": "The equation Fourier was actually trying to solve in 1822 when he introduced Fourier series -- he wanted to describe how heat spreads through a solid body over time. It says the rate of temperature change at a point is proportional to how 'cupped' the temperature is around that point (the Laplacian) -- a sharp local peak flattens fast, a smooth region barely changes. Beyond literal heat flow, the same equation governs diffusion of any conserved quantity (chemical concentration, probability density in a random walk) and is one of the three canonical PDEs every course in mathematical physics is built around.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

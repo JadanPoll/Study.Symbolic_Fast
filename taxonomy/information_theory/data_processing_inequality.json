@@ -1,0 +1,10 @@
+{
+  "id": "data_processing_inequality",
+  "name": "Data Processing Inequality",
+  "latex": "X \\to Y \\to Z\\ \\text{(Markov chain)} \\implies I(X;Z) \\le I(X;Y)",
+  "domain": "Information Theory",
+  "difficulty": 3,
+  "description": "A direct consequence of Shannon's mutual information framework, formalizing an intuitive but easy-to-forget fact: no amount of clever downstream processing can ever manufacture new information about X that wasn't already present in Y. It's a load-bearing constraint in machine learning -- no matter how sophisticated a neural network's later layers are, they cannot recover information about the input that earlier layers already discarded.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

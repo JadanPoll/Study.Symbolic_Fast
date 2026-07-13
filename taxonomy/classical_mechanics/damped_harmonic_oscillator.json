@@ -1,0 +1,10 @@
+{
+  "id": "damped_harmonic_oscillator",
+  "name": "Damped Harmonic Oscillator",
+  "latex": "m\\ddot x + c\\dot x + kx = 0",
+  "domain": "Classical Mechanics",
+  "difficulty": 2,
+  "description": "Inertia and a restoring spring force fighting a velocity-proportional drag that bleeds energy out of the system. Three terms in falling derivative order: m x-double-dot, c x-dot, kx. The regime -- underdamped, critical, overdamped -- flips on the sign of c-squared minus 4mk, not just on how big c is.",
+  "source": "seed",
+  "added": "2026-07-09"
+}

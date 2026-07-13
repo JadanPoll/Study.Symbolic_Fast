@@ -1,0 +1,10 @@
+{
+  "id": "schrodinger_time_dependent",
+  "name": "Time-Dependent Schrodinger Equation",
+  "latex": "i\\hbar\\frac{\\partial}{\\partial t}\\Psi(\\mathbf{r},t) = \\hat H\\Psi(\\mathbf{r},t)",
+  "domain": "Quantum Mechanics",
+  "difficulty": 3,
+  "description": "Quantum state evolution driven by the energy operator. An imaginary i multiplying a time derivative on the left, the Hamiltonian acting on the wavefunction on the right; H-hat is an operator, not a number, and that i out front is what keeps probability conserved instead of the state decaying or blowing up.",
+  "source": "seed",
+  "added": "2026-07-09"
+}

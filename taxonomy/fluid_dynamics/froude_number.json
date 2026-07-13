@@ -1,0 +1,10 @@
+{
+  "id": "froude_number",
+  "name": "Froude Number",
+  "latex": "Fr = \\frac{v}{\\sqrt{gL}}",
+  "domain": "Fluid Dynamics",
+  "difficulty": 3,
+  "description": "Froude introduced this dimensionless ratio in the 1870s designing scale-model ship hulls, needing a way to know which model speed correctly mimics a full-size ship's wave-making behavior despite the huge difference in scale. It's the reason naval architects can test a 1:50 scale model in a towing tank and trust the results: matching Froude number, not matching raw speed, is what makes the two flows dynamically similar.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

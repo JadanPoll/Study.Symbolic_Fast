@@ -1,0 +1,10 @@
+{
+  "id": "no_cloning_theorem",
+  "name": "No-Cloning Theorem",
+  "latex": "\\nexists\\, U \\text{ (unitary)} : U(|\\psi\\rangle\\otimes|0\\rangle) = |\\psi\\rangle\\otimes|\\psi\\rangle\\ \\ \\forall|\\psi\\rangle",
+  "domain": "Quantum Mechanics",
+  "difficulty": 4,
+  "description": "Wootters, Zurek, and independently Dieks proved this in 1982, settling a question raised by attempts to use entanglement for faster-than-light signaling: quantum mechanics' own linearity makes it mathematically impossible to build a machine that copies an arbitrary unknown quantum state, full stop, not an engineering limitation but a structural one. It's the reason quantum cryptography can detect eavesdropping at all (an eavesdropper physically cannot copy the qubit without disturbing it) and why quantum error correction has to work by spreading information across entangled qubits instead of simple redundant copies.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

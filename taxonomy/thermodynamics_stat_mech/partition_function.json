@@ -1,0 +1,10 @@
+{
+  "id": "partition_function",
+  "name": "Partition Function",
+  "latex": "Z = \\sum_i e^{-E_i/k_B T}",
+  "domain": "Thermodynamics & Statistical Mechanics",
+  "difficulty": 3,
+  "description": "Looks like a normalizing constant sitting in the denominator of the Boltzmann distribution, but it's really the single object statistical mechanics is built around -- every thermodynamic quantity (free energy, entropy, pressure, heat capacity) can be extracted from Z by differentiating it with respect to temperature or other parameters. The name ('Zustandssumme,' sum over states) comes from Boltzmann's German terminology. Computing Z exactly is usually impossible for real systems; most of statistical mechanics is really the art of approximating it.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

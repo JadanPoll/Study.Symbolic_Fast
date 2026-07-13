@@ -1,0 +1,10 @@
+{
+  "id": "characteristic_polynomial",
+  "name": "Characteristic Polynomial",
+  "latex": "\\det(A - \\lambda I) = 0",
+  "domain": "Linear Algebra",
+  "difficulty": 2,
+  "description": "The equation actually being solved when you 'find the eigenvalues' of a matrix -- Cauchy and Cayley developed the determinant and matrix machinery behind this in the mid-1800s, decades before eigenvalues were understood as a unifying concept across physics and mathematics. Its roots are exactly the eigenvalues, connecting the abstract algebra of polynomials to the geometric action of a linear map.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "fermi_dirac_integral",
+  "name": "Complete Fermi-Dirac Integral",
+  "latex": "F_j(\\eta) = \\frac{1}{\\Gamma(j+1)}\\int_0^\\infty \\frac{x^j}{e^{x-\\eta}+1}\\,dx",
+  "domain": "Special Functions",
+  "difficulty": 4,
+  "description": "A specific reparametrization of the polylogarithm (Li_{j+1}(-e^\\eta) = -Gamma(j+1) F_j(eta)) that shows up constantly in condensed-matter and astrophysical calculations wherever the Fermi-Dirac distribution already in this collection needs to be integrated over all energies rather than evaluated at one -- computing a metal's electron density, or a white dwarf's electron degeneracy pressure, requires exactly this integral, not just the underlying distribution function alone.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

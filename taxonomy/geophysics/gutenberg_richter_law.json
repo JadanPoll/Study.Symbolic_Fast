@@ -1,0 +1,10 @@
+{
+  "id": "gutenberg_richter_law",
+  "name": "Gutenberg-Richter Law",
+  "latex": "\\log_{10} N = a - bM",
+  "domain": "Geophysics",
+  "difficulty": 3,
+  "description": "Gutenberg and Richter found this relation in 1944 tabulating decades of earthquake records: the number N of earthquakes above a given magnitude M falls off as a power law, with the constant b (empirically close to 1 almost everywhere on Earth) meaning small earthquakes vastly outnumber large ones in a precise, predictable ratio. It's a genuine example of scale-invariance in a real geological system, the same kind of power-law behavior that shows up in wildfire sizes, solar flare energies, and word frequencies in language -- systems that look completely unrelated on the surface.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

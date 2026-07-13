@@ -1,0 +1,10 @@
+{
+  "id": "poisson_distribution",
+  "name": "Poisson Distribution",
+  "latex": "P(X=k) = \\frac{\\lambda^k e^{-\\lambda}}{k!}",
+  "domain": "Probability & Statistics",
+  "difficulty": 2,
+  "description": "Poisson derived this in 1837 as the limit of a binomial distribution when the number of trials grows large while the expected number of successes stays fixed -- the distribution of rare events. Bortkiewicz's famous 1898 application, counting Prussian cavalry soldiers killed by horse kicks per year per corps, is the textbook example of a real dataset matching the Poisson distribution almost exactly.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

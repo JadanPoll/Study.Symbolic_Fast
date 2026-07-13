@@ -1,0 +1,10 @@
+{
+  "id": "wave_equation_1d",
+  "name": "Wave Equation (1D)",
+  "latex": "\\frac{\\partial^2 u}{\\partial t^2} = c^2\\frac{\\partial^2 u}{\\partial x^2}",
+  "domain": "Differential Equations",
+  "difficulty": 2,
+  "description": "D'Alembert derived and solved this in 1746 studying a vibrating string, giving one of the first PDEs ever solved in closed form -- his solution (any shape moving right, plus any shape moving left, at speed c) directly kicked off a decades-long dispute with Euler and Daniel Bernoulli over what kinds of functions were even allowed to describe a physical string's shape, a fight that quietly forced 18th-century mathematicians to sharpen what a 'function' actually meant. Unlike the heat equation, this one doesn't smooth things out over time -- sharp kinks in the initial shape survive and just travel.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "catalan_numbers",
+  "name": "Catalan Numbers",
+  "latex": "C_n = \\frac{1}{n+1}\\binom{2n}{n}",
+  "domain": "Graph Theory & Combinatorics",
+  "difficulty": 3,
+  "description": "Euler first encountered these counting the ways to triangulate a convex polygon in the 1750s; Catalan's name attached after his own 1838 work on a related counting problem. The same sequence of numbers turns up, seemingly coincidentally at first, counting balanced parenthesis expressions, binary search tree shapes, and lattice paths that never cross a diagonal -- dozens of superficially unrelated counting problems that all turn out to be secretly the same problem in disguise.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

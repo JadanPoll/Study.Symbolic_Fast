@@ -1,0 +1,10 @@
+{
+  "id": "mobius_function",
+  "name": "Mobius Function",
+  "latex": "\\mu(n) = \\begin{cases} 1 & n=1\\\\ (-1)^k & n \\text{ is a product of } k \\text{ distinct primes}\\\\ 0 & n \\text{ has a squared prime factor}\\end{cases}",
+  "domain": "Number Theory",
+  "difficulty": 3,
+  "description": "Mobius defined this in 1832 as the exact coefficient needed to make the inversion formula already in this collection work -- a function built entirely from a number's prime factorization pattern, not its size. Its values look almost like noise (it's conjectured, and closely tied to the Riemann Hypothesis, that partial sums of mu(n) grow no faster than any polynomial rate below n^{1/2+epsilon}), yet it precisely encodes deep structural information about how primes are distributed.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

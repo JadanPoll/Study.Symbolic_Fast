@@ -1,0 +1,10 @@
+{
+  "id": "error_function",
+  "name": "Error Function",
+  "latex": "\\operatorname{erf}(x) = \\frac{2}{\\sqrt{\\pi}}\\int_0^x e^{-t^2}\\,dt",
+  "domain": "Special Functions",
+  "difficulty": 2,
+  "description": "Built directly from the Gaussian integral (which has no elementary antiderivative), the error function arose from de Moivre and Laplace's 18th-century work on the normal distribution as an approximation to the binomial. It's the function you actually evaluate to turn a z-score into a probability, and reappears in physics wherever diffusion smooths out a sharp initial boundary, like heat spreading from a point source.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

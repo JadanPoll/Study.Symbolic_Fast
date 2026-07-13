@@ -1,0 +1,10 @@
+{
+  "id": "convolution_theorem",
+  "name": "Convolution Theorem",
+  "latex": "\\mathcal F\\{f * g\\} = \\mathcal F\\{f\\}\\cdot \\mathcal F\\{g\\}",
+  "domain": "Signal Processing",
+  "difficulty": 3,
+  "description": "A direct consequence of the Fourier transform's linearity, proven alongside the transform's early development, stating that convolving two functions in the time domain is exactly equivalent to simply multiplying their Fourier transforms in the frequency domain. It's the computational shortcut behind nearly all fast digital filtering and image processing -- convolving a large signal directly is slow, but transforming, multiplying, and transforming back (the basis of the Fast Fourier Transform's practical speedup) is often dramatically faster.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

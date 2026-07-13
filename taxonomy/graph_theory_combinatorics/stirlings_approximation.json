@@ -1,0 +1,10 @@
+{
+  "id": "stirlings_approximation",
+  "name": "Stirling's Approximation",
+  "latex": "n! \\approx \\sqrt{2\\pi n}\\left(\\frac{n}{e}\\right)^n",
+  "domain": "Graph Theory & Combinatorics",
+  "difficulty": 3,
+  "description": "De Moivre found the essential form while working on the normal approximation to the binomial distribution in the 1730s; Stirling refined the constant shortly after. It's the tool that makes factorials -- which grow far too explosively to compute or reason about directly for large n -- tractable in closed form, indispensable throughout statistical mechanics (computing entropy via the Boltzmann formula above requires factorials of enormous particle counts) and asymptotic analysis of algorithms.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

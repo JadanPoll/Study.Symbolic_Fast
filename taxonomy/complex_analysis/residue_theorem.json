@@ -1,0 +1,10 @@
+{
+  "id": "residue_theorem",
+  "name": "Residue Theorem",
+  "latex": "\\oint_C f(z)\\,dz = 2\\pi i \\sum_k \\operatorname{Res}(f, z_k)",
+  "domain": "Complex Analysis",
+  "difficulty": 4,
+  "description": "The generalization of the Cauchy integral formula to functions with singularities (poles) inside the contour, developed by Cauchy through the 1820s-1850s. Instead of a difficult integral, you only need the 'residue' -- a single number capturing the singular behavior -- at each enclosed pole, sum them, multiply by 2*pi*i, done. It's a practical, widely-used trick for evaluating real-valued integrals (including many with no elementary antiderivative) by extending them into the complex plane and closing the contour around the poles.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

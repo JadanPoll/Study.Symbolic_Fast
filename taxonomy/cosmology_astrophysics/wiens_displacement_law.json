@@ -1,0 +1,10 @@
+{
+  "id": "wiens_displacement_law",
+  "name": "Wien's Displacement Law",
+  "latex": "\\lambda_{max} T = b",
+  "domain": "Cosmology & Astrophysics",
+  "difficulty": 2,
+  "description": "Wien found in 1893, years before Planck's full blackbody formula existed, that a hot object's peak emission wavelength scales inversely with its temperature -- the reason a metal glows red, then white, then blue-white as it's heated further. Astronomers use this constant relation directly to read a star's surface temperature off nothing more than its color.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

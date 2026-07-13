@@ -1,0 +1,4 @@
+In mathematics and physics, "canonical" is essentially a fancy word for "standard," "natural," or "the default choice everyone agreed upon." Math frequently deals with concepts or objects that can be written or represented in infinitely many valid ways. To avoid absolute chaos, mathematicians pick one specific, elegant, and universally understood way to represent that object. That preferred representation is its "canonical" form.
+
+
+In Hamiltonian mechanics, a canonical transformation is a change of canonical coordinates (q, p) → (Q, P) that preserves the form of Hamilton's equations. This is sometimes known as form invariance. Although Hamilton's equations are preserved, it need not preserve the explicit form of the Hamiltonian itself. 

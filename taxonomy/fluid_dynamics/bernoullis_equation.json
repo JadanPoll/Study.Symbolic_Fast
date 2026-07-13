@@ -1,0 +1,10 @@
+{
+  "id": "bernoullis_equation",
+  "name": "Bernoulli's Equation",
+  "latex": "p + \\tfrac{1}{2}\\rho v^2 + \\rho g h = \\text{const}",
+  "domain": "Fluid Dynamics",
+  "difficulty": 2,
+  "description": "An energy ledger along a streamline -- pressure, kinetic energy per volume, and gravitational potential energy per volume, summing to a constant. Only holds along the same streamline, for steady, inviscid, incompressible flow; drop any one of those conditions and the 'constant' stops being constant.",
+  "source": "seed",
+  "added": "2026-07-09"
+}

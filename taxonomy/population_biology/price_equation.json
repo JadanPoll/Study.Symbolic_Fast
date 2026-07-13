@@ -1,0 +1,10 @@
+{
+  "id": "price_equation",
+  "name": "Price Equation",
+  "latex": "\\Delta \\bar z = \\text{Cov}(w,z) + E(w\\,\\Delta z)",
+  "domain": "Population Biology",
+  "difficulty": 4,
+  "description": "George Price, an eccentric physical chemist with no formal biology training, derived this in 1970 to give natural selection an exact, fully general mathematical statement -- valid for any trait, any population structure, without the simplifying assumptions most population-genetics models require. It cleanly separates evolutionary change into the part driven by selection (the covariance between fitness and trait) and the part driven by everything else, and was later used to formalize Hamilton's rule for the evolution of altruism.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

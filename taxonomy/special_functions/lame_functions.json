@@ -1,0 +1,10 @@
+{
+  "id": "lame_functions",
+  "name": "Lame Functions",
+  "latex": "\\frac{d^2y}{dx^2} + (h - n(n+1)k^2 \\operatorname{sn}^2 x)y = 0",
+  "domain": "Special Functions",
+  "difficulty": 5,
+  "description": "Lame introduced these in 1837 solving Laplace's equation already in this collection in ellipsoidal coordinates -- the natural coordinate system for problems involving actual ellipsoids rather than spheres or cylinders, like the gravitational field of a non-spherical asteroid or planet. The equation's coefficient is built from the Jacobian elliptic function sn already in this collection, which is what forces Lame functions to inherit a genuinely more intricate periodicity structure than the more familiar Legendre functions that solve the same equation's spherical special case.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "relativistic_doppler_effect",
+  "name": "Relativistic Doppler Effect",
+  "latex": "f_{obs} = f_{src}\\sqrt{\\frac{1-\\beta}{1+\\beta}}",
+  "domain": "Relativity",
+  "difficulty": 3,
+  "description": "Einstein derived the relativistic correction to the classical Doppler shift in his original 1905 paper, adding a time-dilation factor on top of the ordinary wave-compression effect that already existed in Newtonian acoustics and pre-relativistic optics. It's the equation underlying the cosmological redshift used to measure galaxies' recession velocities, and the reason there's a nonzero transverse Doppler shift -- a purely relativistic effect with no classical analogue at all, since a source moving exactly perpendicular to the observer still appears redshifted from time dilation alone.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

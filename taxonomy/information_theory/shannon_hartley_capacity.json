@@ -1,0 +1,10 @@
+{
+  "id": "shannon_hartley_capacity",
+  "name": "Shannon-Hartley Theorem",
+  "latex": "C = B\\log_2\\left(1 + \\frac{S}{N}\\right)",
+  "domain": "Information Theory",
+  "difficulty": 3,
+  "description": "In information theory, the Shannon–Hartley theorem tells the maximum rate at which information can be transmitted over a communications channel of a specified bandwidth in the presence of noise. It is an application of the noisy-channel coding theorem to the archetypal case of a continuous-time analog communications channel subject to Gaussian noise. The theorem establishes Shannon's channel capacity for such a communication link, a bound on the maximum amount of error-free information per time unit that can be transmitted with a specified bandwidth in the presence of the noise interference, assuming that the signal power is bounded, and that the Gaussian noise process is characterized by a known power or power spectral density. The law is named after Claude Shannon and Ralph Hartley.",
+  "source": "seed",
+  "added": "2026-07-09"
+}

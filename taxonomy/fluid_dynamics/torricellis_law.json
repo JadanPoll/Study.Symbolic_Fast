@@ -1,0 +1,10 @@
+{
+  "id": "torricellis_law",
+  "name": "Torricelli's Law",
+  "latex": "v = \\sqrt{2gh}",
+  "domain": "Fluid Dynamics",
+  "difficulty": 2,
+  "description": "Torricelli derived this in 1643, noticing that fluid draining from a hole near the bottom of a tank exits at exactly the speed a droplet would reach falling freely from the height of the fluid surface above it -- an early, striking special case of what would later become Bernoulli's more general energy-conservation principle for fluids, discovered nearly a century before Bernoulli's own 1738 work.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

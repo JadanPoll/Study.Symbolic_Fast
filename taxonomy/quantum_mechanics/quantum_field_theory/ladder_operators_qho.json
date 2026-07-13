@@ -1,0 +1,10 @@
+{
+  "id": "ladder_operators_qho",
+  "name": "Ladder Operators for the Quantum Harmonic Oscillator",
+  "latex": "a = \\sqrt{\\frac{m\\omega}{2\\hbar}}\\left(x+\\frac{ip}{m\\omega}\\right),\\quad H = \\hbar\\omega\\left(a^\\dagger a + \\tfrac12\\right)",
+  "domain": "Quantum Mechanics > Quantum Field Theory",
+  "difficulty": 3,
+  "description": "Dirac developed this algebraic trick between 1926 and 1930 specifically to sidestep solving the harmonic oscillator's Schrodinger equation as a differential equation at all -- the commutator [a,a-dagger]=1, inherited directly from the canonical position-momentum commutation relation, forces the energy levels into evenly-spaced rungs on its own. This raising-and-lowering machinery generalizes directly into quantum field theory's creation and annihilation operators, where each rung becomes a state with one more field quantum.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

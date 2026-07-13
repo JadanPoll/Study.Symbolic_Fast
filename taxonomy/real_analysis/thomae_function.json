@@ -1,0 +1,10 @@
+{
+  "id": "thomae_function",
+  "name": "Thomae's Function",
+  "latex": "f(x) = \\begin{cases} \\frac1q & x=\\frac pq \\text{ in lowest terms}\\\\ 0 & x \\text{ irrational}\\end{cases}",
+  "domain": "Real Analysis",
+  "difficulty": 4,
+  "description": "Thomae described this function in 1875 as a striking companion piece to the Dirichlet function's pathology, except with the continuity behavior flipped in an even stranger way: it's continuous at every irrational number and discontinuous at every rational one, the exact opposite pattern of what naive intuition would expect. The proof hinges on the fact that rationals with small denominators are 'rare' in any given neighborhood while irrationals are always densely surrounding any point, forcing the function's value to shrink toward zero as you approach any point from the irrationals -- a real analysis staple specifically because it shows continuity and 'looking smooth' can come apart in genuinely surprising ways.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

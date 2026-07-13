@@ -1,0 +1,10 @@
+{
+  "id": "rayleigh_criterion",
+  "name": "Rayleigh Criterion",
+  "latex": "\\theta_{min} \\approx 1.22\\,\\frac{\\lambda}{D}",
+  "domain": "Optics & Photonics",
+  "difficulty": 3,
+  "description": "Rayleigh proposed this resolution limit in 1879, quantifying exactly when two point sources of light (two stars, two headlights at a distance) become indistinguishable through an aperture of diameter D -- diffraction, not lens quality, is the hard physical floor no amount of engineering can push below for a given aperture and wavelength. It's the equation that sets the Hubble Space Telescope's ultimate resolving power and the reason radio telescope arrays are built enormous: D has to be huge to compensate for radio's much longer wavelength.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "beta_function",
+  "name": "Beta Function",
+  "latex": "B(x,y) = \\int_0^1 t^{x-1}(1-t)^{y-1}\\,dt = \\frac{\\Gamma(x)\\Gamma(y)}{\\Gamma(x+y)}",
+  "domain": "Special Functions",
+  "difficulty": 3,
+  "description": "Euler studied this integral alongside the Gamma function in the 1730s-40s; Legendre later gave it the name and B(,) notation. The identity linking it back to Gamma turns a two-parameter integral that's otherwise hard to evaluate directly into simple Gamma-function arithmetic, which is why it shows up as the normalizing constant of the Beta probability distribution.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "distance_modulus",
+  "name": "Distance Modulus",
+  "latex": "m - M = 5\\log_{10}(d) - 5",
+  "domain": "Cosmology & Astrophysics",
+  "difficulty": 2,
+  "description": "A simple logarithmic bookkeeping relation between an object's apparent brightness m (how bright it looks from Earth) and its absolute brightness M (how bright it would look from a fixed standard distance of 10 parsecs), used throughout astronomy the moment either quantity plus the distance is known. It's the working equation behind the entire cosmic distance ladder: measure a Cepheid variable's period to infer M, measure its apparent m, and this formula alone hands you the distance.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

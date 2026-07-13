@@ -1,0 +1,10 @@
+{
+  "id": "variance_definition",
+  "name": "Variance",
+  "latex": "\\operatorname{Var}(X) = E[(X-\\mu)^2]",
+  "domain": "Probability & Statistics",
+  "difficulty": 1,
+  "description": "Formalized as part of the broader development of statistical theory in the late 19th century (Pearson coined the term 'standard deviation' in 1893), variance quantifies precisely how spread out a random variable's values are around its own mean, squaring deviations so that departures in either direction always contribute positively rather than canceling out. It's the quantity every other measure of statistical spread and uncertainty -- standard deviation, covariance, confidence intervals -- is ultimately built from.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

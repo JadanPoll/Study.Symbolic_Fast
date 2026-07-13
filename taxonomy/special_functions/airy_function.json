@@ -1,0 +1,10 @@
+{
+  "id": "airy_function",
+  "name": "Airy Equation",
+  "latex": "Ai''(x) - x\\,Ai(x) = 0",
+  "domain": "Special Functions",
+  "difficulty": 3,
+  "description": "Airy introduced this in 1838 while working out the intensity pattern near a caustic -- the bright curved edge of a rainbow, or the focal line of light passed through a wavy surface -- where ordinary geometric optics predicts an unphysical infinite intensity. The equation's oscillating-then-decaying solution describes exactly how that intensity actually spreads out and fades near the caustic edge, and the same mathematics resurfaces in quantum mechanics for a particle in a linear potential (like a charged particle in a uniform field).",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

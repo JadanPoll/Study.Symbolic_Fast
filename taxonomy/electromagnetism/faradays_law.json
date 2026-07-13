@@ -1,0 +1,10 @@
+{
+  "id": "faradays_law",
+  "name": "Faraday's Law of Induction",
+  "latex": "\\nabla\\times\\mathbf{E} = -\\frac{\\partial \\mathbf{B}}{\\partial t}",
+  "domain": "Electromagnetism",
+  "difficulty": 3,
+  "description": "A changing magnetic field makes the electric field curl. Curl of E equals minus the time-derivative of B; that minus sign is Lenz's law baked directly into the math -- the induced E always opposes the change in B, never reinforces it.",
+  "source": "seed",
+  "added": "2026-07-09"
+}

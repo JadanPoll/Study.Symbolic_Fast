@@ -1,0 +1,10 @@
+{
+  "id": "ideal_gas_law",
+  "name": "Ideal Gas Law",
+  "latex": "PV = nRT",
+  "domain": "Thermodynamics & Statistical Mechanics",
+  "difficulty": 1,
+  "description": "Emerged from combining three separately-discovered empirical laws -- Boyle's law (1662, pressure times volume constant at fixed temperature), Charles's law (1780s, volume proportional to temperature at fixed pressure), and Avogadro's law (1811, equal volumes of gas contain equal numbers of molecules at same T and P) -- unified into one equation by Clapeyron in 1834, decades before anyone had a working theory of what a gas actually was at the molecular level. Four variables locked into one linear relationship by a single constant R. It's an idealization: real gases deviate from it exactly where molecules start interacting with each other (high pressure, low temperature) -- the gap between this and reality is precisely what the van der Waals equation was built to patch.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

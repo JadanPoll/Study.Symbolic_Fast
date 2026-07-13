@@ -1,0 +1,10 @@
+{
+  "id": "rectangular_function",
+  "name": "Rectangular Function",
+  "latex": "\\operatorname{rect}(x) = \\begin{cases}1 & |x|<\\tfrac12\\\\ 0 & |x|>\\tfrac12\\end{cases}",
+  "domain": "Signal Processing",
+  "difficulty": 1,
+  "description": "The simplest possible 'window' -- on for a finite interval, off everywhere else -- studied since the early development of Fourier analysis specifically because its Fourier transform is exactly the sinc function already in this collection. That single fact is the source of a huge amount of practical signal-processing pain: any real, finite-duration measurement is implicitly this function multiplied against the true signal, and multiplication in time is convolution in frequency, meaning every real spectral measurement is smeared by a sinc-shaped ripple purely from having measured only a finite window at all.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

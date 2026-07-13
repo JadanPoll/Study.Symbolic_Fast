@@ -1,0 +1,10 @@
+{
+  "id": "maximum_likelihood_estimator",
+  "name": "Maximum Likelihood Estimation",
+  "latex": "\\hat\\theta_{MLE} = \\arg\\max_\\theta \\, L(\\theta \\mid x) = \\arg\\max_\\theta \\prod_i f(x_i;\\theta)",
+  "domain": "Probability & Statistics",
+  "difficulty": 3,
+  "description": "Fisher developed and named the method in a series of papers in the 1910s-20s, formalizing the intuitive idea of choosing whichever parameter value makes the data actually observed the most probable outcome. Its estimates are asymptotically efficient -- as sample size grows, no unbiased estimator does better, with the gap governed exactly by the Fisher information above.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

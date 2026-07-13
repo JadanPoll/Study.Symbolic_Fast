@@ -1,0 +1,9 @@
+--- 2026-07-10 (enriching: description) ---
+Worth knowing: this equation has two independent origin stories that arrived at the same math for different reasons. Claude-Louis Navier derived it first, in 1822, from a molecular picture -- treating the fluid as discrete interacting particles -- and his derivation of the viscous term was actually based on physics that turned out to be wrong (an incorrect model of intermolecular forces), even though the equation he landed on was right. George Stokes rederived it independently in 1845, this time correctly, from continuum mechanics -- treating the fluid as a continuous stress field rather than discrete particles, which is the derivation still taught today. Both got the same equation from genuinely different reasoning, one flawed and one sound.
+
+And it's still an open problem: whether smooth solutions in 3D always exist and stay smooth for all time (or can blow up in finite time) is one of the seven Clay Millennium Prize problems, unsolved as of 2026, $1 million unclaimed. That's not a footnote -- it's the honest reason turbulence is still hard: nobody has proven the equation itself always behaves, even in principle, let alone solved it in general.
+
+Sources:
+- https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_equations
+- https://www.claymath.org/millennium/navier-stokes-equation/
+

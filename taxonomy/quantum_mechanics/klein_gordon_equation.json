@@ -1,0 +1,10 @@
+{
+  "id": "klein_gordon_equation",
+  "name": "Klein-Gordon Equation",
+  "latex": "\\left(\\Box + \\frac{m^2c^2}{\\hbar^2}\\right)\\phi = 0",
+  "domain": "Quantum Mechanics",
+  "difficulty": 4,
+  "description": "Schrodinger's first attempt in 1926 was actually a relativistic wave equation -- what we now call the Klein-Gordon equation -- but he abandoned it because it gave the wrong fine structure for hydrogen and admitted troubling negative-probability solutions, publishing the non-relativistic version instead. Klein and Gordon independently revived it in 1926; it correctly describes spin-0 particles like the Higgs boson, with the negative-energy solutions later reinterpreted via quantum field theory as antiparticles rather than a flaw.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

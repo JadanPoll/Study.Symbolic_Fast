@@ -1,0 +1,10 @@
+{
+  "id": "bernoulli_numbers_generating_function",
+  "name": "Bernoulli Numbers (Generating Function)",
+  "latex": "\\frac{t}{e^t-1} = \\sum_{n=0}^\\infty B_n\\frac{t^n}{n!}",
+  "domain": "Special Functions",
+  "difficulty": 3,
+  "description": "Bernoulli found these numbers around 1690 computing closed-form formulas for sums of powers of the first n integers; Seki Takakazu independently found them in Japan at almost exactly the same time. Euler later discovered they control the exact values of the Riemann zeta function at every positive even integer (zeta(2)=pi^2/6 among them), an entirely unexpected link between a combinatorial sequence and analytic number theory.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

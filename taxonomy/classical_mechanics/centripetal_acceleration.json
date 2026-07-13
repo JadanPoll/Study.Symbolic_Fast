@@ -1,0 +1,10 @@
+{
+  "id": "centripetal_acceleration",
+  "name": "Centripetal Acceleration",
+  "latex": "a_c = \\frac{v^2}{r} = \\omega^2 r",
+  "domain": "Classical Mechanics",
+  "difficulty": 1,
+  "description": "Huygens derived this in the 1650s-60s studying circular motion and pendulum clocks, showing that moving at constant speed in a circle still requires constant acceleration -- directed inward, toward the center, purely from the fact that velocity is a vector whose direction is changing even when its magnitude isn't. Newton later used exactly this relation, combined with Kepler's third law, to work out that gravity must fall off as the inverse square of distance.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

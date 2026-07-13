@@ -1,0 +1,10 @@
+{
+  "id": "first_law_thermodynamics",
+  "name": "First Law of Thermodynamics",
+  "latex": "dU = \\delta Q - \\delta W",
+  "domain": "Thermodynamics & Statistical Mechanics",
+  "difficulty": 1,
+  "description": "Joule spent the 1840s carefully measuring the mechanical equivalent of heat -- famously using a falling weight to turn a paddle wheel in insulated water -- to show heat and work are the same conserved quantity, energy, in different guises. This equation is the thermodynamic bookkeeping statement of that discovery, and effectively ended centuries of belief in 'caloric' as a substance heat was made of.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "friedmann_equation",
+  "name": "Friedmann Equation",
+  "latex": "H^2 = \\frac{8\\pi G}{3}\\rho - \\frac{kc^2}{a^2}",
+  "domain": "Cosmology & Astrophysics",
+  "difficulty": 4,
+  "description": "Alexander Friedmann derived this in 1922 by plugging a simple, symmetric assumption (the universe looks the same in every direction and from every point) directly into Einstein's general relativity field equations, three years before there was any observational evidence for cosmic expansion at all. Einstein initially dismissed the result, believing (incorrectly) that Friedmann had made a mathematical error, since Einstein himself wanted a static universe. It relates the expansion rate H to the universe's matter/energy density (rho) and its overall spatial curvature (k) -- a budget equation for the whole cosmos, and the direct ancestor of the modern equations used to model dark energy and dark matter.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

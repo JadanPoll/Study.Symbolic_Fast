@@ -1,0 +1,10 @@
+{
+  "id": "cauchy_integral_theorem",
+  "name": "Cauchy Integral Theorem",
+  "latex": "\\oint_C f(z)\\,dz = 0",
+  "domain": "Complex Analysis",
+  "difficulty": 3,
+  "description": "Cauchy proved this in the 1820s, the foundational result everything else in complex analysis builds on: the contour integral of a holomorphic function around any closed loop vanishes, provided the function is analytic everywhere inside the loop. It's a strictly stronger and stranger fact than anything in real calculus -- the integral doesn't care about the path at all, only the singularities it does or doesn't enclose, which is what makes the residue theorem possible.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

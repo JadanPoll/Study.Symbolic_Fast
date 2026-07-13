@@ -1,0 +1,10 @@
+{
+  "id": "jacobi_theta_function",
+  "name": "Jacobi Theta Function",
+  "latex": "\\theta_3(z,q) = 1 + 2\\sum_{n=1}^\\infty q^{n^2}\\cos(2nz)",
+  "domain": "Special Functions",
+  "difficulty": 4,
+  "description": "Jacobi built these in his 1829 Fundamenta Nova as the core computational engine of his theory of elliptic functions -- every Jacobian elliptic function (sn, cn, dn) can be written as a ratio of theta functions, which converge far faster than the elliptic functions' own direct definitions. Riemann later generalized them to many variables to solve the Jacobi inversion problem for algebraic curves, and they resurface today as the partition functions of 2D conformal field theories in string theory.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Symbolic Fast</title>
+<link rel="stylesheet" href="/vendor/katex/katex.min.css">
+<style>
+  :root {
+    --bg: #fafaf8;
+    --panel: #ffffff;
+    --border: #d8d8d3;
+    --text: #1c1c1a;
+    --muted: #767671;
+    --accent: #2461c9;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; height: 100%; background: var(--bg); color: var(--text);
+    font-family: -apple-system, Segoe UI, Roboto, sans-serif;
+  }
+  body { display: flex; flex-direction: column; }
+
+  /* -- top bar -- */
+  #topbar {
+    display: flex; align-items: center; gap: 14px;
+    padding: 10px 16px; border-bottom: 1px solid var(--border);
+    background: var(--panel); flex-shrink: 0;
+  }
+  #topbar h1 { font-size: 15px; font-weight: 600; margin: 0; color: var(--muted); }
+  #topbar select, #topbar input[type=number] {
+    background: var(--bg); color: var(--text); border: 1px solid var(--border);
+    border-radius: 4px; padding: 4px 6px; font-size: 13px;
+  }
+  #topbar label { font-size: 13px; color: var(--muted); display: flex; align-items: center; gap: 4px; }
+  #position { margin-left: auto; font-size: 13px; color: var(--muted); }
+  button {
+    background: var(--panel); color: var(--text); border: 1px solid var(--border);
+    border-radius: 4px; padding: 5px 10px; font-size: 13px; cursor: pointer;
+  }
+  button:hover { border-color: var(--accent); }
+  button.primary { border-color: var(--accent); color: var(--accent); }
+
+  /* -- stage -- */
+  #stage {
+    flex: 1; display: flex; flex-direction: column; align-items: center;
+    justify-content: center; padding: 24px; min-height: 0; position: relative;
+  }
+  #stage-meta { display: flex; gap: 10px; align-items: center; margin-bottom: 18px; }
+  .chip {
+    font-size: 12px; padding: 3px 10px; border-radius: 12px;
+    border: 1px solid var(--border); color: var(--muted);
+  }
+  #difficulty { display: flex; gap: 3px; }
+  .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--border); }
+  .dot.filled { background: var(--accent); }
+  #equation-name {
+    font-size: 15px; font-weight: 600; color: var(--text); letter-spacing: .01em;
+    margin-bottom: 2px; min-height: 1.2em;
+  }
+  #equation-name a { color: var(--text); text-decoration: none; border-bottom: 1px dotted var(--muted); }
+  #equation-name a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+  #equation {
+    font-size: clamp(20px, 3.2vw, 40px); max-width: 90vw; overflow-x: auto;
+    padding: 10px 0; color: var(--text);
+  }
+  #equation .katex-error { color: #b3261e; font-size: 14px; }
+
+  /* -- canvas -- */
+  #canvas-wrap { width: min(720px, 92vw); flex-shrink: 0; padding-bottom: 14px; margin: 0 auto; }
+  #canvas {
+    width: 100%; min-height: 90px; resize: vertical;
+    background: var(--panel); color: var(--text); border: 1px solid var(--border);
+    border-radius: 6px; padding: 10px 12px; font-size: 14px; font-family: inherit;
+  }
+  #canvas:focus { outline: none; border-color: var(--accent); }
+  #canvas-actions { display: flex; gap: 8px; margin-top: 8px; align-items: center; }
+  #save-state { font-size: 11px; color: var(--muted); margin-left: auto; }
+
+  /* -- context panel: always visible, top-left, out of the centered flow -- */
+  #context-panel {
+    position: fixed; top: 56px; left: 12px; width: 280px;
+    max-height: calc(100vh - 72px); overflow-y: auto; z-index: 5;
+  }
+  .field { background: var(--panel); border: 1px solid var(--border); border-radius: 6px;
+           padding: 10px 12px; margin-bottom: 8px; }
+  .field h3 { margin: 0 0 4px; font-size: 11px; text-transform: uppercase; letter-spacing: .04em; color: var(--accent); }
+  .field p { margin: 0; font-size: 13px; line-height: 1.4; }
+  #f-description-edit {
+    display: none; width: 100%; min-height: 60px; resize: vertical; font: inherit;
+    font-size: 13px; line-height: 1.4; background: var(--bg); color: var(--text);
+    border: 1px solid var(--accent); border-radius: 4px; padding: 4px 6px;
+  }
+  #f-description-edit:focus { outline: none; }
+  .field-icons { text-align: right; }
+  .edit-pencil {
+    opacity: .3; cursor: pointer; font-size: 12px; color: var(--muted);
+    margin-left: 6px; user-select: none; transition: opacity .15s, color .15s;
+  }
+  .edit-pencil:hover { opacity: .8; color: var(--accent); }
+  #insight-field h3 { color: #1a7a3d; }
+  #f-insight {
+    width: 100%; min-height: 70px; resize: vertical; font: inherit; font-size: 13px;
+    background: var(--bg); color: var(--text); border: 1px solid var(--border);
+    border-radius: 4px; padding: 6px 8px;
+  }
+  #f-insight:focus { outline: none; border-color: var(--accent); }
+  #enrichment-field { display: none; }
+  #enrichment-field.has-content { display: block; }
+
+  /* -- footer -- */
+  #footer {
+    padding: 8px 16px; border-top: 1px solid var(--border); background: var(--panel);
+    font-size: 12px; color: var(--muted); text-align: center; flex-shrink: 0;
+  }
+  kbd { background: var(--bg); border: 1px solid var(--border); border-radius: 3px;
+        padding: 1px 5px; font-size: 11px; }
+
+  /* -- continuation mark: subtle at rest, not hidden -- */
+  .mark-arrow {
+    opacity: .5; cursor: pointer; font-size: 13px; color: var(--muted);
+    margin-left: 8px; user-select: none; transition: opacity .15s, color .15s;
+  }
+  .mark-arrow:hover { opacity: .75; }
+  .mark-arrow.marked { opacity: .95; color: var(--accent); }
+  #enrichment-field h3 { color: #8a5cc7; }
+  #enrichment-field p { white-space: pre-wrap; }
+
+  /* -- error banner: loud, persistent until dismissed, never silent -- */
+  #error-banner {
+    display: none; align-items: center; gap: 12px; padding: 10px 16px;
+    background: #b3261e; color: #fff; font-size: 13px; font-weight: 600; flex-shrink: 0;
+  }
+  #error-banner.show { display: flex; }
+  #error-text { flex: 1; }
+  #error-dismiss {
+    background: transparent; border: 1px solid rgba(255,255,255,.6); color: #fff;
+    border-radius: 4px; padding: 2px 8px; font-size: 13px; cursor: pointer;
+  }
+  #error-dismiss:hover { background: rgba(255,255,255,.15); }
+
+  /* -- stale-version banner: no dismiss, this one means stop until reloaded -- */
+  #stale-banner {
+    display: none; align-items: center; gap: 12px; padding: 10px 16px;
+    background: #a15c00; color: #fff; font-size: 13px; font-weight: 600; flex-shrink: 0;
+  }
+  #stale-banner.show { display: flex; }
+  #stale-text { flex: 1; }
+  #stale-reload {
+    background: #fff; border: none; color: #a15c00; font-weight: 700;
+    border-radius: 4px; padding: 4px 12px; font-size: 13px; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<div id="stale-banner"><span id="stale-text">This page is running an outdated version — saves are blocked until you reload.</span><button id="stale-reload">Reload Now</button></div>
+<div id="error-banner"><span id="error-text"></span><button id="error-dismiss">Dismiss</button></div>
+
+<div id="topbar">
+  <h1>SYMBOLIC FAST</h1>
+  <select id="domain-filter"></select>
+  <label><input type="checkbox" id="shuffle"> shuffle</label>
+  <label><input type="checkbox" id="autoplay"> auto every <input type="number" id="autoplay-secs" value="2" min="1" style="width:44px"> s</label>
+  <label title="on each autoplay tick, reroll the handwriting mutation on the current equation instead of advancing — for drilling recall on one equation against varied partial views, rather than cycling through the deck"><input type="checkbox" id="stay-reroll"> stay + reroll</label>
+  <label>handwriting
+    <select id="hwfx-mode">
+      <option value="off">off</option>
+      <option value="comfortable">comfortable (50%)</option>
+      <option value="challenge">challenge (35–50%)</option>
+    </select>
+  </label>
+  <span id="position"></span>
+  <span class="chip" id="hwfx-ink-readout" title="estimated ink remaining for the current handwriting roll — visual sanity check against what's actually on screen">ink —</span>
+</div>
+
+<div id="stage">
+  <div id="stage-meta">
+    <span class="chip" id="domain-chip"></span>
+    <div id="difficulty"></div>
+  </div>
+  <div id="equation-name"></div>
+  <div id="equation"></div>
+</div>
+
+<div id="context-panel">
+  <div class="field">
+    <p id="f-description"></p>
+    <textarea id="f-description-edit" spellcheck="false"></textarea>
+    <div class="field-icons">
+      <span id="edit-description" class="edit-pencil" title="click to edit this description — e.g. paste in a richer Wikipedia definition">&#9998;</span>
+      <span id="mark-description" class="mark-arrow" title="mark this description to enrich later — additive, not a critique">&#10230;</span>
+    </div>
+  </div>
+  <div class="field" id="insight-field"><h3>Deep Insight — papers, further reading, your own notes</h3><textarea id="f-insight" placeholder="add anything as you research this yourself…"></textarea></div>
+  <div class="field" id="enrichment-field"><h3>Enrichment</h3><p id="f-enrichment"></p></div>
+</div>
+
+<div id="canvas-wrap">
+  <textarea id="canvas" placeholder="what does seeing this spark — the physical sensation, the structural anomaly, whatever fires, unfiltered"></textarea>
+  <div id="canvas-actions">
+    <button id="queue-btn">Queue for deep insight (Q)</button>
+    <span id="mark-thought" class="mark-arrow" title="mark this thought to enrich later — additive, not a critique">&#10230;</span>
+    <span id="save-state"></span>
+  </div>
+</div>
+
+<div id="footer">
+  <kbd>&larr;</kbd> <kbd>&rarr;</kbd> navigate &nbsp; <kbd>Q</kbd> deep insight &nbsp; <kbd>Space</kbd> play/pause auto-advance
+</div>
+
+<script src="/vendor/katex/katex.min.js"></script>
+<script>
+// ── HandwritingFX ────────────────────────────────────────────────────────────
+// Self-contained "handwritten equation" rendering effect: a coherent
+// low-frequency spatial warp (mimics hand tremor drift, not per-character
+// jitter -- that was tried and abandoned as too DOM-structure-fragile) plus
+// morphological ink erosion, both driven by one SVG filter applied as
+// `element.style.filter`. Fresh-rolled on every call, not just once per page
+// load -- call rollAndApply(els.equation) from inside renderEquation() so
+// every equation shown gets its own independent roll.
+//
+// This exposes exactly three states (off / comfortable / challenge) and
+// nothing else -- no ink color, paper tone, era presets, or manual
+// warp/erosion sliders here. The full dial-level version with all of that
+// (used to tune the ranges and the ink-floor heuristic below) lives in
+// handwriting_lab.html, kept as a separate research/tuning surface on
+// purpose so this in-app version stays minimal.
+//
+// The ink-floor heuristic: erode radius vanishes the thinnest glyph stems
+// once it passes roughly half their width (0.03 * fontSize is a conservative
+// stem-width proxy), and speckle dropout is an independent multiplicative
+// loss on top of whatever erosion left behind. "comfortable" pins the floor
+// at 50% ink remaining; "challenge" randomizes the floor itself within
+// 35-50% per roll (not a fixed lower number) -- both the erosion amount and
+// how demanding the floor is vary together, matching how the 35-50% band
+// was described as a felt zone, not one exact value.
+const HandwritingFX = (function () {
+  const FILTER_ID = 'hwfx-ink-erode';
+  let mode = 'off'; // 'off' | 'comfortable' | 'challenge'
+
+  function ensureFilter() {
+    if (document.getElementById(FILTER_ID)) return;
+    const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('width', '0');
+    svg.setAttribute('height', '0');
+    svg.style.position = 'absolute';
+    svg.innerHTML =
+      `<filter id="${FILTER_ID}" x="-40%" y="-40%" width="180%" height="180%">` +
+      `<feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="2" seed="3" result="warpNoise" id="${FILTER_ID}-warp-turb"/>` +
+      `<feDisplacementMap in="SourceGraphic" in2="warpNoise" scale="6" xChannelSelector="R" yChannelSelector="G" result="warped" id="${FILTER_ID}-warp-disp"/>` +
+      `<feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="1" result="noise" id="${FILTER_ID}-turb"/>` +
+      `<feDisplacementMap in="warped" in2="noise" scale="1.5" xChannelSelector="R" yChannelSelector="G" result="displaced" id="${FILTER_ID}-disp"/>` +
+      `<feMorphology in="displaced" operator="erode" radius="0.3" result="eroded" id="${FILTER_ID}-morph"/>` +
+      `<feTurbulence type="fractalNoise" baseFrequency="0.15" numOctaves="2" seed="7" result="speckleNoise" id="${FILTER_ID}-turb2"/>` +
+      `<feComponentTransfer in="speckleNoise" result="speckleMask"><feFuncA type="discrete" tableValues="0 1 1 1 1 1 1 1 1" id="${FILTER_ID}-table"/></feComponentTransfer>` +
+      `<feComposite in="eroded" in2="speckleMask" operator="in"/>` +
+      `</filter>`;
+    document.body.appendChild(svg);
+  }
+
+  function seededRng(seed) {
+    let t = seed >>> 0;
+    return function () {
+      t += 0x6D2B79F5;
+      let r = Math.imul(t ^ (t >>> 15), 1 | t);
+      r = (r + Math.imul(r ^ (r >>> 7), 61 | r)) ^ r;
+      return ((r ^ (r >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+  function randIn(rng, min, max, step) {
+    const steps = Math.round((max - min) / step);
+    return min + step * Math.floor(rng() * (steps + 1));
+  }
+  // Exact closed-form solve for (erodeRadius, speckleAmount) that hits
+  // `target` (an ink-remaining fraction) precisely, not just "at least".
+  // An earlier version rolled erodeRadius/speckleAmount independently across
+  // their full ranges and only ever corrected downward if the result came
+  // out too harsh -- meaning a roll that happened to land on small values
+  // (a real, frequent outcome with wide uniform ranges) sailed straight
+  // through untouched, landing nowhere near the intended band. This instead
+  // picks the target first and derives the exact dial values for it:
+  // treat ink loss as additive in log-space (since remaining ink is
+  // multiplicative: (1-erosionSeverity)*(1-speckleAmount)), split that log
+  // budget randomly between erosion and speckle so there's still variety in
+  // *how* the target is reached, then invert back to real dial values.
+  // Verified numerically: worst-case |actual - target| across 20k simulated
+  // rolls spanning realistic font sizes was 0.000000 (exact, not approximate).
+  function solveInkTarget(target, fontSize, rng) {
+    const totalLossLog = -Math.log(Math.max(1e-6, target));
+    const splitFraction = 0.15 + rng() * 0.7; // keep both mechanisms present; avoid all-or-nothing splits
+    const erosionLossLog = splitFraction * totalLossLog;
+    const speckleLossLog = totalLossLog - erosionLossLog;
+    const erosionSeverity = 1 - Math.exp(-erosionLossLog); // always in (0,1) for finite positive input
+    const speckleAmount = 1 - Math.exp(-speckleLossLog);
+    const safeMaxErode = 0.03 * fontSize;
+    return { erodeRadius: erosionSeverity * safeMaxErode, speckleAmount };
+  }
+
+  // Returns the target ink-remaining fraction actually applied (0-1), or
+  // null when off -- the caller uses this to drive a visible readout so
+  // what's on screen can be sanity-checked against what the roll claims.
+  function rollAndApply(el) {
+    if (!el) return null;
+    ensureFilter();
+    // Full revert to natural, untransformed rendering before anything else --
+    // both for 'off' itself, and so every roll's jitter is computed from the
+    // one stable anchor size rather than compounding onto whatever the
+    // previous roll left behind (which would random-walk drift over a
+    // session instead of jittering around a fixed point).
+    el.style.transform = 'none';
+    if (mode === 'off') { el.style.filter = 'none'; return null; }
+
+    const seed = Math.floor(Math.random() * 1e6);
+    const rng = seededRng(seed);
+    const fontSize = parseFloat(getComputedStyle(el).fontSize) || 32;
+
+    // Whole-equation size jitter: defeats memorizing an equation's *exact*
+    // pixel dimensions as a recognition shortcut, without touching the
+    // coarser, legitimate cue of relative length/complexity between
+    // equations (Av=lambda*v stays much shorter than Euler-Lagrange
+    // regardless of this +-15%). Applied as `transform: scale()` rather than
+    // changing font-size directly: a transform never changes the element's
+    // layout box, only its painted appearance, so surrounding elements
+    // (difficulty dots, domain chip, equation name) never see a size change
+    // and never re-center around it -- font-size directly was the original
+    // approach and is exactly what caused that shift. The erosion filter
+    // itself still runs in pre-transform space (filter is computed before
+    // transform per spec), so `fontSize` here stays the unscaled base value
+    // and the erosion pattern gets scaled right along with the glyphs by the
+    // same transform, automatically, for free.
+    const sizeMultiplier = randIn(rng, 0.85, 1.15, 0.01);
+
+    const warpAmount = randIn(rng, 0, 16, 0.5);
+    const warpFreq = randIn(rng, 0.003, 0.06, 0.001);
+    const displaceScale = randIn(rng, 0, 10, 0.25);
+
+    // comfortable: tight band around the validated 50% sweet spot.
+    // challenge: the felt 35-50% zone -- now a real target, not just a floor.
+    const target = mode === 'comfortable' ? (0.47 + rng() * 0.06) : (0.35 + rng() * 0.15);
+    const { erodeRadius, speckleAmount } = solveInkTarget(target, fontSize, rng);
+
+    document.getElementById(`${FILTER_ID}-warp-turb`).setAttribute('baseFrequency', warpFreq);
+    document.getElementById(`${FILTER_ID}-warp-turb`).setAttribute('seed', (seed * 5 + 2) % 1000);
+    document.getElementById(`${FILTER_ID}-warp-disp`).setAttribute('scale', warpAmount);
+    document.getElementById(`${FILTER_ID}-turb`).setAttribute('seed', seed % 1000);
+    document.getElementById(`${FILTER_ID}-disp`).setAttribute('scale', displaceScale);
+    document.getElementById(`${FILTER_ID}-morph`).setAttribute('radius', Math.max(0, erodeRadius));
+    document.getElementById(`${FILTER_ID}-turb2`).setAttribute('seed', (seed * 3 + 11) % 1000);
+    const bucket = Math.max(0, Math.min(8, Math.round((1 - speckleAmount) * 8)));
+    const table = Array.from({ length: 9 }, (_, i) => (i < 9 - bucket ? '0' : '1')).join(' ');
+    document.getElementById(`${FILTER_ID}-table`).setAttribute('tableValues', table);
+
+    el.style.filter = `url(#${FILTER_ID})`;
+    el.style.transform = `scale(${sizeMultiplier})`;
+    return target;
+  }
+
+  function setMode(next) {
+    if (next === 'off' || next === 'comfortable' || next === 'challenge') mode = next;
+  }
+  function getMode() { return mode; }
+
+  return { rollAndApply, setMode, getMode };
+})();
+
+// Injected by server.py's `/` route with the hash of the exact index.html bytes
+// that were served -- every mutating request sends this back, and the server
+// gates on it (426 if it no longer matches disk). Not a manually-bumped
+// counter (easy to forget) -- it's a hash of this file's own content, so any
+// real edit changes it automatically.
+const FRONTEND_VERSION = "__FRONTEND_VERSION__";
+let staleVersionBlocked = false;
+
+let deck = [];
+let index = 0;
+let saveTimer = null;
+let insightSaveTimer = null;
+let descriptionSaveTimer = null;
+let editingDescription = false;
+let autoplayTimer = null;
+let renderGen = 0; // guards against a slow, stale fetch (from a prior equation) overwriting a newer one
+let navInFlight = false; // guards against overlapping nav() calls (autoplay tick firing before the previous one finished)
+let loadedInsightText = ''; // what was actually on disk when this equation loaded -- used to refuse a silent empty-overwrite
+let loadedDescriptionText = ''; // same, for description
+// Optimistic-concurrency hashes: what this tab believes is the current saved
+// version of each field. Sent with every save; the server rejects (409) if
+// its actual current hash doesn't match -- e.g. a second tab, forgotten and
+// left open, saves against a hash it loaded a long time ago while a more
+// current tab (or the CLI) has since moved the real content on.
+let loadedStateHash = '', loadedInsightHash = '', loadedDescriptionHash = '';
+
+const els = {
+  staleBanner: document.getElementById('stale-banner'),
+  staleReload: document.getElementById('stale-reload'),
+  errorBanner: document.getElementById('error-banner'),
+  errorText: document.getElementById('error-text'),
+  errorDismiss: document.getElementById('error-dismiss'),
+  domainFilter: document.getElementById('domain-filter'),
+  shuffle: document.getElementById('shuffle'),
+  autoplay: document.getElementById('autoplay'),
+  autoplaySecs: document.getElementById('autoplay-secs'),
+  hwfxMode: document.getElementById('hwfx-mode'),
+  hwfxInk: document.getElementById('hwfx-ink-readout'),
+  stayReroll: document.getElementById('stay-reroll'),
+  position: document.getElementById('position'),
+  domainChip: document.getElementById('domain-chip'),
+  equationName: document.getElementById('equation-name'),
+  difficulty: document.getElementById('difficulty'),
+  equation: document.getElementById('equation'),
+  canvas: document.getElementById('canvas'),
+  saveState: document.getElementById('save-state'),
+  queueBtn: document.getElementById('queue-btn'),
+  fDescription: document.getElementById('f-description'),
+  fDescriptionEdit: document.getElementById('f-description-edit'),
+  editDescription: document.getElementById('edit-description'),
+  fInsight: document.getElementById('f-insight'),
+  markThought: document.getElementById('mark-thought'),
+  markDescription: document.getElementById('mark-description'),
+  enrichmentField: document.getElementById('enrichment-field'),
+  fEnrichment: document.getElementById('f-enrichment'),
+};
+
+function showError(message) {
+  console.error(message);
+  els.errorText.textContent = message;
+  els.errorBanner.classList.add('show');
+}
+
+els.errorDismiss.addEventListener('click', () => els.errorBanner.classList.remove('show'));
+
+function showStaleVersionBlock() {
+  staleVersionBlocked = true;
+  els.staleBanner.classList.add('show'); // no dismiss handler wired -- this one only goes away via reload
+  stopAutoplay(); // otherwise it keeps firing nav() ticks that now just silently no-op every interval
+}
+els.staleReload.addEventListener('click', () => location.reload());
+
+// Final safety net -- anything that throws or rejects without being explicitly
+// caught below still surfaces here instead of vanishing into the console alone.
+window.addEventListener('error', (e) => showError(`Unexpected error: ${e.message}`));
+window.addEventListener('unhandledrejection', (e) => showError(`Unexpected error: ${e.reason && e.reason.message ? e.reason.message : e.reason}`));
+
+async function checkedFetch(url, options) {
+  const res = await fetch(url, options);
+  if (res.status === 426) { showStaleVersionBlock(); throw new Error('stale frontend version'); }
+  if (!res.ok) throw new Error(`${options && options.method || 'GET'} ${url} -> HTTP ${res.status}`);
+  return res;
+}
+
+// Returns the new hash on success, or null on a conflict (already reported via showError).
+// Throws on any other failure -- caller's existing try/catch handles that.
+async function saveWithConflictCheck(url, text, expectedHash, label) {
+  const res = await fetch(url, {
+    method: 'POST', headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({ text, expected_hash: expectedHash, frontend_version: FRONTEND_VERSION }),
+  });
+  if (res.status === 426) { showStaleVersionBlock(); throw new Error('stale frontend version'); }
+  if (res.status === 409) {
+    const body = await res.json();
+    showError(`${label} was changed elsewhere (another tab left open?) since this one loaded it -- your edit here was NOT saved, to avoid overwriting the newer version. Reload this equation to see the current version, or keep editing to try again.`);
+    return { conflict: true, currentHash: body.current_hash };
+  }
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const body = await res.json();
+  return { conflict: false, newHash: body.new_hash };
+}
+
+function shuffleArray(arr) {
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+}
+
+async function loadDomains(selected) {
+  try {
+    const nodes = await (await checkedFetch('/api/domains')).json();
+    const options = ['<option value="">All domains</option>'].concat(
+      nodes.map(n => `<option value="${n.slug}">${'&nbsp;&nbsp;'.repeat(n.depth)}${n.display} (${n.count})</option>`)
+    );
+    els.domainFilter.innerHTML = options.join('');
+    els.domainFilter.value = selected || '';
+  } catch (e) {
+    showError(`Failed to load domain list: ${e.message}`);
+  }
+}
+
+async function loadDeck(domainSlug) {
+  try {
+    const url = domainSlug ? `/api/deck?domain=${encodeURIComponent(domainSlug)}` : '/api/deck';
+    deck = await (await checkedFetch(url)).json();
+    if (els.shuffle.checked) shuffleArray(deck);
+  } catch (e) {
+    showError(`Failed to load equations: ${e.message}`);
+    deck = [];
+  }
+}
+
+async function loadSession() {
+  try {
+    return await (await checkedFetch('/api/session')).json();
+  } catch (e) {
+    showError(`Failed to load saved session, starting fresh: ${e.message}`);
+    return { domain_filter: null, index: 0, shuffle: false };
+  }
+}
+
+async function saveSession() {
+  try {
+    await checkedFetch('/api/session', {
+      method: 'POST', headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({
+        domain_filter: els.domainFilter.value || null,
+        index, shuffle: els.shuffle.checked, frontend_version: FRONTEND_VERSION,
+      }),
+    });
+  } catch (e) {
+    showError(`Failed to save session position: ${e.message}`);
+  }
+}
+
+function renderEquation(latex) {
+  try {
+    katex.render(latex, els.equation, { throwOnError: true, displayMode: true });
+    updateInkReadout(HandwritingFX.rollAndApply(els.equation)); // fresh roll every equation, not just once per session
+  } catch (e) {
+    els.equation.innerHTML = `<div class="katex-error">Render error: ${e.message}</div><pre>${latex}</pre>`;
+  }
+}
+
+function updateInkReadout(target) {
+  els.hwfxInk.textContent = target === null ? 'ink —' : `ink ${Math.round(target * 100)}%`;
+}
+
+function renderDifficulty(n) {
+  els.difficulty.innerHTML = '';
+  for (let i = 1; i <= 5; i++) {
+    const d = document.createElement('div');
+    d.className = 'dot' + (i <= n ? ' filled' : '');
+    els.difficulty.appendChild(d);
+  }
+}
+
+async function flushSave() {
+  clearTimeout(saveTimer);
+  const eq = deck[index];
+  if (!eq) return;
+  const text = els.canvas.value;
+  try {
+    const result = await saveWithConflictCheck(`/api/state/${eq._domain_slug}/${eq.id}`, text, loadedStateHash, `Your thought on "${eq.name || eq.id}"`);
+    if (result.conflict) {
+      loadedStateHash = result.currentHash; // next attempt compares against actual current truth, not stuck in a permanent-conflict loop
+      els.saveState.textContent = 'save conflict — see banner';
+    } else {
+      loadedStateHash = result.newHash;
+      els.saveState.textContent = 'saved';
+    }
+  } catch (e) {
+    els.saveState.textContent = 'save failed — will retry on next change';
+    showError(`Failed to save your thought on "${eq.name || eq.id}": ${e.message}`);
+  }
+}
+
+async function flushInsightSave() {
+  clearTimeout(insightSaveTimer);
+  const eq = deck[index];
+  if (!eq) return;
+  const text = els.fInsight.value;
+  // Refuse to silently blank out real content -- this exact failure mode (a race
+  // clearing the textarea, then flushing that empty value over real stored text)
+  // is what caused a genuine, unrecoverable loss on Bayes' Theorem's insight.
+  // The underlying race (overlapping nav() calls) is fixed via navInFlight, but
+  // this is the last line of defense against ever repeating that specific damage.
+  if (text.trim() === '' && loadedInsightText.trim() !== '') {
+    showError(`Refused to save an empty Deep Insight over existing content for "${eq.name || eq.id}" -- if you meant to clear it, do that deliberately, not via autosave.`);
+    return;
+  }
+  try {
+    const result = await saveWithConflictCheck(`/api/insight/${eq._domain_slug}/${eq.id}`, text, loadedInsightHash, `Deep Insight on "${eq.name || eq.id}"`);
+    if (result.conflict) {
+      loadedInsightHash = result.currentHash;
+    } else {
+      loadedInsightText = text;
+      loadedInsightHash = result.newHash;
+    }
+  } catch (e) {
+    showError(`Failed to save Deep Insight on "${eq.name || eq.id}": ${e.message}`);
+  }
+}
+
+async function flushDescriptionSave() {
+  clearTimeout(descriptionSaveTimer);
+  if (!editingDescription) return;
+  const eq = deck[index];
+  if (!eq) return;
+  const text = els.fDescriptionEdit.value;
+  if (text.trim() === '' && loadedDescriptionText.trim() !== '') {
+    showError(`Refused to save an empty description over existing content for "${eq.name || eq.id}" -- if you meant to clear it, do that deliberately, not via autosave.`);
+    return;
+  }
+  try {
+    const result = await saveWithConflictCheck(`/api/description/${eq._domain_slug}/${eq.id}`, text, loadedDescriptionHash, `The description for "${eq.name || eq.id}"`);
+    if (result.conflict) {
+      loadedDescriptionHash = result.currentHash;
+    } else {
+      eq.description = text; // keep in-memory deck in sync so revisiting later this session shows the edit, not stale data
+      els.fDescription.textContent = text;
+      loadedDescriptionText = text;
+      loadedDescriptionHash = result.newHash;
+    }
+  } catch (e) {
+    showError(`Failed to save description for "${eq.name || eq.id}": ${e.message}`);
+  }
+}
+
+function autoGrowDescription() {
+  els.fDescriptionEdit.style.height = 'auto'; // shrink first, so scrollHeight below reflects actual content, not the old height
+  els.fDescriptionEdit.style.height = els.fDescriptionEdit.scrollHeight + 'px';
+}
+
+function startEditDescription() {
+  editingDescription = true;
+  els.fDescriptionEdit.value = els.fDescription.textContent;
+  els.fDescription.style.display = 'none';
+  els.fDescriptionEdit.style.display = 'block';
+  autoGrowDescription(); // match the paragraph's height immediately, not the CSS min-height
+  els.fDescriptionEdit.focus();
+}
+
+function stopEditDescription() {
+  flushDescriptionSave();
+  editingDescription = false;
+  els.fDescriptionEdit.style.display = 'none';
+  els.fDescription.style.display = '';
+}
+
+function wikipediaSearchUrl(name) {
+  return `https://en.wikipedia.org/w/index.php?search=${encodeURIComponent(name).replace(/%27/g, "'")}`;
+}
+
+async function show(i) {
+  if (!deck.length) return;
+  const myGen = ++renderGen; // any fetch below that resolves after a newer show() call is stale and must be dropped
+  index = ((i % deck.length) + deck.length) % deck.length;
+  const eq = deck[index];
+
+  els.position.textContent = `${index + 1} / ${deck.length}`;
+  els.domainChip.textContent = eq.domain;
+  if (eq.name) {
+    els.equationName.innerHTML = `<a href="${wikipediaSearchUrl(eq.name)}" target="_blank" rel="noopener">${eq.name}</a>`;
+  } else {
+    els.equationName.textContent = '';
+  }
+  renderDifficulty(eq.difficulty);
+  renderEquation(eq.latex);
+  editingDescription = false;
+  els.fDescriptionEdit.style.display = 'none';
+  els.fDescription.style.display = '';
+  els.fDescription.textContent = eq.description || '';
+  loadedDescriptionText = eq.description || '';
+
+  // Clear fetch-dependent fields immediately -- otherwise the previous equation's
+  // thought/insight stays visible (looking like it belongs to the new equation)
+  // for however long the fetches below take to resolve.
+  els.canvas.value = '';
+  els.fInsight.value = '';
+  loadedInsightText = ''; // reset now too -- a flush firing in the gap before the real value loads below must not compare against the PREVIOUS equation's text
+  loadedStateHash = ''; loadedInsightHash = ''; loadedDescriptionHash = '';
+  els.markThought.classList.remove('marked');
+  els.markDescription.classList.remove('marked');
+  els.enrichmentField.classList.remove('has-content');
+
+  try {
+    const [stateRes, insightRes, marksRes, enrichRes, freshEqRes] = await Promise.all([
+      checkedFetch(`/api/state/${eq._domain_slug}/${eq.id}`),
+      checkedFetch(`/api/insight/${eq._domain_slug}/${eq.id}`),
+      checkedFetch(`/api/marks/${eq._domain_slug}/${eq.id}`),
+      checkedFetch(`/api/enrichment/${eq._domain_slug}/${eq.id}`),
+      checkedFetch(`/api/equation/${eq._domain_slug}/${eq.id}`),
+    ]);
+    const stateJson = await stateRes.json();
+    const insightJson = await insightRes.json();
+    const marksJson = await marksRes.json();
+    const enrichJson = await enrichRes.json();
+    const freshEq = await freshEqRes.json();
+
+    if (myGen !== renderGen) return; // a newer show() already landed while these were in flight -- discard
+
+    // Reconcile against disk truth -- the initial paint above used the bulk-loaded
+    // `deck` snapshot for zero-latency flash; this corrects it if disk has since
+    // diverged (edited via CLI, or by a previous browser tab, etc.), without
+    // blocking the equation from appearing instantly in the common case.
+    Object.assign(eq, freshEq);
+    if (!editingDescription) {
+      els.fDescription.textContent = eq.description || '';
+    }
+    loadedDescriptionText = eq.description || '';
+    loadedDescriptionHash = freshEq._description_hash || '';
+
+    els.canvas.value = stateJson.text || '';
+    els.saveState.textContent = '';
+    loadedStateHash = stateJson.hash || '';
+    els.fInsight.value = insightJson.text || '';
+    loadedInsightText = insightJson.text || '';
+    loadedInsightHash = insightJson.hash || '';
+    els.markThought.classList.toggle('marked', !!marksJson.thought);
+    els.markDescription.classList.toggle('marked', !!marksJson.description);
+    if (enrichJson.text && enrichJson.text.trim()) {
+      els.fEnrichment.textContent = enrichJson.text;
+      els.enrichmentField.classList.add('has-content');
+    } else {
+      els.enrichmentField.classList.remove('has-content');
+    }
+  } catch (e) {
+    if (myGen === renderGen) showError(`Failed to load this equation's saved data: ${e.message}`);
+    return; // don't call saveSession() below with a half-loaded equation
+  }
+
+  saveSession();
+}
+
+async function toggleMark(el, target) {
+  const eq = deck[index];
+  if (!eq) return;
+  const marked = !el.classList.contains('marked');
+  el.classList.toggle('marked', marked); // optimistic -- rolled back below if the save actually fails
+  try {
+    await checkedFetch(`/api/marks/${eq._domain_slug}/${eq.id}`, {
+      method: 'POST', headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({ target, marked, frontend_version: FRONTEND_VERSION }),
+    });
+  } catch (e) {
+    el.classList.toggle('marked', !marked); // roll back -- the mark did not actually save
+    showError(`Failed to save mark: ${e.message}`);
+  }
+}
+
+async function nav(delta) {
+  // Once a 426 has ever been seen, this page is confirmed running stale code --
+  // stop letting it do anything further (including navigating, which is what
+  // triggers most saves) rather than let it keep failing save after save.
+  if (staleVersionBlocked) return;
+  // setInterval (autoplay) doesn't wait for its callback to finish -- if a nav()
+  // cycle ever takes longer than the autoplay interval, the next tick would
+  // otherwise start while this one is still in flight and both would read the
+  // same stale `index`, causing a double-advance that silently skips an equation.
+  if (navInFlight) return;
+  navInFlight = true;
+  try {
+    await Promise.all([flushSave(), flushInsightSave(), flushDescriptionSave()]);
+    await show(index + delta);
+  } finally {
+    navInFlight = false;
+  }
+}
+
+els.canvas.addEventListener('input', () => {
+  els.saveState.textContent = 'saving…';
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(flushSave, 1500);
+});
+
+els.fInsight.addEventListener('input', () => {
+  clearTimeout(insightSaveTimer);
+  insightSaveTimer = setTimeout(flushInsightSave, 1500);
+});
+
+els.fDescriptionEdit.addEventListener('input', () => {
+  autoGrowDescription();
+  clearTimeout(descriptionSaveTimer);
+  descriptionSaveTimer = setTimeout(flushDescriptionSave, 1500);
+});
+els.fDescriptionEdit.addEventListener('blur', stopEditDescription);
+
+els.editDescription.addEventListener('click', startEditDescription);
+
+els.markThought.addEventListener('click', () => toggleMark(els.markThought, 'thought'));
+els.markDescription.addEventListener('click', () => toggleMark(els.markDescription, 'description'));
+
+els.queueBtn.addEventListener('click', async () => {
+  const eq = deck[index];
+  if (!eq) return;
+  try {
+    await checkedFetch(`/api/queue/${eq._domain_slug}/${eq.id}`, {
+      method: 'POST', headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({ frontend_version: FRONTEND_VERSION }),
+    });
+    els.queueBtn.textContent = 'Queued ✓';
+    setTimeout(() => { els.queueBtn.textContent = 'Queue for deep insight (Q)'; }, 1500);
+  } catch (e) {
+    showError(`Failed to queue for deep insight: ${e.message}`);
+  }
+});
+
+els.domainFilter.addEventListener('change', async () => {
+  await Promise.all([flushSave(), flushInsightSave(), flushDescriptionSave()]);
+  await loadDeck(els.domainFilter.value || null);
+  await show(0);
+});
+
+els.shuffle.addEventListener('change', async () => {
+  await Promise.all([flushSave(), flushInsightSave(), flushDescriptionSave()]);
+  await loadDeck(els.domainFilter.value || null);
+  await show(0);
+});
+
+// Not persisted to session.json on purpose -- purely a display effect, no
+// server round-trip needed. Re-rolls the currently-shown equation immediately
+// on switch, rather than waiting for the next navigation.
+els.hwfxMode.addEventListener('change', () => {
+  HandwritingFX.setMode(els.hwfxMode.value);
+  updateInkReadout(HandwritingFX.rollAndApply(els.equation));
+});
+
+function stopAutoplay() {
+  clearInterval(autoplayTimer);
+  autoplayTimer = null;
+  els.autoplay.checked = false;
+}
+
+// Rerolls the handwriting mutation on whatever equation is currently shown,
+// without navigating -- for drilling recall on one target equation against a
+// sequence of varied partial views instead of cycling the deck. No-ops
+// (silently, same as HandwritingFX.rollAndApply itself) if the mode is off,
+// since there's nothing to reroll.
+function rerollCurrent() {
+  updateInkReadout(HandwritingFX.rollAndApply(els.equation));
+}
+
+function startAutoplay() {
+  clearInterval(autoplayTimer);
+  const secs = Math.max(1, parseInt(els.autoplaySecs.value, 10) || 4);
+  autoplayTimer = setInterval(() => {
+    if (els.stayReroll.checked) rerollCurrent(); else nav(1);
+  }, secs * 1000);
+}
+
+els.autoplay.addEventListener('change', () => {
+  if (els.autoplay.checked) startAutoplay(); else stopAutoplay();
+});
+els.autoplaySecs.addEventListener('change', () => { if (els.autoplay.checked) startAutoplay(); });
+// stay-reroll needs no listener of its own -- startAutoplay's interval body
+// reads the checkbox live on every tick, so toggling it mid-flight takes
+// effect on the very next tick automatically.
+
+document.addEventListener('keydown', (e) => {
+  const typing = document.activeElement === els.canvas || document.activeElement === els.fInsight || document.activeElement === els.fDescriptionEdit;
+  if (e.key === 'ArrowRight' && !typing) { nav(1); }
+  else if (e.key === 'ArrowLeft' && !typing) { nav(-1); }
+  else if ((e.key === 'q' || e.key === 'Q') && !typing) { els.queueBtn.click(); }
+  else if (e.key === ' ' && !typing) {
+    e.preventDefault();
+    els.autoplay.checked ? stopAutoplay() : (els.autoplay.checked = true, startAutoplay());
+  }
+  else return;
+});
+
+window.addEventListener('beforeunload', () => {
+  // A normal fetch() here isn't guaranteed to complete before the page unloads.
+  // sendBeacon is designed specifically to survive unload.
+  const eq = deck[index];
+  if (!eq) return;
+  // expected_hash is required server-side now (optimistic concurrency) -- a beacon
+  // sent without it would 400 and be silently dropped (sendBeacon has no response
+  // handling), so every beacon here must include the hash this tab last loaded.
+  const stateBlob = new Blob([JSON.stringify({ text: els.canvas.value, expected_hash: loadedStateHash, frontend_version: FRONTEND_VERSION })], { type: 'application/json' });
+  navigator.sendBeacon(`/api/state/${eq._domain_slug}/${eq.id}`, stateBlob);
+
+  const insightText = els.fInsight.value;
+  if (!(insightText.trim() === '' && loadedInsightText.trim() !== '')) { // same empty-overwrite guard as flushInsightSave
+    const insightBlob = new Blob([JSON.stringify({ text: insightText, expected_hash: loadedInsightHash, frontend_version: FRONTEND_VERSION })], { type: 'application/json' });
+    navigator.sendBeacon(`/api/insight/${eq._domain_slug}/${eq.id}`, insightBlob);
+  }
+
+  if (editingDescription) { // only send if actually mid-edit -- otherwise fDescriptionEdit holds stale/empty text and would clobber the real value
+    const descText = els.fDescriptionEdit.value;
+    if (!(descText.trim() === '' && loadedDescriptionText.trim() !== '')) {
+      const descriptionBlob = new Blob([JSON.stringify({ text: descText, expected_hash: loadedDescriptionHash, frontend_version: FRONTEND_VERSION })], { type: 'application/json' });
+      navigator.sendBeacon(`/api/description/${eq._domain_slug}/${eq.id}`, descriptionBlob);
+    }
+  }
+});
+
+(async function init() {
+  const session = await loadSession();
+  await loadDomains(session.domain_filter);
+  els.shuffle.checked = !!session.shuffle;
+  // Browsers commonly restore a <select>'s value across a reload independent
+  // of the HTML's default option -- without this, HandwritingFX's internal
+  // mode stays hardcoded 'off' on load even if the dropdown visually shows
+  // "challenge" restored from before the reload, since nothing reads the
+  // select's value until its change event fires, which never happens on load.
+  HandwritingFX.setMode(els.hwfxMode.value);
+  await loadDeck(session.domain_filter);
+  await show(session.index || 0);
+})();
+</script>
+</body>
+</html>

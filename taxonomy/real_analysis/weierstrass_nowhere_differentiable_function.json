@@ -1,0 +1,10 @@
+{
+  "id": "weierstrass_nowhere_differentiable_function",
+  "name": "Weierstrass Function",
+  "latex": "W(x) = \\sum_{n=0}^\\infty a^n\\cos(b^n\\pi x),\\qquad 0<a<1,\\ ab\\ge1",
+  "domain": "Real Analysis",
+  "difficulty": 4,
+  "description": "Weierstrass presented this in 1872 to a mathematical community that largely still assumed, on strong geometric intuition, that any continuous function must be differentiable almost everywhere except at a few isolated sharp corners -- his function is continuous everywhere but differentiable absolutely nowhere, a single closed-form counterexample that overturned decades of working assumption at once. It's built by piling up infinitely many cosine waves of ever-higher frequency but ever-shrinking amplitude, tuned so finely that no point ever gets 'smoothed out' by the higher terms -- the same fractal self-similar roughness at every zoom level that later became the founding intuition behind fractal geometry.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "heaviside_step_function",
+  "name": "Heaviside Step Function",
+  "latex": "H(x) = \\begin{cases}0 & x<0\\\\ 1 & x\\ge 0\\end{cases}",
+  "domain": "Signal Processing",
+  "difficulty": 1,
+  "description": "Heaviside introduced this in the 1880s-90s as part of his own idiosyncratic 'operational calculus' for solving circuit differential equations, a technique mathematicians initially dismissed as unrigorous even though it reliably gave correct answers -- it was only fully justified decades later once the Laplace transform already in this collection formalized what Heaviside had been doing informally all along. Its derivative, in the distributional sense, is exactly the Dirac delta function already in this collection -- a switch turning on instantaneously and an infinitely sharp impulse are, mathematically, two faces of the same coin.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

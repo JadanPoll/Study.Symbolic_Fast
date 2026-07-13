@@ -1,0 +1,10 @@
+{
+  "id": "exponential_integral",
+  "name": "Exponential Integral",
+  "latex": "\\operatorname{Ei}(x) = -\\!\\!\\int_{-x}^\\infty \\frac{e^{-t}}{t}\\,dt",
+  "domain": "Special Functions",
+  "difficulty": 3,
+  "description": "Studied since Euler in the 18th century as the natural antiderivative of e^x/x, which has no elementary closed form -- the integral has to be defined as its own special function instead. It's the standard tool in reservoir engineering and hydrogeology for the 'well function' describing pressure drawdown around a pumping well, and in radiative transfer for opacity calculations.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "fresnel_integrals",
+  "name": "Fresnel Integrals",
+  "latex": "C(z) = \\int_0^z \\cos\\!\\left(\\tfrac12\\pi t^2\\right)dt,\\qquad S(z) = \\int_0^z \\sin\\!\\left(\\tfrac12\\pi t^2\\right)dt",
+  "domain": "Special Functions",
+  "difficulty": 3,
+  "description": "Fresnel introduced these in 1818 in his wave theory of diffraction, needing to sum infinitely many secondary wavelets of continuously shifting phase near a sharp edge or aperture. Plotting S(z) against C(z) traces the Cornu spiral, an object that visually is the diffraction pattern -- optical engineers still use it today to predict fringe patterns behind a straight edge.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

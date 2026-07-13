@@ -1,0 +1,10 @@
+{
+  "id": "k_function_hyperfactorial",
+  "name": "K-function",
+  "latex": "K(n) = \\prod_{i=1}^{n-1} i^i = 1^1 \\cdot 2^2 \\cdot 3^3 \\cdots (n-1)^{n-1}",
+  "domain": "Special Functions",
+  "difficulty": 3,
+  "description": "The hyperfactorial sequence was studied by Glaisher in the 1870s-80s alongside his work on what's now called the Glaisher-Kinkelin constant, the natural asymptotic-growth analogue of Euler's constant for this specific product. It's directly related to the Barnes G-function already in this collection (G(n+1) = K(n) essentially packages the same growth), and its asymptotic expansion is one of the standard testing grounds for techniques in the broader theory of divergent-series regularization.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

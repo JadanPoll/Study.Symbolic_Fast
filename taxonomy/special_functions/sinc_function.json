@@ -1,0 +1,10 @@
+{
+  "id": "sinc_function",
+  "name": "Sinc Function",
+  "latex": "\\operatorname{sinc}(x) = \\frac{\\sin(\\pi x)}{\\pi x}",
+  "domain": "Special Functions",
+  "difficulty": 2,
+  "description": "Studied since the 19th century in the theory of Fourier series and integrals, the sinc function's real importance only became fully clear with the Nyquist-Shannon sampling theorem already in this collection: it is exactly the impulse response of an ideal low-pass filter, and exactly the interpolating function that perfectly reconstructs a band-limited continuous signal from its discrete samples. Every piece of modern digital audio and communications engineering leans on this one function's Fourier transform being a perfect, sharp-edged rectangle.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

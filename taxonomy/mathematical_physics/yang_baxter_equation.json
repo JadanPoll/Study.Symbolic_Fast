@@ -1,0 +1,10 @@
+{
+  "id": "yang_baxter_equation",
+  "name": "Yang-Baxter Equation",
+  "latex": "R_{12}R_{13}R_{23} = R_{23}R_{13}R_{12}",
+  "domain": "Mathematical Physics",
+  "difficulty": 5,
+  "description": "McGuire and Yang found this consistency condition in the mid-1960s solving a 1D quantum many-body scattering problem, requiring that scattering three particles one pair at a time gives the same answer regardless of which pair interacts first. The startling part is what happened next: the identical equation turned out to be exactly the condition for Onsager's 1944 exact solution of the 2D Ising model, for constructing new knot and link invariants via the braid group, and for defining quantum groups -- one abstract algebraic consistency condition, discovered independently in physics, statistical mechanics, topology, and algebra, before anyone realized they were all staring at the same equation.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

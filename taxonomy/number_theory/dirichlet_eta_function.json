@@ -1,0 +1,10 @@
+{
+  "id": "dirichlet_eta_function",
+  "name": "Dirichlet Eta Function",
+  "latex": "\\eta(s) = \\sum_{n=1}^\\infty \\frac{(-1)^{n-1}}{n^s} = (1-2^{1-s})\\zeta(s)",
+  "domain": "Number Theory",
+  "difficulty": 3,
+  "description": "Studied since Euler, this alternating cousin of the Riemann zeta function converges for a much wider range of s than zeta's own defining series does -- a fact 19th and 20th century analysts exploited directly as an analytic-continuation trick, using the eta function's better convergence to define zeta's values in regions where zeta's own series diverges outright. Its practical payoff is visible in the notorious formal 'sum' 1+2+3+... = -1/12: what's actually happening is zeta's analytic continuation to s=-1, accessed cleanly through exactly this relation.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

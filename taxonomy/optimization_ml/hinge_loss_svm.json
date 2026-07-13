@@ -1,0 +1,10 @@
+{
+  "id": "hinge_loss_svm",
+  "name": "Hinge Loss (SVM Margin)",
+  "latex": "L = \\max(0,\\, 1-y\\,f(x))",
+  "domain": "Optimization & Machine Learning",
+  "difficulty": 3,
+  "description": "Cortes and Vapnik introduced the soft-margin support vector machine in 1995, and this loss function is the piece that makes it work: it charges zero penalty once a correctly-classified point is safely past the decision boundary by a margin, and a penalty growing linearly with how far a point violates that margin otherwise. Unlike squared-error loss, it doesn't keep rewarding a classifier for pushing already-correct points even further away, which is exactly what makes SVMs focus specifically on the hardest, closest-to-the-boundary points -- the 'support vectors' the method is named for.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

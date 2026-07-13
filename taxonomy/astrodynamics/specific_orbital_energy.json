@@ -1,0 +1,10 @@
+{
+  "id": "specific_orbital_energy",
+  "name": "Specific Orbital Energy",
+  "latex": "\\varepsilon = \\frac{v^2}{2} - \\frac{GM}{r} = -\\frac{GM}{2a}",
+  "domain": "Astrodynamics",
+  "difficulty": 3,
+  "description": "A direct consequence of energy conservation applied to the two-body gravitational problem, packaging an orbit's total mechanical energy per unit mass into one constant that depends only on the orbit's semi-major axis a, not on where in the orbit the object currently sits. Its sign alone tells you the entire qualitative shape of the trajectory: negative means a bound ellipse, zero means an exact parabolic escape trajectory, positive means an unbound hyperbolic flyby -- one number sorting every possible orbit into one of three families.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

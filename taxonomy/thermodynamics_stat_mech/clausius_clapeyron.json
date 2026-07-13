@@ -1,0 +1,10 @@
+{
+  "id": "clausius_clapeyron",
+  "name": "Clausius-Clapeyron Equation",
+  "latex": "\\frac{dP}{dT} = \\frac{L}{T\\,\\Delta V}",
+  "domain": "Thermodynamics & Statistical Mechanics",
+  "difficulty": 3,
+  "description": "Describes how the pressure at which two phases of a substance coexist (like liquid and vapor) changes with temperature -- why water boils at a lower temperature on a mountain. Emile Clapeyron worked out the general relation in 1834; Rudolf Clausius refined it thermodynamically decades later using the newly-formalized concept of entropy. The latent heat L and volume change deltaV between phases set the slope of the coexistence curve on a phase diagram -- it's the equation that actually draws the boundary lines on a phase diagram, not just describes them.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

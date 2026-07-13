@@ -1,0 +1,10 @@
+{
+  "id": "goldbach_conjecture",
+  "name": "Goldbach's Conjecture",
+  "latex": "\\text{Every even integer } n>2 \\text{ is the sum of two primes}",
+  "domain": "Number Theory",
+  "difficulty": 4,
+  "description": "Goldbach proposed this in a 1742 letter to Euler, who replied that he considered it certainly true but, tellingly, couldn't prove it either -- and neither has anyone since. Verified by computer for every even number up to enormous bounds (into the 10^18 range) with zero exceptions ever found, it remains, alongside the Riemann Hypothesis, one of the oldest and simplest-to-state open problems in all of mathematics.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

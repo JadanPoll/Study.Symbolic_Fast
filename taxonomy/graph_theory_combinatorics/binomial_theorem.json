@@ -1,0 +1,10 @@
+{
+  "id": "binomial_theorem",
+  "name": "Binomial Theorem",
+  "latex": "(x+y)^n = \\sum_{k=0}^n \\binom{n}{k}x^{n-k}y^k",
+  "domain": "Graph Theory & Combinatorics",
+  "difficulty": 1,
+  "description": "Known in special cases to ancient Indian, Persian, and Chinese mathematicians over a thousand years earlier, with Pascal's 1653 treatise systematizing the triangle of coefficients and Newton generalizing the exponent n to negative and fractional values in 1665. It's the combinatorial bridge connecting counting (how many ways to choose k items from n) directly to algebra (expanding a power of a sum), a link exploited constantly in probability, since the binomial distribution's formula is literally this theorem's coefficients.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

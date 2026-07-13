@@ -1,0 +1,10 @@
+{
+  "id": "nash_equilibrium_condition",
+  "name": "Nash Equilibrium",
+  "latex": "u_i(s_i^*, s_{-i}^*) \\ge u_i(s_i, s_{-i}^*)\\ \\ \\forall s_i, \\forall i",
+  "domain": "Economics & Game Theory",
+  "difficulty": 3,
+  "description": "Nash proved in his 1950 PhD thesis (barely two pages long) that every finite game has at least one such equilibrium point, a strategy profile where no single player can improve their own outcome by unilaterally switching strategies while everyone else's choice stays fixed. It reframed game theory from a narrow tool for analyzing pure conflict (von Neumann and Morgenstern's original zero-sum focus) into the general mathematical language now used across economics, evolutionary biology, and political science for any situation of interacting, self-interested agents.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

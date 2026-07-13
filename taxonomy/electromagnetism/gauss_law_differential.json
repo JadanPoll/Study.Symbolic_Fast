@@ -1,0 +1,10 @@
+{
+  "id": "gauss_law_differential",
+  "name": "Gauss's Law (Differential Form)",
+  "latex": "\\nabla\\cdot\\mathbf{E} = \\frac{\\rho}{\\varepsilon_0}",
+  "domain": "Electromagnetism",
+  "difficulty": 2,
+  "description": "The shortest of Maxwell's four equations. Divergence of E equals charge density over a constant: divergence measures whether field lines are being born or destroyed at a point, not how strong the field is there. A strong uniform field has zero divergence everywhere.",
+  "source": "seed",
+  "added": "2026-07-09"
+}

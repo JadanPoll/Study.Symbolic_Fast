@@ -1,0 +1,10 @@
+{
+  "id": "schrodinger_time_independent",
+  "name": "Time-Independent Schrodinger Equation",
+  "latex": "\\hat H\\psi(\\mathbf{r}) = E\\psi(\\mathbf{r})",
+  "domain": "Quantum Mechanics",
+  "difficulty": 2,
+  "description": "Conceptually, the Schrödinger equation is the quantum counterpart of Newton's second law in classical mechanics. Given a set of known initial conditions, Newton's second law makes a mathematical prediction as to what path a given physical system will take over time. The Schrödinger equation gives the evolution over time of the wave function, the quantum-mechanical characterization of an isolated physical system. The equation was postulated by Schrödinger based on a postulate of Louis de Broglie that all matter has an associated matter wave. The equation predicted bound states of the atom in agreement with experimental observations.",
+  "source": "seed",
+  "added": "2026-07-09"
+}

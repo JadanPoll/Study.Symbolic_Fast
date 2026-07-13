@@ -1,0 +1,10 @@
+{
+  "id": "riesz_function",
+  "name": "Riesz Function",
+  "latex": "\\operatorname{Riesz}(x) = \\sum_{n=1}^\\infty \\frac{\\mu(n)}{n}\\, x^n / (n-1)!\\ \\ \\text{(Riesz's summation form)}",
+  "domain": "Special Functions",
+  "difficulty": 5,
+  "description": "Riesz proposed a criterion in 1916 reformulating the Riemann Hypothesis entirely in terms of the growth rate of this one function built from the Mobius function already in this collection -- if the Riesz function grows no faster than roughly x^{1/4+epsilon} as x goes to infinity, the Riemann Hypothesis follows, and vice versa. It's a striking example of how a notoriously hard problem about the distribution of primes can be losslessly repackaged as a question purely about the growth rate of a single real-valued function -- no zeros, no complex analysis required to state it, even though the actual proof would need exactly that.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

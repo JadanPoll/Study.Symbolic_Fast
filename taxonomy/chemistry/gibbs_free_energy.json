@@ -1,0 +1,10 @@
+{
+  "id": "gibbs_free_energy",
+  "name": "Gibbs Free Energy",
+  "latex": "\\Delta G = \\Delta H - T\\Delta S",
+  "domain": "Chemistry",
+  "difficulty": 2,
+  "description": "Josiah Willard Gibbs introduced this in a dense, largely unread 1876 paper that took decades for the wider scientific community to fully absorb -- it answers a question neither energy conservation nor entropy alone can answer by itself: will a given reaction actually happen spontaneously? It balances the energy released or absorbed (enthalpy, deltaH) against the entropy change scaled by temperature (T*deltaS) -- a reaction can be spontaneous even if it absorbs energy, as long as the entropy gain is large enough. Negative deltaG means the reaction proceeds forward on its own; this single sign is the closest thing chemistry has to a universal 'will this happen' test.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

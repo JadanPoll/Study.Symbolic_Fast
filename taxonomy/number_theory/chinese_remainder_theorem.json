@@ -1,0 +1,10 @@
+{
+  "id": "chinese_remainder_theorem",
+  "name": "Chinese Remainder Theorem",
+  "latex": "x \\equiv a_i \\pmod{n_i},\\ \\gcd(n_i,n_j)=1 \\implies \\exists!\\, x \\bmod \\textstyle\\prod n_i",
+  "domain": "Number Theory",
+  "difficulty": 3,
+  "description": "First recorded by Sun Tzu (the mathematician, 3rd-5th century CE, not the general) as a puzzle about counting soldiers in unknown group sizes from their remainders when divided in different-sized ranks. It guarantees a system of simultaneous congruences with coprime moduli has exactly one solution modulo their product, and underlies both the RSA cryptosystem's fast decryption and how computers represent large integers using several smaller ones in parallel.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

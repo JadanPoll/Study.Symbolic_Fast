@@ -1,0 +1,10 @@
+{
+  "id": "osmotic_pressure_vant_hoff",
+  "name": "Osmotic Pressure (van't Hoff Equation)",
+  "latex": "\\Pi = iMRT",
+  "domain": "Chemistry",
+  "difficulty": 2,
+  "description": "van't Hoff noticed in the 1880s that dilute solutions' osmotic pressure obeys an equation with exactly the same form as the ideal gas law, as if the dissolved particles behaved like a gas confined by the solvent -- a strange and, at the time, unexplained parallel between two apparently unrelated physical situations. It's the equation behind why a cell placed in salt water shrivels (water is pulled out to equalize concentration) and why saltwater is undrinkable to humans -- it draws water out of your cells rather than hydrating them.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "iterated_logarithm",
+  "name": "Iterated Logarithm",
+  "latex": "\\log^*(n) = \\begin{cases}0 & n\\le 1\\\\ 1+\\log^*(\\log n) & n>1\\end{cases}",
+  "domain": "Logic & Foundations",
+  "difficulty": 3,
+  "description": "Defined and popularized within computer science in the 1970s-80s as computer scientists analyzing data structures needed a name for a function that grows so slowly it's practically constant for any input size that could ever physically be written down -- log*(n) stays below 5 for every n up to a number with over 19,000 digits, far beyond the number of atoms in the observable universe. It's the exact function that shows up bounding the amortized cost per operation in the union-find data structure with path compression, sitting at the opposite extreme of growth rate from the Ackermann function already in this collection, which appears in the same data structure's even tighter analysis.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

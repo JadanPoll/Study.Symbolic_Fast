@@ -1,0 +1,10 @@
+{
+  "id": "fox_h_function",
+  "name": "Fox H-function",
+  "latex": "H_{p,q}^{\\,m,n}\\!\\left(z \\,\\middle|\\, {(a_j,\\alpha_j)_{1}^{p} \\atop (b_j,\\beta_j)_{1}^{q}}\\right) = \\frac{1}{2\\pi i}\\int_L \\frac{\\prod_{j=1}^m \\Gamma(b_j+\\beta_j s)\\prod_{j=1}^n \\Gamma(1-a_j-\\alpha_j s)}{\\prod_{j=m+1}^q\\Gamma(1-b_j-\\beta_j s)\\prod_{j=n+1}^p\\Gamma(a_j+\\alpha_j s)}z^{-s}\\,ds",
+  "domain": "Special Functions",
+  "difficulty": 5,
+  "description": "Fox introduced this in 1961 as one further generalization beyond the Meijer G-function already in this collection, adding extra scaling exponents (the alpha_j, beta_j parameters) to the Mellin-Barnes contour integral that let it represent an even wider zoo of functions, including ones with fractional-order structure the Meijer G-function can't reach. It's mostly a research and computer-algebra tool rather than something evaluated by hand, but it shows up concretely in fractional calculus and in modeling anomalous diffusion processes whose statistics don't fit any simpler named distribution.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

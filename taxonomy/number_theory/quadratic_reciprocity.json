@@ -1,0 +1,10 @@
+{
+  "id": "quadratic_reciprocity",
+  "name": "Quadratic Reciprocity",
+  "latex": "\\left(\\frac{p}{q}\\right)\\left(\\frac{q}{p}\\right) = (-1)^{\\frac{(p-1)(q-1)}{4}}",
+  "domain": "Number Theory",
+  "difficulty": 4,
+  "description": "Euler and Legendre both noticed the pattern in the 1700s but neither could prove it; Gauss called it his 'golden theorem' and was so obsessed with it that he eventually published eight different proofs over his lifetime, starting with the first complete one in 1796 at age 19. It relates whether p is a perfect square mod q to whether q is a perfect square mod p -- two seemingly independent questions locked together by nothing more than the parity of (p-1)(q-1)/4. Gauss considered it one of the deepest results in number theory.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "grahams_law_effusion",
+  "name": "Graham's Law of Effusion",
+  "latex": "\\frac{\\text{rate}_1}{\\text{rate}_2} = \\sqrt{\\frac{M_2}{M_1}}",
+  "domain": "Chemistry",
+  "difficulty": 2,
+  "description": "Graham found experimentally in 1846 that lighter gas molecules escape through a tiny pinhole faster than heavier ones, in exact proportion to the inverse square root of their molar mass -- years before the kinetic theory of gases existed to explain why (lighter molecules simply move faster at the same temperature). It's the physical principle behind uranium isotope enrichment via gaseous diffusion, separating U-235 from the very slightly heavier U-238.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

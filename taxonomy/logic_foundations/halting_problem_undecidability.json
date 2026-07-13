@@ -1,0 +1,10 @@
+{
+  "id": "halting_problem_undecidability",
+  "name": "Halting Problem Undecidability",
+  "latex": "\\nexists\\, H : \\forall (P,I),\\ H(P,I) = \\begin{cases}1 & P \\text{ halts on } I\\\\ 0 & \\text{otherwise}\\end{cases}",
+  "domain": "Logic & Foundations",
+  "difficulty": 4,
+  "description": "Turing proved this in 1936 using essentially the same diagonalization trick Godel had just used for incompleteness and Cantor had used decades earlier for uncountability: assume a universal halting-decider H exists, then build a program that feeds itself to H and does the opposite of whatever H predicts, producing a direct contradiction. It's the founding result of computability theory -- proof that some perfectly well-posed questions about programs (will this code ever finish running?) have no general algorithmic answer at all, not just no answer we've found yet.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

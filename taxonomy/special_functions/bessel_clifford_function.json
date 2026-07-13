@@ -1,0 +1,10 @@
+{
+  "id": "bessel_clifford_function",
+  "name": "Bessel-Clifford Function",
+  "latex": "\\mathcal C_\\nu(z) = \\sum_{k=0}^\\infty \\frac{(-z)^k}{k!\\,\\Gamma(\\nu+k+1)}",
+  "domain": "Special Functions",
+  "difficulty": 4,
+  "description": "Clifford introduced this in 1873 as a version of the Bessel function specifically re-engineered to remove Bessel's awkward z^nu prefactor and branch-point behavior at the origin -- the Bessel-Clifford function is entire (analytic everywhere, no branch cuts at all) in both z and the order nu simultaneously, a genuinely cleaner object to do complex analysis with even though it carries exactly the same information as the original Bessel function it's built from.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

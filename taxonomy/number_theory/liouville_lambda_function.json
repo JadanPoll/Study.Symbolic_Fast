@@ -1,0 +1,10 @@
+{
+  "id": "liouville_lambda_function",
+  "name": "Liouville Function",
+  "latex": "\\lambda(n) = (-1)^{\\Omega(n)}",
+  "domain": "Number Theory",
+  "difficulty": 3,
+  "description": "Liouville introduced this in the 1850s, where Omega(n) counts a number's prime factors with multiplicity -- the function is +1 for numbers with an even number of prime factors, -1 for odd. The Polya conjecture (1919), that the partial sums of lambda(n) are non-positive more often than not, looked overwhelmingly true numerically for decades until a counterexample was finally found in 1980 near n = 906,150,257 -- a striking cautionary tale about trusting numerical pattern-recognition in number theory without proof.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "euler_equations_fluid",
+  "name": "Euler Equations (Inviscid Flow)",
+  "latex": "\\rho\\left(\\frac{\\partial \\vec u}{\\partial t} + \\vec u\\cdot\\nabla \\vec u\\right) = -\\nabla p + \\vec f",
+  "domain": "Fluid Dynamics",
+  "difficulty": 4,
+  "description": "Euler wrote these down in 1757, decades before viscosity was well understood, by simply dropping the friction term from what would become the Navier-Stokes equations -- the idealized-fluid version that assumes zero viscosity. Surprisingly good for high-Reynolds-number flows like airflow over a wing far from the surface, where viscous effects are confined to a thin boundary layer.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

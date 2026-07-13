@@ -1,0 +1,1 @@
+Density matrix and gibbs? also yeah it does somewhat look llike the shannon formula with trace instead of sigma

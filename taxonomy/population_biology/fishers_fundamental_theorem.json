@@ -1,0 +1,10 @@
+{
+  "id": "fishers_fundamental_theorem",
+  "name": "Fisher's Fundamental Theorem of Natural Selection",
+  "latex": "\\frac{d\\bar w}{dt} = \\frac{V_A}{\\bar w}",
+  "domain": "Population Biology",
+  "difficulty": 4,
+  "description": "R.A. Fisher stated this in 1930, deliberately modeling the phrasing on the second law of thermodynamics -- the rate of increase in a population's mean fitness equals its additive genetic variance in fitness, divided by mean fitness. Widely misread for decades as claiming fitness always increases; Fisher himself intended a much narrower, precisely-scoped statement about the partial contribution of selection alone, isolated from everything else changing simultaneously in a real population.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

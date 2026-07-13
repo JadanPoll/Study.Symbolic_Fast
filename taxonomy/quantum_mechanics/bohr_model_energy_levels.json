@@ -1,0 +1,10 @@
+{
+  "id": "bohr_model_energy_levels",
+  "name": "Bohr Model Energy Levels",
+  "latex": "E_n = -\\frac{13.6\\,\\text{eV}}{n^2}",
+  "domain": "Quantum Mechanics",
+  "difficulty": 2,
+  "description": "Bohr's 1913 model bolted quantization onto an otherwise classical planetary picture of the atom by simply postulating that angular momentum comes in units of hbar -- an ad hoc rule with no deeper justification at the time, but one that reproduced hydrogen's spectral lines exactly. It was the last successful 'old quantum theory' model before Heisenberg and Schrodinger's mechanics replaced the picture of orbits entirely.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

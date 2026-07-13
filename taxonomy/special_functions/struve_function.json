@@ -1,0 +1,10 @@
+{
+  "id": "struve_function",
+  "name": "Struve Function",
+  "latex": "\\mathbf{H}_\\nu(z) = \\left(\\tfrac12 z\\right)^{\\nu+1}\\sum_{k=0}^\\infty \\frac{(-1)^k \\left(\\tfrac12 z\\right)^{2k}}{\\Gamma(k+\\tfrac32)\\,\\Gamma(k+\\nu+\\tfrac32)}",
+  "domain": "Special Functions",
+  "difficulty": 4,
+  "description": "Struve introduced this in 1882 studying diffraction through a circular aperture; it solves an inhomogeneous version of Bessel's equation, arising wherever Bessel's equation has a forcing term rather than being source-free. It shows up in acoustics and antenna theory calculating the radiation impedance of a vibrating circular piston -- a loudspeaker -- into open air.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

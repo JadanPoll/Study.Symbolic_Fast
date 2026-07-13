@@ -1,0 +1,10 @@
+{
+  "id": "gamma_function",
+  "name": "Gamma Function",
+  "latex": "\\Gamma(z) = \\int_0^\\infty t^{z-1}e^{-t}\\,dt",
+  "domain": "Special Functions",
+  "difficulty": 3,
+  "description": "Euler found this integral in 1729 in a letter to Goldbach, hunting for a formula that would interpolate the factorial to non-integer values -- Gamma(n)=(n-1)! for positive integers, but defined and smooth everywhere else except at the non-positive integers. It's the single function that shows up as normalization constants across probability distributions, the Beta function, and analytic continuations of the zeta function.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

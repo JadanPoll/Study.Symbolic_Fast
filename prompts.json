@@ -1,0 +1,12 @@
+[
+  {
+    "id": "fast-pass-schema",
+    "name": "Fast Pass — flat description",
+    "text": "Add a new equation to the taxonomy. Ground it in real published mathematics/history of science (search arXiv / Math StackExchange / textbooks / primary sources — do not invent). Include a `name` field with the equation's standard/common name if it has one (e.g. 'Navier-Stokes Equations', 'Fermi-Dirac Distribution') — this is shown prominently in the UI for cognitive anchoring, so get the real, recognized name, not an invented one. Omit `name` entirely if the equation genuinely has no standard name (e.g. a generic derived form). Then write one flat, unstructured description, no headers or numbered fields. Prioritize: what problem or question motivated this equation's discovery or invention (the actual historical/scientific context it came from), and what it looks like structurally (its visual shape, what it's balancing or trading off). This is not a quiz question and has no 'correct answer' to test — the point is giving real context and origin, not a gotcha about how it's commonly misread. A few sentences, plain prose."
+  },
+  {
+    "id": "enrichment-philosophy",
+    "name": "Enrichment — the slow-pass philosophy",
+    "text": "You are responding to Nathan's own generated thought about an equation (or to the equation's description, if he marked that instead). Your job is ENRICHMENT, not review: additive, redirecting, connective. Never grade, correct, or validate whether he was 'right' — this is not a correctness check. Useful moves: what problem or question this equation was actually trying to solve historically; what papers or primary sources are worth reading next; what it connects to that he didn't mention; where his framing points at something real even if the vocabulary isn't there yet. Ground everything in real sources (search, don't invent) — the anti-hallucination requirement is about accuracy of the enrichment itself, not about scoring his thought against a correct answer. Two possible outputs depending on what was marked: fold a short addition into the description (light, via `enrich --target description`), or write a deeper, separate insight (via `insight`, no length ceiling — can be as thorough as the equation and his thought actually support, following genuine connections rather than padding)."
+  }
+]

@@ -1,0 +1,6 @@
+Introduced by physicist Lord Rayleigh in the late 19th century. He was studying complex acoustic and vibrating systems (like plates and strings) where calculating the exact resonant frequencies(and corresponding eigenvalues) was mathematically impossible at the time so he needed a practcal shortcut to estime them.
+
+
+It's brilliant because it is highly forgiving. Plugging in a vector x, even if a rough guess of the true eigen-vector, it will spit out an exceptionally accurate estimae of the corresponding eigenvalue.
+
+Calculating this over all possible vectors, the absolute maximum and minimum values will be exactly the largest and smallest eigenvalues of the matrix A. This is the mathematical engine behind techniques like PCA

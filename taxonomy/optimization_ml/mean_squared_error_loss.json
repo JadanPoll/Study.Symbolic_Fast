@@ -1,0 +1,10 @@
+{
+  "id": "mean_squared_error_loss",
+  "name": "Mean Squared Error Loss",
+  "latex": "L = \\frac{1}{n}\\sum_{i=1}^n (y_i - \\hat y_i)^2",
+  "domain": "Optimization & Machine Learning",
+  "difficulty": 1,
+  "description": "The squared-error criterion traces back to Legendre and Gauss's independent development of least squares around 1805, originally to fit orbital paths of comets and asteroids to noisy telescope measurements -- Gauss later showed it's the maximum-likelihood loss precisely when errors are Gaussian, one of the tidiest connections between classical statistics and modern machine learning training objectives.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

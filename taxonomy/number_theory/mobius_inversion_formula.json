@@ -1,0 +1,10 @@
+{
+  "id": "mobius_inversion_formula",
+  "name": "Mobius Inversion Formula",
+  "latex": "g(n)=\\sum_{d|n} f(d) \\iff f(n) = \\sum_{d|n}\\mu(d)\\,g(n/d)",
+  "domain": "Number Theory",
+  "difficulty": 4,
+  "description": "Mobius introduced his mu function in 1832 while working on inverting summation relations over divisors -- given a function built by summing another over all divisors, this formula recovers the original function exactly, using +1/-1/0 coefficients determined by a number's prime factorization structure. It's the number-theoretic ancestor of inclusion-exclusion, and reappears throughout combinatorics wherever a 'sum over substructures' needs to be inverted.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

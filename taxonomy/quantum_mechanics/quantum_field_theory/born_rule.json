@@ -1,0 +1,10 @@
+{
+  "id": "born_rule",
+  "name": "Born Rule",
+  "latex": "\\rho(\\vec r,t) = |\\psi(\\vec r,t)|^2",
+  "domain": "Quantum Mechanics > Quantum Field Theory",
+  "difficulty": 2,
+  "description": "Born proposed in a 1926 paper on collision theory -- almost as an aside in a footnote -- that the square of the wavefunction's magnitude gives a probability density, not (as Schrodinger himself first hoped) a literal charge or matter density. It's the single postulate that actually connects the abstract wavefunction to anything measurable in a lab, and Gleason's 1957 theorem later showed it's essentially the only consistent way to assign probabilities to quantum measurements at all, not merely a convenient choice.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

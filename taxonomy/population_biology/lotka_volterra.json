@@ -1,0 +1,10 @@
+{
+  "id": "lotka_volterra",
+  "name": "Lotka-Volterra Equations",
+  "latex": "\\frac{dx}{dt} = \\alpha x - \\beta xy, \\qquad \\frac{dy}{dt} = \\delta xy - \\gamma y",
+  "domain": "Population Biology",
+  "difficulty": 3,
+  "description": "Alfred Lotka derived these in 1910 studying chemical oscillations, then reapplied them to ecology in 1920; Vito Volterra independently derived the same equations in 1926 trying to explain a puzzle from Adriatic fisheries data -- predatory fish populations had spiked during World War I when fishing pressure dropped. The two coupled equations describe a predator and prey population feeding back on each other: more prey (x) means more food for predators (y), which then eats down the prey, which then starves the predators back down -- a repeating boom-bust cycle that falls directly out of the algebra. It's the founding model of mathematical ecology.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "gauss_hypergeometric_function",
+  "name": "Gauss Hypergeometric Function",
+  "latex": "{}_2F_1(a,b;c;z) = \\sum_{s=0}^\\infty \\frac{(a)_s (b)_s}{(c)_s\\,s!}z^s",
+  "domain": "Special Functions",
+  "difficulty": 4,
+  "description": "Gauss studied this series systematically in 1813, though Euler and others had special cases earlier -- one of the first infinite series whose convergence and functional identities were treated with real analytic rigor. Its scope is enormous: choosing specific values of a, b, c turns this one series into elementary functions like log(1+z) or arcsin(z), into Legendre polynomials, and into elliptic integrals, all as special cases of a single unifying formula.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

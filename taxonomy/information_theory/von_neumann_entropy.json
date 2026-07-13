@@ -1,0 +1,10 @@
+{
+  "id": "von_neumann_entropy",
+  "name": "Von Neumann Entropy",
+  "latex": "S(\\rho) = -\\text{Tr}(\\rho \\log \\rho)",
+  "domain": "Information Theory",
+  "difficulty": 4,
+  "description": "von Neumann extended Shannon's entropy (which came two decades later, and by Shannon's own account had its name suggested by von Neumann) to quantum density matrices in 1932, well before there was a classical information theory to parallel. It measures how mixed, as opposed to pure, a quantum state is, and its behavior under entanglement -- a pure joint state can have subsystems with nonzero entropy -- has no classical analogue at all.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

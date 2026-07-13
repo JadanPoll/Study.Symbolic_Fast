@@ -1,0 +1,10 @@
+{
+  "id": "sine_cosine_integrals",
+  "name": "Sine and Cosine Integrals",
+  "latex": "\\operatorname{Si}(z) = \\int_0^z \\frac{\\sin t}{t}\\,dt,\\qquad \\operatorname{Ci}(z) = -\\int_z^\\infty \\frac{\\cos t}{t}\\,dt",
+  "domain": "Special Functions",
+  "difficulty": 3,
+  "description": "Both arise the same way the exponential integral does -- as antiderivatives of elementary functions that have no closed form in terms of elementary functions themselves. Si(z) is the textbook example of the Gibbs phenomenon: the overshoot near a jump discontinuity when a square wave is approximated by a truncated Fourier series is, exactly, a scaled copy of this function.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

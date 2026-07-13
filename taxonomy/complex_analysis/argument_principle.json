@@ -1,0 +1,10 @@
+{
+  "id": "argument_principle",
+  "name": "Argument Principle",
+  "latex": "\\frac{1}{2\\pi i}\\oint_C \\frac{f'(z)}{f(z)}\\,dz = Z - P",
+  "domain": "Complex Analysis",
+  "difficulty": 4,
+  "description": "A direct application of the residue theorem to f'/f rather than f itself, counting how many times f(z) winds around the origin as z traces a closed curve C. That winding count equals the number of zeros minus poles enclosed -- the theoretical basis of the Nyquist stability criterion used in control engineering to determine whether a feedback system will oscillate out of control, without ever solving for the system's poles directly.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

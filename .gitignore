@@ -1,0 +1,8 @@
+# Runtime artifacts -- not project content
+__pycache__/
+*.pyc
+server.log
+
+# Claude Code's own local tooling -- not part of the shipped project
+.claude/
+.cc-history/

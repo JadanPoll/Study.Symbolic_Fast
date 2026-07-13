@@ -1,0 +1,10 @@
+{
+  "id": "joule_heating",
+  "name": "Joule Heating (Ohmic Power Dissipation)",
+  "latex": "P = I^2R = \\frac{V^2}{R}",
+  "domain": "Electromagnetism",
+  "difficulty": 1,
+  "description": "Joule measured this relation in the 1840s as part of the same broader research program that established the mechanical equivalent of heat and the first law of thermodynamics -- electrical energy dissipated as heat in a resistor, precisely quantified. It's the equation behind everything from an incandescent bulb's filament glowing to why a phone gets warm while charging, and the reason high-voltage, low-current transmission lines lose far less power than the alternative.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

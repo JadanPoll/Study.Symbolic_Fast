@@ -1,0 +1,10 @@
+{
+  "id": "arithmetic_geometric_mean",
+  "name": "Arithmetic-Geometric Mean",
+  "latex": "a_{n+1} = \\frac{a_n+b_n}{2},\\quad b_{n+1} = \\sqrt{a_n b_n},\\qquad M(a,b) = \\lim_{n\\to\\infty} a_n = \\lim_{n\\to\\infty} b_n",
+  "domain": "Special Functions",
+  "difficulty": 4,
+  "description": "Gauss discovered as a 14-year-old in 1791 (though he didn't publish the connection until decades later) that this simple, rapidly-converging alternating-average iteration is secretly and exactly computing an elliptic integral -- 1/M(1,sqrt(2)) turned out to match a numerical constant he'd computed completely independently studying the lemniscate's arc length, a coincidence precise enough that he immediately suspected (correctly) a deep hidden theorem rather than an accident. It remains one of the fastest known methods for computing pi to enormous numbers of digits, converging so quickly that each iteration roughly doubles the number of correct digits.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "ackermann_function",
+  "name": "Ackermann Function",
+  "latex": "A(m,n) = \\begin{cases} n+1 & m=0\\\\ A(m-1,1) & m>0, n=0\\\\ A(m-1,\\,A(m,n-1)) & m>0, n>0\\end{cases}",
+  "domain": "Logic & Foundations",
+  "difficulty": 4,
+  "description": "Ackermann constructed this in 1928 specifically to settle a question Hilbert's school was actively worried about: are all 'obviously computable' functions primitive recursive (built from simple, bounded loops)? This function is total and unambiguously computable by any reasonable standard, yet provably grows faster than every primitive recursive function -- A(4,2) alone already vastly exceeds the number of atoms in the observable universe -- meaning primitive recursion, despite feeling like it should capture 'all computable functions,' provably does not.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

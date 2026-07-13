@@ -1,0 +1,10 @@
+{
+  "id": "kraft_inequality",
+  "name": "Kraft-McMillan Inequality",
+  "latex": "\\sum_i 2^{-\\ell_i} \\le 1",
+  "domain": "Information Theory",
+  "difficulty": 3,
+  "description": "Kraft proved the necessary direction in his 1949 MIT thesis, McMillan the converse in 1956 -- together settling exactly which sets of codeword lengths can form a uniquely-decodable (in particular, prefix-free) binary code. It's the constraint Shannon's source coding theorem optimizes against: you can't just pick arbitrarily short codewords for your most frequent symbols, this inequality caps how short they can collectively be.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

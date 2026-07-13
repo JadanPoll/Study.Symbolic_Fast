@@ -1,0 +1,10 @@
+{
+  "id": "eulers_formula",
+  "name": "Euler's Formula",
+  "latex": "e^{i\\theta} = \\cos\\theta + i\\sin\\theta",
+  "domain": "Complex Analysis",
+  "difficulty": 2,
+  "description": "Euler published this in 1748, unifying exponential functions and trigonometry -- two areas of mathematics that look unrelated until you allow the exponent to be imaginary. Setting theta=pi gives Euler's identity, e^{i*pi}+1=0, often called the most beautiful equation in mathematics for tying together five fundamental constants in one line -- but the formula itself is the workhorse; it's what makes complex exponentials the natural language for oscillation, rotation, and waves across essentially all of physics and engineering.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

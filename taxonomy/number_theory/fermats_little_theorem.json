@@ -1,0 +1,10 @@
+{
+  "id": "fermats_little_theorem",
+  "name": "Fermat's Little Theorem",
+  "latex": "a^{p} \\equiv a \\pmod{p}",
+  "domain": "Number Theory",
+  "difficulty": 2,
+  "description": "Pierre de Fermat stated this in a 1640 letter without proof (his famous habit) -- Euler supplied the first published proof almost a century later, in 1736, and later generalized it to Euler's theorem for non-prime moduli. It says raising any integer to the power of a prime p and reducing mod p just gives you back the original number. Small and clean-looking, but it's the direct mathematical ancestor of RSA encryption: modern public-key cryptography runs on Euler's generalization of exactly this fact about how exponents behave under modular arithmetic.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

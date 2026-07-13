@@ -1,0 +1,10 @@
+{
+  "id": "state_space_equation",
+  "name": "State-Space Equation",
+  "latex": "\\dot{\\vec x} = A\\vec x + B\\vec u, \\qquad \\vec y = C\\vec x + D\\vec u",
+  "domain": "Control Theory",
+  "difficulty": 3,
+  "description": "Kalman formalized this representation in the late 1950s-60s, describing a system's entire internal behavior through a vector of state variables rather than one single input-output transfer function -- exactly the generalization needed to handle multiple-input, multiple-output systems and to enable the Kalman filter's optimal state estimation. It's the language modern control theory, robotics, and aerospace guidance systems are actually built in, with the classical transfer-function view surviving mainly as a simpler special case.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

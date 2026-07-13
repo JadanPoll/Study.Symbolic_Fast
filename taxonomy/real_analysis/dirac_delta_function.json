@@ -1,0 +1,10 @@
+{
+  "id": "dirac_delta_function",
+  "name": "Dirac Delta Function",
+  "latex": "\\delta(x) = 0\\ (x\\ne0),\\qquad \\int_{-\\infty}^{\\infty}\\delta(x)\\,dx = 1",
+  "domain": "Real Analysis",
+  "difficulty": 3,
+  "description": "Dirac introduced this in his 1930 quantum mechanics textbook as a convenient bookkeeping device for representing an idealized point charge, point mass, or instantaneous impulse -- fully aware, and explicit about the fact, that no actual function satisfies both of its defining properties simultaneously (Dirac himself called it an 'improper function'). Laurent Schwartz gave it a fully rigorous foundation two decades later with distribution theory, formalizing exactly the sense in which physicists' widespread and effective use of an object that, strictly, isn't a function at all had been secretly correct the entire time.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "torque_angular_momentum",
+  "name": "Torque and Angular Momentum",
+  "latex": "\\vec\\tau = \\frac{d\\vec L}{dt} = \\vec r \\times \\vec F",
+  "domain": "Classical Mechanics",
+  "difficulty": 2,
+  "description": "The rotational analogue of F = dp/dt -- Euler formalized rotational dynamics in the 18th century by asking what quantity plays momentum's role for rotation. Angular momentum L = r x p is conserved whenever no external torque acts, the fact behind a spinning ice skater speeding up as she pulls her arms in and a planet sweeping out equal areas in equal times.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

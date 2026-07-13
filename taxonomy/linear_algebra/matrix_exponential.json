@@ -1,0 +1,10 @@
+{
+  "id": "matrix_exponential",
+  "name": "Matrix Exponential",
+  "latex": "e^{At} = \\sum_{k=0}^\\infty \\frac{(At)^k}{k!}",
+  "domain": "Linear Algebra",
+  "difficulty": 3,
+  "description": "Extends the ordinary exponential's power series directly to matrices, and turns out to be exactly the solution to the linear system of differential equations dx/dt = Ax -- the matrix analogue of how e^{at} solves the scalar version. Every linear dynamical system, from coupled oscillators to Markov chains in continuous time, is ultimately solved by this one object.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

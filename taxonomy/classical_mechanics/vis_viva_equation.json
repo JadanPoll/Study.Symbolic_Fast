@@ -1,0 +1,10 @@
+{
+  "id": "vis_viva_equation",
+  "name": "Vis-Viva Equation",
+  "latex": "v^2 = GM\\left(\\frac{2}{r}-\\frac{1}{a}\\right)",
+  "domain": "Classical Mechanics",
+  "difficulty": 3,
+  "description": "Newton worked out the energy relation behind orbital motion between 1676 and the Principia's 1687 publication, though the name 'vis viva' (Latin for 'living force,' an early and eventually discarded name for what we now call kinetic energy) comes from the Leibniz-era energy debates of the same period. It gives an orbiting body's speed at any distance r purely from the total energy encoded in the orbit's semi-major axis a, and is the equation actually used to compute the burn needed for an orbital transfer, not just a textbook curiosity.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

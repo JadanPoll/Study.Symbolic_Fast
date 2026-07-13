@@ -1,0 +1,10 @@
+{
+  "id": "fourier_transform",
+  "name": "Fourier Transform",
+  "latex": "\\hat f(\\xi) = \\int_{-\\infty}^{\\infty} f(x)\\, e^{-2\\pi i x \\xi}\\, dx",
+  "domain": "Differential Equations",
+  "difficulty": 3,
+  "description": "Joseph Fourier introduced the underlying idea in 1822 while solving the heat equation -- his claim that essentially any function could be built from a sum of sines and cosines was controversial enough that it delayed publication of his own work for over a decade, since even Lagrange objected to it. The transform decomposes a function into the frequencies it's made of, trading 'value at each point' for 'how much of each frequency is present.' It's the mathematical foundation of signal processing, quantum mechanics' position-momentum duality, and JPEG/MP3 compression, all descending from Fourier's fight to solve a heat-flow problem.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "time_dilation",
+  "name": "Time Dilation",
+  "latex": "\\Delta t' = \\frac{\\Delta t}{\\sqrt{1 - v^2/c^2}}",
+  "domain": "Relativity",
+  "difficulty": 2,
+  "description": "A direct consequence of insisting the speed of light is the same for every observer, which Einstein took as a postulate in 1905 rather than something to be explained. If light takes the same speed regardless of how fast you're moving, a clock in motion relative to you has to tick slower -- there's no other way to keep the geometry consistent. Not hypothetical: GPS satellites accumulate a real, measurable time offset from both this (orbital velocity) and general relativistic time dilation (weaker gravity at altitude), and the system corrects for both continuously or positioning would drift by kilometers per day.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

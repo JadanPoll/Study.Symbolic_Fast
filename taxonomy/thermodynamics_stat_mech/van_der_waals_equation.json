@@ -1,0 +1,10 @@
+{
+  "id": "van_der_waals_equation",
+  "name": "Van der Waals Equation",
+  "latex": "\\left(p + \\frac{a n^2}{V^2}\\right)(V-nb) = nRT",
+  "domain": "Thermodynamics & Statistical Mechanics",
+  "difficulty": 3,
+  "description": "van der Waals' 1873 doctoral thesis fixed the ideal gas law's two silent assumptions -- that molecules have zero size and never attract each other -- by adding a volume-correction term b and a pressure-correction term a, earning him the 1910 Nobel Prize. It was the first equation of state to actually predict a liquid-gas phase transition, rather than assuming gas behavior all the way down.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

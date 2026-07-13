@@ -1,0 +1,10 @@
+{
+  "id": "lensmakers_equation",
+  "name": "Lensmaker's Equation",
+  "latex": "\\frac{1}{f} = (n-1)\\left(\\frac{1}{R_1}-\\frac{1}{R_2}\\right)",
+  "domain": "Optics & Photonics",
+  "difficulty": 2,
+  "description": "Derived from repeated application of Snell's law across both of a lens's curved surfaces, this equation lets an optical designer predict a lens's focal length purely from its material's refractive index and its two surface curvatures -- no ray-tracing required. Every eyeglass prescription and camera lens design starts from this formula before any more detailed aberration correction is layered on top.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

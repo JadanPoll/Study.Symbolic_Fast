@@ -1,0 +1,10 @@
+{
+  "id": "bekenstein_hawking_entropy",
+  "name": "Bekenstein-Hawking Entropy",
+  "latex": "S = \\frac{k_B c^3 A}{4 G \\hbar},\\qquad T_H = \\frac{\\hbar c^3}{8\\pi G M k_B}",
+  "domain": "Quantum Mechanics > Quantum Field Theory",
+  "difficulty": 5,
+  "description": "Bekenstein proposed in 1972-73, largely on thermodynamic-consistency grounds, that a black hole must carry entropy proportional to its horizon's surface area -- a genuinely strange claim, since entropy in every other system known scales with volume, not area. Hawking initially set out to disprove this and instead derived, via quantum field theory in curved spacetime (1974), that black holes actually radiate at exactly the temperature this framework predicts -- confirming Bekenstein's guess and later inspiring the holographic principle, the idea that all the information in a volume of space is somehow encoded on its boundary.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

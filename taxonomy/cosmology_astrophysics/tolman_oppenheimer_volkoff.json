@@ -1,0 +1,10 @@
+{
+  "id": "tolman_oppenheimer_volkoff",
+  "name": "Tolman-Oppenheimer-Volkoff Equation",
+  "latex": "\\frac{dp}{dr} = -\\frac{G(\\rho+p/c^2)(m+4\\pi r^3p/c^2)}{r(r-2Gm/c^2)}",
+  "domain": "Cosmology & Astrophysics",
+  "difficulty": 5,
+  "description": "Oppenheimer and Volkoff worked this out in 1939, extending Tolman's earlier general-relativistic stellar-structure work to ask exactly what stops a collapsing dead star from collapsing further -- the general-relativistic analogue of the simple hydrostatic-equilibrium equation, but with pressure itself contributing to gravity, unlike the Newtonian version. Solving it revealed a maximum possible mass for a stable neutron star, beyond which nothing can stop the collapse into a black hole.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

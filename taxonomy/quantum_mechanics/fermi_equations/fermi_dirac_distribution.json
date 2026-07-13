@@ -1,0 +1,10 @@
+{
+  "id": "fermi_dirac_distribution",
+  "name": "Fermi-Dirac Distribution",
+  "latex": "f(\\epsilon) = \\frac{1}{e^{(\\epsilon-\\mu)/k_B T}+1}",
+  "domain": "Quantum Mechanics > Fermi Equations",
+  "difficulty": 3,
+  "description": "Fermi–Dirac statistics is a type of quantum statistics that applies to the physics of a system consisting of many non-interacting, identical particles that obey the Pauli exclusion principle. A result is the Fermi–Dirac distribution of particles over energy states. It is named after Enrico Fermi and Paul Dirac, each of whom derived the distribution independently in 1926.[1][2] Fermi–Dirac statistics is a part of the field of statistical mechanics and uses the principles of quantum mechanics.",
+  "source": "ai_generated",
+  "added": "2026-07-09"
+}

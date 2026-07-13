@@ -1,0 +1,10 @@
+{
+  "id": "minkowski_question_mark_function",
+  "name": "Minkowski Question Mark Function",
+  "latex": "?\\!\\left([0;a_1,a_2,a_3,\\dots]\\right) = 2\\sum_{k=1}^\\infty \\frac{(-1)^{k+1}}{2^{a_1+a_2+\\cdots+a_k}}",
+  "domain": "Real Analysis",
+  "difficulty": 5,
+  "description": "Minkowski introduced this in 1904 as a strange bridge between two completely different ways of representing a real number: continued fractions on one side and binary expansions on the other, mapping quadratic irrationals (numbers with eventually-periodic continued fractions) to rational numbers with terminating binary expansions. It's a continuous, strictly increasing bijection from [0,1] to itself whose derivative is zero almost everywhere (at every rational and every quadratic irrational) -- a function that manages to be monotonically increasing everywhere while being 'flat' in the calculus sense almost everywhere, a genuinely counterintuitive combination.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

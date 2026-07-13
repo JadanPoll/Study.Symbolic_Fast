@@ -1,0 +1,10 @@
+{
+  "id": "sir_model",
+  "name": "SIR Epidemic Model",
+  "latex": "\\frac{dS}{dt} = -\\beta S I,\\quad \\frac{dI}{dt} = \\beta SI - \\gamma I,\\quad \\frac{dR}{dt} = \\gamma I",
+  "domain": "Population Biology",
+  "difficulty": 3,
+  "description": "William Kermack and Anderson McKendrick published this in 1927, motivated by trying to understand why epidemics (like the 1918 flu) end on their own rather than by running out of susceptible people entirely. It splits a population into three compartments -- Susceptible, Infected, Recovered -- and tracks the flow between them: infection moves people from S to I at a rate proportional to how often susceptible and infected people meet (betaSI), recovery moves them from I to R at a fixed rate (gammaI). The ratio of these two rates (essentially R0) determines whether an outbreak grows or dies out -- the number that dominated public discussion during COVID-19 nearly a century after the model was first written down.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

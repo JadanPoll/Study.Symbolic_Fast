@@ -1,0 +1,10 @@
+{
+  "id": "standard_model_lagrangian",
+  "name": "Standard Model Lagrangian (Schematic)",
+  "latex": "\\mathcal L = -\\tfrac14 F_{\\mu\\nu}F^{\\mu\\nu} + i\\bar\\psi\\gamma^\\mu D_\\mu\\psi + |D_\\mu\\phi|^2 - V(\\phi) + \\left(\\bar\\psi_i y_{ij}\\psi_j\\phi + \\text{h.c.}\\right)",
+  "domain": "Quantum Mechanics > Quantum Field Theory",
+  "difficulty": 5,
+  "description": "Assembled piece by piece between 1961 (Glashow's electroweak unification) and 1973-74 (QCD's asymptotic freedom, and the last missing quark generations), this single expression is the most experimentally successful physical theory ever built -- every confirmed prediction of particle physics for half a century, and no confirmed disagreement, comes out of varying this one Lagrangian. Each term is a whole force or particle sector folded into the same notation: gauge fields (photons, gluons, W/Z bosons), matter fermions coupled to them, and the Higgs field whose vacuum value is what actually gives every other particle its mass via the Yukawa term.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

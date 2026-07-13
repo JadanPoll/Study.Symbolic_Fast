@@ -1,0 +1,10 @@
+{
+  "id": "heisenberg_uncertainty",
+  "name": "Heisenberg Uncertainty Principle",
+  "latex": "\\Delta x\\,\\Delta p \\geq \\frac{\\hbar}{2}",
+  "domain": "Quantum Mechanics",
+  "difficulty": 2,
+  "description": "The product of position and momentum spreads, bounded below by a fixed constant. It's an inequality, not an equation, and that's the whole point. Not a statement about measurement disturbance -- it's a built-in property of wave-like states, coming from Fourier-conjugate variables, that no amount of experimental cleverness beats.",
+  "source": "seed",
+  "added": "2026-07-09"
+}

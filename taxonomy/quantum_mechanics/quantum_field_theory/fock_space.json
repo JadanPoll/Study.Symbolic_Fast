@@ -1,0 +1,10 @@
+{
+  "id": "fock_space",
+  "name": "Fock Space",
+  "latex": "\\mathcal{F} = \\bigoplus_{n=0}^\\infty \\mathcal{H}_n",
+  "domain": "Quantum Mechanics > Quantum Field Theory",
+  "difficulty": 4,
+  "description": "Fock built this in 1932 to give a rigorous Hilbert-space home to quantum states with a variable, not fixed, number of particles -- the direct sum stacks the zero-particle vacuum, one-particle states, two-particle states, and so on into a single space where creation and annihilation operators can move a state between the layers. It is the actual mathematical stage every quantum field theory is played out on, since fields, unlike single particles, are always able to create or destroy quanta.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

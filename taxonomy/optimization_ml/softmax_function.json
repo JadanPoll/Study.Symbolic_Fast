@@ -1,0 +1,10 @@
+{
+  "id": "softmax_function",
+  "name": "Softmax Function",
+  "latex": "\\sigma(\\mathbf{z})_i = \\frac{e^{z_i}}{\\sum_{j} e^{z_j}}",
+  "domain": "Optimization & Machine Learning",
+  "difficulty": 1,
+  "description": "Turns arbitrary real-valued scores into a valid probability distribution, one exponentiated term over the sum of all of them. Unlike argmax, it keeps every option strictly positive; it's a soft, differentiable relaxation of 'pick the winner,' which is exactly why it's trainable by gradient descent.",
+  "source": "seed",
+  "added": "2026-07-09"
+}

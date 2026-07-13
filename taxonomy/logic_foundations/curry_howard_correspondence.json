@@ -1,0 +1,10 @@
+{
+  "id": "curry_howard_correspondence",
+  "name": "Curry-Howard Correspondence",
+  "latex": "A \\to B \\;\\;\\cong\\;\\; \\text{function type } A\\to B, \\qquad \\text{proof of } A \\;\\;\\cong\\;\\; \\text{program of type } A",
+  "domain": "Logic & Foundations",
+  "difficulty": 5,
+  "description": "Curry noticed the structural parallel between logical implication and function types in the 1930s; Howard made the full correspondence precise and general in a 1969 manuscript that circulated for over a decade before formal publication. It says that propositions in logic and types in a programming language are literally the same kind of object, and that a proof of a proposition is literally the same kind of object as a program of the corresponding type -- meaning proving a theorem and writing a correctly-typed program are not just analogous activities but the exact same activity seen from two different vocabularies, the theoretical foundation underneath modern proof assistants like Coq and Lean.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

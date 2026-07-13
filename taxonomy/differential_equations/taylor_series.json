@@ -1,0 +1,10 @@
+{
+  "id": "taylor_series",
+  "name": "Taylor Series",
+  "latex": "f(x) = \\sum_{n=0}^{\\infty} \\frac{f^{(n)}(a)}{n!}(x-a)^n",
+  "domain": "Differential Equations",
+  "difficulty": 2,
+  "description": "Brook Taylor published the general method in 1715, though special cases had circulated earlier (James Gregory had versions decades before, and it wasn't rigorously understood as a convergence statement until later work by Cauchy and Lagrange). The claim is striking: if you know a function's value and every derivative at a single point, you can reconstruct the function's entire behavior arbitrarily far away, at least where the series converges. It's why 'linear approximation' works at all for small deviations, and the engine behind nearly every numerical approximation method in practical use.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

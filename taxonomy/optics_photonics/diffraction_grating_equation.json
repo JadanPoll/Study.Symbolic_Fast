@@ -1,0 +1,10 @@
+{
+  "id": "diffraction_grating_equation",
+  "name": "Diffraction Grating Equation",
+  "latex": "d\\sin\\theta = m\\lambda",
+  "domain": "Optics & Photonics",
+  "difficulty": 2,
+  "description": "Fraunhofer built the first precision diffraction gratings in the 1820s to measure wavelengths of light with far more precision than prisms allowed, discovering the dark Fraunhofer lines in the sun's spectrum in the process -- lines later identified as absorption signatures of specific elements. This equation is still the working principle behind spectrometers used across chemistry and astronomy to identify a substance, or a star's composition, purely from which wavelengths of light it absorbs or emits.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

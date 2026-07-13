@@ -1,0 +1,10 @@
+{
+  "id": "fermats_last_theorem",
+  "name": "Fermat's Last Theorem",
+  "latex": "x^n + y^n = z^n \\text{ has no positive integer solutions for } n>2",
+  "domain": "Number Theory",
+  "difficulty": 5,
+  "description": "Fermat scrawled the claim in the margin of his copy of Diophantus's Arithmetica around 1637, along with the famously frustrating note that he had 'a truly marvelous proof' too large to fit in the margin -- almost certainly mistaken, since no valid elementary proof has ever surfaced despite over 350 years of attempts. Andrew Wiles finally proved it in 1994 (with Richard Taylor, after his first 1993 attempt had a gap) by an enormous detour through the modularity of elliptic curves, a route so far from the original statement that the proof itself opened an entirely new research program rather than just closing the old question.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

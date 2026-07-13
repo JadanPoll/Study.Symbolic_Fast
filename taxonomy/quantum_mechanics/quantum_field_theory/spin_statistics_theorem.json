@@ -1,0 +1,10 @@
+{
+  "id": "spin_statistics_theorem",
+  "name": "Spin-Statistics Theorem",
+  "latex": "\\Psi(x_1,x_2) = (-1)^{2s}\\Psi(x_2,x_1)",
+  "domain": "Quantum Mechanics > Quantum Field Theory",
+  "difficulty": 5,
+  "description": "The spin–statistics theorem proves that the observed relationship between the intrinsic spin of a particle (angular momentum not due to the orbital motion) and the quantum particle statistics of collections of such particles is a consequence of the mathematics of quantum mechanics.\n\nAccording to the theorem, the many-body wave function for elementary particles with integer spin (bosons) is symmetric under the exchange of any two particles, whereas for particles with half-integer spin (fermions), the wave function is antisymmetric under such an exchange. A consequence of the theorem is that non-interacting particles with integer spin obey Bose–Einstein statistics, while those with half-integer spin obey Fermi–Dirac statistics.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

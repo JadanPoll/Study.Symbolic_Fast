@@ -1,0 +1,10 @@
+{
+  "id": "feynman_path_integral",
+  "name": "Feynman Path Integral",
+  "latex": "Z = \\int \\mathcal D[\\phi]\\; e^{iS[\\phi]/\\hbar}",
+  "domain": "Quantum Mechanics > Quantum Field Theory",
+  "difficulty": 5,
+  "description": "Feynman developed this in his 1942 PhD thesis (based on a cryptic remark by Dirac) as a total reformulation of quantum mechanics: instead of a single wavefunction evolving under an operator, a particle is treated as taking every conceivable path between two points simultaneously, each weighted by a complex phase built from the classical action S. Classical mechanics -- a single, definite trajectory -- re-emerges only as the limit where paths near the one that extremizes the action interfere constructively while all the wildly non-classical ones cancel out, which is a genuinely different, and arguably more honest, picture of why the classical world looks the way it does.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

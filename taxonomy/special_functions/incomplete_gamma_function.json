@@ -1,0 +1,10 @@
+{
+  "id": "incomplete_gamma_function",
+  "name": "Incomplete Gamma Function",
+  "latex": "\\gamma(a,z) = \\int_0^z t^{a-1}e^{-t}\\,dt,\\qquad \\Gamma(a,z) = \\int_z^\\infty t^{a-1}e^{-t}\\,dt",
+  "domain": "Special Functions",
+  "difficulty": 3,
+  "description": "Splits Euler's Gamma integral at a finite point z instead of running it all the way to infinity -- the two pieces (lower and upper incomplete) always sum back to the ordinary Gamma function. It shows up whenever a Gamma-type integral gets cut off partway, most commonly in the cumulative distribution function of the Gamma and chi-squared probability distributions.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

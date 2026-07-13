@@ -1,0 +1,10 @@
+{
+  "id": "continuity_equation",
+  "name": "Continuity Equation",
+  "latex": "\\frac{\\partial \\rho}{\\partial t} + \\nabla\\cdot(\\rho\\mathbf{u}) = 0",
+  "domain": "Fluid Dynamics",
+  "difficulty": 2,
+  "description": "Mass can't just vanish. A time derivative of density plus the divergence of mass flux equals zero: whatever accumulates has to match whatever's flowing out. Easy to misread the divergence term as 'the velocity's divergence' when it's actually the divergence of density times velocity; incompressible flow (div u = 0) is a special case of this, not the general statement.",
+  "source": "seed",
+  "added": "2026-07-09"
+}

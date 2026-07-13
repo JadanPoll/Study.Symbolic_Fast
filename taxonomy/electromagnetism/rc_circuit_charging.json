@@ -1,0 +1,10 @@
+{
+  "id": "rc_circuit_charging",
+  "name": "RC Circuit Charging Equation",
+  "latex": "V_C(t) = V_0\\left(1-e^{-t/RC}\\right)",
+  "domain": "Electromagnetism",
+  "difficulty": 2,
+  "description": "Falls directly out of solving Kirchhoff's voltage law for a resistor and capacitor in series, first analyzed rigorously in the 19th century alongside the general theory of transient circuit response. The product RC (the 'time constant') sets the universal timescale for the exponential approach, the same mathematical shape that shows up in radioactive decay and Newton's law of cooling -- one equation form, three entirely different physical mechanisms.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

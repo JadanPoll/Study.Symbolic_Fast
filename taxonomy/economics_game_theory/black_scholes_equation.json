@@ -1,0 +1,10 @@
+{
+  "id": "black_scholes_equation",
+  "name": "Black-Scholes Equation",
+  "latex": "\\frac{\\partial V}{\\partial t} + \\tfrac12\\sigma^2 S^2\\frac{\\partial^2 V}{\\partial S^2} + rS\\frac{\\partial V}{\\partial S} - rV = 0",
+  "domain": "Economics & Game Theory",
+  "difficulty": 4,
+  "description": "Black, Scholes, and Merton derived this in 1973 by recognizing that a stock option's risk can, in principle, be perfectly hedged by continuously trading the underlying stock -- turning the problem of pricing uncertainty into an ordinary parabolic PDE with the exact same mathematical form as the heat equation already in this collection. It won Scholes and Merton the 1997 Nobel Prize (Black died in 1995) and effectively created the modern derivatives market, though its own founders' fund, Long-Term Capital Management, collapsed in 1998 -- a sharp real-world lesson about the gap between the model's idealized assumptions and actual market behavior.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

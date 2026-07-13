@@ -1,0 +1,10 @@
+{
+  "id": "fourier_series",
+  "name": "Fourier Series",
+  "latex": "f(x) = \\frac{a_0}{2} + \\sum_{n=1}^{\\infty}\\left(a_n\\cos\\frac{2\\pi n x}{T} + b_n\\sin\\frac{2\\pi n x}{T}\\right)",
+  "domain": "Differential Equations",
+  "difficulty": 3,
+  "description": "Fourier's 1807 claim -- submitted to solve the heat equation on a bar -- that literally any periodic function, however jagged or discontinuous, could be built from an infinite sum of plain sines and cosines, was considered so implausible that Lagrange personally blocked its publication for over a decade. Vindicated eventually, it's the discrete-frequency ancestor of the Fourier transform, and the reason a synthesizer can build a trumpet's timbre out of pure sine waves.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

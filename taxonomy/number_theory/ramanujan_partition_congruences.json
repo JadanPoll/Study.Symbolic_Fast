@@ -1,0 +1,10 @@
+{
+  "id": "ramanujan_partition_congruences",
+  "name": "Ramanujan's Partition Congruences",
+  "latex": "p(5n+4) \\equiv 0 \\pmod 5,\\quad p(7n+5) \\equiv 0 \\pmod 7,\\quad p(11n+6) \\equiv 0 \\pmod{11}",
+  "domain": "Number Theory",
+  "difficulty": 4,
+  "description": "Ramanujan noticed these patterns around 1919 essentially by staring hard at tables of the partition function p(n) -- the number of ways to write n as a sum of positive integers -- and seeing a pattern nobody else had, well before he or anyone else had a proof for why it had to be true. The full proofs (Ramanujan gave partial arguments; Hardy, Rademacher, Atkin, Watson, and eventually Ken Ono's much later work on further congruences all extended the story) rely on deep properties of modular forms -- a case where raw pattern-recognition on numerical data got there decades ahead of the theory that would eventually explain why.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

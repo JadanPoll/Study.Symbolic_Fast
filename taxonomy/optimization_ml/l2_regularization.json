@@ -1,0 +1,10 @@
+{
+  "id": "l2_regularization",
+  "name": "L2 (Ridge) Regularization",
+  "latex": "L(\\theta) = L_0(\\theta) + \\lambda \\|\\theta\\|_2^2",
+  "domain": "Optimization & Machine Learning",
+  "difficulty": 2,
+  "description": "Hoerl and Kennard introduced ridge regression in 1970 specifically to fix a practical failure of ordinary least squares -- when predictor variables are correlated, the exact solution becomes numerically unstable, with tiny data changes producing wildly different coefficients. Adding a penalty on the squared size of the parameters trades a small amount of bias for a large reduction in variance, the same bias-variance tradeoff that motivates weight decay in training neural networks today.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

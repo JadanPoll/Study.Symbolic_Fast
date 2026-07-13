@@ -1,0 +1,10 @@
+{
+  "id": "weierstrass_elliptic_function",
+  "name": "Weierstrass Elliptic Function",
+  "latex": "\\wp(z) = \\frac{1}{z^2} + \\sum_{w\\in L\\setminus\\{0\\}}\\left(\\frac{1}{(z-w)^2}-\\frac{1}{w^2}\\right)",
+  "domain": "Special Functions",
+  "difficulty": 4,
+  "description": "Weierstrass built this in the 1860s-70s as a cleaner alternative to Jacobi's elliptic functions -- defined directly as a sum over a lattice L in the complex plane, rather than as the inverse of an integral. Every elliptic curve y^2 = 4x^3 - g_2 x - g_3 can be parametrized exactly by (wp(z), wp'(z)), the bridge that makes elliptic functions and elliptic curves, despite the near-identical name, genuinely the same underlying object.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

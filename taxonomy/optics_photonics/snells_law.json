@@ -1,0 +1,10 @@
+{
+  "id": "snells_law",
+  "name": "Snell's Law",
+  "latex": "n_1\\sin\\theta_1 = n_2\\sin\\theta_2",
+  "domain": "Optics & Photonics",
+  "difficulty": 1,
+  "description": "Ibn Sahl worked out the correct law of refraction in Baghdad around 984, centuries before Europe -- his manuscript was only rediscovered and recognized in the 1990s. Snell rediscovered it independently around 1621, and Descartes published it in 1637; the law is the entire basis of every lens, prism, and optical fiber ever designed, all built around controlling exactly how light bends crossing between media of different refractive index.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

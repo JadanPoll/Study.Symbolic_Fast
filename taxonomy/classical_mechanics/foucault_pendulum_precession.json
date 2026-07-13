@@ -1,0 +1,10 @@
+{
+  "id": "foucault_pendulum_precession",
+  "name": "Foucault Pendulum Precession Rate",
+  "latex": "\\Omega = \\Omega_{earth}\\sin\\phi",
+  "domain": "Classical Mechanics",
+  "difficulty": 3,
+  "description": "Foucault built his famous 67-meter pendulum in the Pantheon in 1851 specifically as a public, direct demonstration that the Earth rotates -- no telescope or astronomical reference point needed, just watching the pendulum's swing plane slowly rotate beneath the fixed stars. The sin(phi) dependence on latitude phi means the plane doesn't rotate at all at the equator and completes a full rotation in exactly one day at the poles, a clean geometric signature of the Coriolis effect.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

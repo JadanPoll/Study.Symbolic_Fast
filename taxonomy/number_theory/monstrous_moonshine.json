@@ -1,0 +1,10 @@
+{
+  "id": "monstrous_moonshine",
+  "name": "Monstrous Moonshine",
+  "latex": "j(\\tau) = q^{-1} + 744 + 196884\\,q + 21493760\\,q^2 + \\cdots,\\qquad 196884 = 196883 + 1",
+  "domain": "Number Theory",
+  "difficulty": 5,
+  "description": "McKay noticed, almost as an idle numerical curiosity in 1978, that 196884 -- a coefficient in the q-expansion of the modular j-function, an object from complex analysis with no known connection to group theory -- was exactly one more than 196883, the dimension of the smallest nontrivial representation of the Monster group, the largest of the sporadic simple groups. Conway and Norton's response to the coincidence was to name the whole phenomenon 'monstrous moonshine,' since it looked too absurd to be real; Borcherds proved in 1992 (earning a Fields Medal) that it wasn't a coincidence at all but the shadow of a full representation of the Monster acting on an infinite-dimensional space built from string theory -- a completely unexpected bridge between number theory, sporadic finite groups, and physics.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

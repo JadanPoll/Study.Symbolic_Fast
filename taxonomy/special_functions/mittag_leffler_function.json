@@ -1,0 +1,10 @@
+{
+  "id": "mittag_leffler_function",
+  "name": "Mittag-Leffler Function",
+  "latex": "E_\\alpha(z) = \\sum_{k=0}^\\infty \\frac{z^k}{\\Gamma(\\alpha k+1)}",
+  "domain": "Special Functions",
+  "difficulty": 4,
+  "description": "Mittag-Leffler introduced this in 1903 as the natural generalization of the ordinary exponential function's power series, replacing the factorial k! with Gamma(alpha k + 1) so that alpha=1 recovers e^z exactly. That single generalization makes it the natural solution to fractional-order differential equations (where a derivative of order 1/2, not just integer order, appears) -- fractional calculus's role as 'the exponential function of fractional calculus' is precisely why it shows up modeling anomalous diffusion and viscoelastic materials that don't relax at the simple exponential rate ordinary physical systems do.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

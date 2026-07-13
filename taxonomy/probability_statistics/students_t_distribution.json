@@ -1,0 +1,10 @@
+{
+  "id": "students_t_distribution",
+  "name": "Student's t-Distribution",
+  "latex": "f(t) = \\frac{\\Gamma\\!\\left(\\frac{\\nu+1}{2}\\right)}{\\sqrt{\\nu\\pi}\\,\\Gamma\\!\\left(\\frac{\\nu}{2}\\right)}\\left(1+\\frac{t^2}{\\nu}\\right)^{-\\frac{\\nu+1}{2}}",
+  "domain": "Probability & Statistics",
+  "difficulty": 3,
+  "description": "William Gosset derived this in 1908 while working as a statistician for the Guinness brewery, publishing under the pseudonym 'Student' because Guinness prohibited employees from publishing under their own names, worried about revealing trade secrets. He needed a distribution that correctly accounted for the extra uncertainty of estimating a population's standard deviation from a genuinely small sample (his actual data came from tiny batches of barley and yeast) rather than assuming, as the normal distribution does, that the true standard deviation is already known -- the reason it has fatter tails than the normal distribution, converging to it only as the sample size nu grows large.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

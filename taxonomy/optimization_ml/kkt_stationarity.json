@@ -1,0 +1,10 @@
+{
+  "id": "kkt_stationarity",
+  "name": "KKT Stationarity Condition",
+  "latex": "\\nabla f(x^{*}) + \\sum_i \\mu_i \\nabla g_i(x^{*}) + \\sum_j \\lambda_j \\nabla h_j(x^{*}) = 0",
+  "domain": "Optimization & Machine Learning",
+  "difficulty": 4,
+  "description": "In mathematical optimization, the Karush–Kuhn–Tucker (KKT) conditions, also known as the Kuhn–Tucker conditions, are first derivative tests (sometimes called first-order necessary conditions) for a solution in nonlinear programming to be optimal, provided that some regularity conditions are satisfied.\n\nAllowing inequality constraints, the KKT approach to nonlinear programming generalizes the method of Lagrange multipliers, which allows only equality constraints. Similar to the Lagrange approach, the constrained maximization (minimization) problem is rewritten as a Lagrange function whose optimal point is a global maximum or minimum over the domain of the choice variables and a global minimum (maximum) over the multipliers. The Karush–Kuhn–Tucker theorem is sometimes referred to as the saddle-point theorem.[1]\n\nThe KKT conditions were originally named after Harold W. Kuhn and Albert W. Tucker, who first published the conditions in 1951.[2] Later scholars discovered that the necessary conditions for this problem had been stated in an unpublished master's thesis by William Karush in 1939.",
+  "source": "seed",
+  "added": "2026-07-09"
+}

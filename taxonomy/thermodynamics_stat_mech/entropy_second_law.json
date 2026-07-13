@@ -1,0 +1,10 @@
+{
+  "id": "entropy_second_law",
+  "name": "Second Law of Thermodynamics (Clausius Inequality)",
+  "latex": "dS \\ge \\frac{\\delta Q}{T}",
+  "domain": "Thermodynamics & Statistical Mechanics",
+  "difficulty": 3,
+  "description": "Clausius introduced entropy in 1865 specifically to capture something Carnot's earlier work on ideal heat engines had implied but not named -- that some transformations are irreversible no matter how cleverly the process is engineered. Clausius's own summary of both laws together: 'the energy of the universe is constant; the entropy of the universe tends to a maximum.'",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

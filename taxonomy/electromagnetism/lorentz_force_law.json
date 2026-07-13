@@ -1,0 +1,10 @@
+{
+  "id": "lorentz_force_law",
+  "name": "Lorentz Force Law",
+  "latex": "\\vec F = q(\\vec E + \\vec v \\times \\vec B)",
+  "domain": "Electromagnetism",
+  "difficulty": 2,
+  "description": "Lorentz assembled this in 1895 to unify how a charge feels both electric and magnetic fields into a single force law, completing the classical theory of electrodynamics that Maxwell's field equations alone don't specify (Maxwell's equations describe how fields are generated, not how they act on charges). It's the equation that makes a mass spectrometer or a cathode-ray tube work.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

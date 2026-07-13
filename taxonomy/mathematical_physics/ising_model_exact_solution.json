@@ -1,0 +1,10 @@
+{
+  "id": "ising_model_exact_solution",
+  "name": "2D Ising Model (Onsager Solution)",
+  "latex": "f = -k_BT\\left[\\ln(2\\cosh 2\\beta J) + \\frac{1}{2\\pi}\\int_0^\\pi \\ln\\!\\left(\\tfrac12\\left(1+\\sqrt{1-\\kappa^2\\sin^2\\theta}\\right)\\right)d\\theta\\right]",
+  "domain": "Mathematical Physics",
+  "difficulty": 5,
+  "description": "Onsager's 1944 exact solution of the 2D Ising model -- a grid of up/down spins with only nearest-neighbor interactions -- was, at the time, the first rigorous proof that a genuine phase transition (a true mathematical discontinuity, not just a sharp crossover) could emerge from a finite, purely local microscopic rule, settling a real debate about whether statistical mechanics could ever produce one at all. The model remains the simplest system exhibiting spontaneous symmetry breaking and critical phenomena, and Onsager's solution technique (via the same Yang-Baxter-style transfer-matrix algebra above) became the template for every exactly-solvable lattice model studied since.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

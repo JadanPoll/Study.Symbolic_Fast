@@ -1,0 +1,10 @@
+{
+  "id": "hookes_law_stress_strain",
+  "name": "Hooke's Law (Stress-Strain Form)",
+  "latex": "\\sigma = E\\varepsilon",
+  "domain": "Materials Science",
+  "difficulty": 1,
+  "description": "Hooke stated the underlying proportionality between force and extension in 1676, notoriously first as a Latin anagram ('ceiiinosssttuv') to secure priority while he worked out the details, only revealing 'ut tensio, sic vis' ('as the extension, so the force') two years later. This materials-science form replaces raw force and extension with stress and strain (normalizing out a specific object's size and shape) to define Young's modulus E, a material property -- steel's stiffness versus rubber's -- independent of what particular object is being tested.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

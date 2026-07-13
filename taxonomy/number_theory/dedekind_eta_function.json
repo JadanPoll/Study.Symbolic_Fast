@@ -1,0 +1,10 @@
+{
+  "id": "dedekind_eta_function",
+  "name": "Dedekind Eta Function",
+  "latex": "\\eta(\\tau) = q^{1/24}\\prod_{n=1}^\\infty (1-q^n),\\qquad q=e^{2\\pi i \\tau}",
+  "domain": "Number Theory",
+  "difficulty": 4,
+  "description": "Dedekind introduced this in 1877 as essentially the 24th root of the discriminant used to build the j-invariant, and it transforms under modular transformations in a famously delicate way (a 24th-root-of-unity multiplier) that took real care to pin down rigorously. Its coefficients (via the closely related Dedekind eta-based partition generating function) are exactly what Ramanujan was staring at when he found his partition congruences already in this collection -- and the number 24 showing up here is the same 24 that appears completely independently in string theory's critical bosonic-string dimension calculation, a coincidence still not fully 'explained away' as anything but genuinely structural.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

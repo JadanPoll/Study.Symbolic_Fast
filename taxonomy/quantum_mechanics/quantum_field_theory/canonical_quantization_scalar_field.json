@@ -1,0 +1,10 @@
+{
+  "id": "canonical_quantization_scalar_field",
+  "name": "Canonical Quantization of the Free Scalar Field",
+  "latex": "\\phi(x) = \\int \\frac{d^3k}{(2\\pi)^3}\\frac{1}{\\sqrt{2\\omega_k}}\\left(a_{\\vec k}e^{i\\vec k\\cdot\\vec x - i\\omega_k t} + a_{\\vec k}^\\dagger e^{-i\\vec k\\cdot\\vec x + i\\omega_k t}\\right)",
+  "domain": "Quantum Mechanics > Quantum Field Theory",
+  "difficulty": 5,
+  "description": "Developed between 1927 and 1934 as physicists worked out how to reconcile the Klein-Gordon equation with quantum mechanics, this promotes a classical field to an operator built from an infinite collection of harmonic-oscillator ladder operators, one pair per momentum mode. It's the template every other quantum field (the Dirac field, the electromagnetic field) is quantized by analogy to, and the reason 'a particle' in QFT is really best understood as one quantum of vibration in an underlying field.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

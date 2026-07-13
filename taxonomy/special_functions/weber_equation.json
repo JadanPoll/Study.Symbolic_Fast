@@ -1,0 +1,10 @@
+{
+  "id": "weber_equation",
+  "name": "Weber Equation (Parabolic Cylinder Functions)",
+  "latex": "\\frac{d^2w}{dz^2} - \\left(\\tfrac14 z^2 + a\\right)w = 0",
+  "domain": "Special Functions",
+  "difficulty": 4,
+  "description": "Weber studied this equation in the 1860s; its solutions, the parabolic cylinder functions, fall out of separating the Helmholtz or Schrodinger equation in parabolic cylindrical coordinates. The a=n+1/2 integer case reduces exactly to the quantum harmonic oscillator's Hermite-polynomial wavefunctions, making this the more general family the oscillator solutions sit inside.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

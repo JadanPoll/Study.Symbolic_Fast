@@ -1,0 +1,10 @@
+{
+  "id": "basic_reproduction_number",
+  "name": "Basic Reproduction Number",
+  "latex": "R_0 = \\frac{\\beta}{\\gamma}",
+  "domain": "Population Biology",
+  "difficulty": 2,
+  "description": "Formalized in the 1970s (Anderson and May) building on much earlier epidemiological intuition going back to Ronald Ross's malaria work in the 1900s, R0 is derived directly from the SIR model already in this collection -- the ratio of the infection rate to the recovery rate. It's the single number that determines whether an outbreak in a fully susceptible population grows (R0>1) or fizzles out (R0<1), and the target threshold every public health intervention (vaccination, distancing) is ultimately trying to push below 1.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

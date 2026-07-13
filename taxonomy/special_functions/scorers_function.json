@@ -1,0 +1,10 @@
+{
+  "id": "scorers_function",
+  "name": "Scorer's Function",
+  "latex": "\\operatorname{Gi}''(x) - x\\operatorname{Gi}(x) = -\\frac{1}{\\pi}",
+  "domain": "Special Functions",
+  "difficulty": 4,
+  "description": "Scorer introduced this in 1950 to solve an inhomogeneous version of the Airy equation already in this collection -- the same way the Struve function solves an inhomogeneous Bessel equation, this fills the analogous gap for Airy's equation, needed when a caustic-forming optical or quantum system has a forcing term rather than being source-free. It's a much more specialized, recently-introduced function than its Airy-equation cousin, mostly showing up in diffraction theory and quantum tunneling problems with an explicit driving term.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

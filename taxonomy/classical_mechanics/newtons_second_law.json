@@ -1,0 +1,10 @@
+{
+  "id": "newtons_second_law",
+  "name": "Newton's Second Law",
+  "latex": "\\vec F = \\frac{d\\vec p}{dt} = m\\vec a",
+  "domain": "Classical Mechanics",
+  "difficulty": 1,
+  "description": "Newton published this in the Principia (1687) as the second of three laws unifying terrestrial and celestial motion under one framework -- the same law that predicts a falling apple and a planet's orbit. Force is defined as the rate of change of momentum, not mass times acceleration directly; the ma form is a special case that only holds when mass is constant, which is why the momentum form matters for rockets, relativistic particles, and any system shedding or accreting mass.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}

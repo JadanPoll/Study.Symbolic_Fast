@@ -1,0 +1,10 @@
+{
+  "id": "chebyshev_polynomials",
+  "name": "Chebyshev Polynomials",
+  "latex": "T_n(\\cos\\theta) = \\cos(n\\theta)",
+  "domain": "Special Functions",
+  "difficulty": 2,
+  "description": "Chebyshev introduced these in the 1850s while working on the theoretically best possible approximation of a function by a polynomial of given degree -- among all degree-n polynomials bounded the same way, his polynomials deviate least from zero. That minimal-deviation property is exactly why Chebyshev nodes, rather than evenly-spaced points, are used for polynomial interpolation in numerical analysis, avoiding the wild edge oscillation known as Runge's phenomenon.",
+  "source": "ai_generated",
+  "added": "2026-07-10"
+}
