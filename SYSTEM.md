@@ -140,3 +140,7 @@ Wikipedia's "List of equations in X" pages, Wikidata property P2534
 theoria-dataset (GitHub, sympy-verified derivations), DRMF, PINNacle, The
 Well. None carry the `description` field — every one is a "what equations
 exist / what's the correct LaTeX" source, not a drop-in importer.
+
+## Contextual equation retrieval
+
+`coactivation-index.json` is a generated, compact read-only projection of the canonical `taxonomy/` records for Intelligence OS. Regenerate with `python scripts/build_coactivation_index.py`; a GitHub workflow also regenerates it when taxonomy files change. Do not edit the generated index manually. Optional `concept_refs` on a canonical equation are fully qualified persistent glossary IDs (for example `FKEN.Kami_Library:robot-t-0128`). They express consequential conceptual/application relationships, not equivalence or universal applicability. Prefer existing equation names and descriptions; add references only where lexical retrieval misses a useful connection. No duplicate glossary or changes to the fast-pass interaction or state-vector files.
